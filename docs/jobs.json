@@ -1,15 +1,26 @@
 {
- "updated": "2026-12-06T12:04:00+00:00",
+ "updated": "2026-12-06T12:23:03+00:00",
+ "profile": {
+  "id": "default",
+  "name": "Data & AI (default)",
+  "fields": [
+   "Data, IT and AI"
+  ],
+  "level": "student",
+  "regions": [
+   "Oslo area"
+  ],
+  "keywords": [
+   "data science",
+   "machine learning",
+   "python",
+   "statistics",
+   "tableau",
+   "streamlit"
+  ]
+ },
+ "count": 111,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
- "locations": [
-  "ASKER",
-  "BÆRUM",
-  "LILLESTRØM",
-  "LØRENSKOG",
-  "NORDRE FOLLO",
-  "OSLO"
- ],
- "count": 121,
  "jobs": [
   {
    "id": "3996dc5e-1571-47c8-b23d-33bf44a1ca1e",
@@ -25,11 +36,34 @@
    "apply_url": "https://go.talentech.io/KO8TY",
    "published": "2026-11-05",
    "matched": [
-    "ai-",
     "dashboard",
     "data science",
-    "ki-",
-    "maskinlæring"
+    "maskinlæring",
+    "data science"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "98b0e976-bebc-4f29-baaa-4263221cfae3",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellowships in Multi-Omics at Centre for Precision Psychiatry",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2026-12-17",
+   "fit": 5,
+   "description": "About the position At the Centre for Precision Psychiatry, Institute of Clinical Medicine, University of Oslo, we have two full-time 3-year Postdoctoral Research Fellowships available within Novo Nordisk Foundation (NNF) funded projects focused on uncovering…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/98b0e976-bebc-4f29-baaa-4263221cfae3",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/311244",
+   "published": "2026-11-19",
+   "matched": [
+    "artificial intelligence",
+    "data analysis",
+    "data scientist",
+    "machine learning",
+    "python",
+    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -59,23 +93,24 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "3e3cf1b2-a07c-4945-8012-093968a267f8",
-   "company": "Veksthuset Rekruttering AS",
-   "title": "Vil du bygge AI-agenter som løser virkelige problemer? Bli med AIMZ!",
-   "type": "Full-time",
+   "id": "e2ac5b31-cc57-4f8a-b1d0-510c123a81ec",
+   "company": "Sperton Global AS ",
+   "title": "Machine Learning Engineer – Satellittdata",
+   "type": "Part-time",
    "location": "Oslo",
-   "norwegian": "Not stated",
+   "norwegian": "Yes",
    "deadline": null,
    "fit": 5,
-   "description": "Vi ser etter et stjerneskudd av en utvikler – en problemløser med bakgrunn fra analyse eller maskinlæring som har lyst til å bygge AI-agenter som jobber med ekte tall. Det er hvem du er som betyr noe for oss, og vi vil gjerne høre fra deg, enten du er…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3e3cf1b2-a07c-4945-8012-093968a267f8",
-   "apply_url": "https://kollegia.no/jobs/qd71cset7hb3n7pvgpd0d9n79d8jvqg8?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-11-24",
+   "description": "Arbeidssted: Oslo, Norge Remote: 0 % Oppdragsperiode: 1. desember 2026 – 31. januar 2027 Arbeidsbelastning: Ca. 80 % (18 timer per uke) Søknadsfrist: 1. desember 2026 Om rollen Har du erfaring med maskinlæring og satellittdata, og ønsker å jobbe med store…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e2ac5b31-cc57-4f8a-b1d0-510c123a81ec",
+   "apply_url": "https://career.sperton.com/jobs/8822460-machine-learning-engineer-satellittdata/applications/new?promotion=2323063-nav-no",
+   "published": "2026-12-01",
    "matched": [
-    "ai-",
-    "dataanalyse",
+    "machine learning",
     "maskinlæring",
-    "språkmodell"
+    "python",
+    "machine learning",
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -94,11 +129,124 @@
    "apply_url": "https://thehub.io/jobs/67086b0ef14032ef0ac58b6e",
    "published": "2024-10-11",
    "matched": [
-    "ai-",
     "data analysis",
     "data engineer",
     "data science",
     "machine learning",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "a6e5c6f1-4af2-4fe1-94da-ef95377e1c27",
+   "company": "SurplusMap",
+   "title": "Data Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "Snarest",
+   "fit": 5,
+   "description": "About Us: At SurplusMap , we are revolutionizing green infrastructure and sustainable mobility through data-driven, AI-powered technology. Our platform is at the forefront of EV charging infrastructure development, geospatial data analysis, and energy…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/a6e5c6f1-4af2-4fe1-94da-ef95377e1c27",
+   "apply_url": "https://thehub.io/jobs/676605473982c76f2ba6378a",
+   "published": "2024-12-21",
+   "matched": [
+    "data analysis",
+    "data engineer",
+    "data science",
+    "machine learning",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "15b3520e-1de7-4ddd-9f8b-f4b5ece68c08",
+   "company": "Advokatfirmaet Thommessen AS",
+   "title": "Legal Technology Specialist - Digital innovasjon i Thommessen",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 5,
+   "description": "Vi søker deg som kombinerer solid teknisk kompetanse med evnen til å drive utviklingsprosjekter fra idé til ferdig produkt – og som vil være med på å forme morgendagens advokatfirma. Bli med på å skape resultater som blir lagt merke til! Kunstig intelligens…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/15b3520e-1de7-4ddd-9f8b-f4b5ece68c08",
+   "apply_url": "https://apply.recman.page/job_post.php?id=494048&path=nav&sub_id=617",
+   "published": "2026-11-24",
+   "matched": [
+    "kunstig intelligens",
+    "python",
+    "språkmodell",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "2ad0a76b-7a14-42a4-b7c3-46122944974f",
+   "company": "Ansettr AS",
+   "title": "Want to make a global sports platform with 4 million users truly data driven? Spond is hiring a Data Analyst (apply without a CV or cover letter)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "Snarest",
+   "fit": 5,
+   "description": "Over 4 million people use Spond every month, and a new data team is set to make the company truly data driven. Join them and turn data into decisions that shape the product! Spond is a Norwegian tech company that makes admin, payments and communication easy…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2ad0a76b-7a14-42a4-b7c3-46122944974f",
+   "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/data-analyst/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-11-26",
+   "matched": [
+    "analyst",
+    "data analyst",
+    "data engineer",
+    "databricks",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "1cbba2c6-0f8b-4b45-bee3-d2d185b4cd18",
+   "company": "Avdeling for nærings - og miljøstatistikk, Statistisk sentralbyrå",
+   "title": "Medarbeider til statistikk om næringslivets transaksjoner med utlandet",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2026-12-08",
+   "fit": 4,
+   "description": "SSB har hovedansvaret for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. Statistikken gir grunnlag for folkeopplysning, beslutningstaking og samfunnsdebatt, og vi har et sterkt fagmiljø og et unikt datamateriale. Nå videreutvikler vi…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1cbba2c6-0f8b-4b45-bee3-d2d185b4cd18",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212308996&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-11-25",
+   "matched": [
+    "python",
+    "statistikk",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "81cd2bf6-2fbc-414e-9929-1ba1f55e0e22",
+   "company": "Avdeling for nærings - og miljøstatistikk, Statistisk sentralbyrå",
+   "title": "Medarbeider til statistikk om digitalisering og FoU",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2026-12-08",
+   "fit": 4,
+   "description": "SSB har hovedansvaret for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. Statistikken gir grunnlag for folkeopplysning, beslutningstaking og samfunnsdebatt, og vi har et sterkt fagmiljø og et unikt datamateriale. Nå videreutvikler vi…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/81cd2bf6-2fbc-414e-9929-1ba1f55e0e22",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212283316&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-11-25",
+   "matched": [
+    "python",
+    "statistikk",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -120,10 +268,10 @@
    "matched": [
     "data engineer",
     "databricks",
-    "ki-",
     "kunstig intelligens",
     "maskinlæring",
-    "python"
+    "python",
+    "sql"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -187,28 +335,53 @@
    "matched": [
     "data science",
     "dataanalyse",
-    "kunstig intelligens"
+    "kunstig intelligens",
+    "data science"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
   {
-   "id": "7a44006a-4565-470f-b669-ee013713193d",
-   "company": "Digitaliserings- og forvaltningsdepartementet (DFD)",
-   "title": "Førstekonsulent/Rådgiver KI-politikk",
+   "id": "d7fb86b4-5d79-43d2-9e3b-72b6be61abca",
+   "company": "Forskningsavdelingen, Statistisk sentralbyrå",
+   "title": "Pre-doc (forskningsassistent) innen arbeidsmarked og skatt",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Yes",
-   "deadline": "2027-01-04",
+   "deadline": "2026-12-15",
    "fit": 4,
-   "description": "Om stillingen Er du nyutdannet eller er du i starten av din karriere? Da kan dette være muligheten du har ventet på. Hos oss kan du få bygge kompetanse i et av Norges mest spennende KI-miljøer. Kunstig intelligens (KI) endrer samfunnet raskt og påvirker alle…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7a44006a-4565-470f-b669-ee013713193d",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312470",
-   "published": "2026-12-03",
+   "description": "Vurderer du en forskerkarriere eller doktorgrad i samfunnsøkonomi? Ønsker du erfaring med empirisk forskning på sentrale samfunnsspørsmål? I Statistisk sentralbyrå får du arbeide tett sammen med forskere i et av Norges ledende forskningsmiljøer innen anvendt…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d7fb86b4-5d79-43d2-9e3b-72b6be61abca",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5204748539&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-11-24",
    "matched": [
-    "ki-",
-    "kunstig intelligens",
-    "statistikk"
+    "data science",
+    "python",
+    "statistikk",
+    "data science",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "bb234f69-d3d8-45df-b2c0-aa63252fef08",
+   "company": "Ansettr AS",
+   "title": "Data & Analytics Engineer til Amedia - Norges største utgiver av redaktørstyrte medier! (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2026-12-23",
+   "fit": 4,
+   "description": "Amedia er inne i en spennende utviklingsfase, der vi skal bli enda bedre på å benytte oss av egne data til forbedre kundereisen, brukeropplevelse og markedsføring. I den anledning ser vi nå etter deg som som vil være med å videreutvikle datainfrastrukturen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bb234f69-d3d8-45df-b2c0-aa63252fef08",
+   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/data-analytics-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-02",
+   "matched": [
+    "data scientist",
+    "python",
+    "sql",
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -231,98 +404,29 @@
     "databricks",
     "kunstig intelligens",
     "maskinlæring",
+    "python",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
   {
-   "id": "e2ac5b31-cc57-4f8a-b1d0-510c123a81ec",
-   "company": "Sperton Global AS ",
-   "title": "Machine Learning Engineer – Satellittdata",
-   "type": "Part-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": null,
-   "fit": 4,
-   "description": "Arbeidssted: Oslo, Norge Remote: 0 % Oppdragsperiode: 1. desember 2026 – 31. januar 2027 Arbeidsbelastning: Ca. 80 % (18 timer per uke) Søknadsfrist: 1. desember 2026 Om rollen Har du erfaring med maskinlæring og satellittdata, og ønsker å jobbe med store…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e2ac5b31-cc57-4f8a-b1d0-510c123a81ec",
-   "apply_url": "https://career.sperton.com/jobs/8822460-machine-learning-engineer-satellittdata/applications/new?promotion=2323063-nav-no",
-   "published": "2026-12-01",
-   "matched": [
-    "machine learning",
-    "maskinlæring",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "a6e5c6f1-4af2-4fe1-94da-ef95377e1c27",
-   "company": "SurplusMap",
-   "title": "Data Engineer",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "Snarest",
-   "fit": 4,
-   "description": "About Us: At SurplusMap , we are revolutionizing green infrastructure and sustainable mobility through data-driven, AI-powered technology. Our platform is at the forefront of EV charging infrastructure development, geospatial data analysis, and energy…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/a6e5c6f1-4af2-4fe1-94da-ef95377e1c27",
-   "apply_url": "https://thehub.io/jobs/676605473982c76f2ba6378a",
-   "published": "2024-12-21",
-   "matched": [
-    "ai-",
-    "data analysis",
-    "data engineer",
-    "data science",
-    "machine learning",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "15b3520e-1de7-4ddd-9f8b-f4b5ece68c08",
-   "company": "Advokatfirmaet Thommessen AS",
-   "title": "Legal Technology Specialist - Digital innovasjon i Thommessen",
+   "id": "3e3cf1b2-a07c-4945-8012-093968a267f8",
+   "company": "Veksthuset Rekruttering AS",
+   "title": "Vil du bygge AI-agenter som løser virkelige problemer? Bli med AIMZ!",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "Snarest",
+   "deadline": null,
    "fit": 4,
-   "description": "Vi søker deg som kombinerer solid teknisk kompetanse med evnen til å drive utviklingsprosjekter fra idé til ferdig produkt – og som vil være med på å forme morgendagens advokatfirma. Bli med på å skape resultater som blir lagt merke til! Kunstig intelligens…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/15b3520e-1de7-4ddd-9f8b-f4b5ece68c08",
-   "apply_url": "https://apply.recman.page/job_post.php?id=494048&path=nav&sub_id=617",
+   "description": "Vi ser etter et stjerneskudd av en utvikler – en problemløser med bakgrunn fra analyse eller maskinlæring som har lyst til å bygge AI-agenter som jobber med ekte tall. Det er hvem du er som betyr noe for oss, og vi vil gjerne høre fra deg, enten du er…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3e3cf1b2-a07c-4945-8012-093968a267f8",
+   "apply_url": "https://kollegia.no/jobs/qd71cset7hb3n7pvgpd0d9n79d8jvqg8?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-11-24",
    "matched": [
-    "kunstig intelligens",
-    "python",
-    "språkmodell",
-    "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "2ad0a76b-7a14-42a4-b7c3-46122944974f",
-   "company": "Ansettr AS",
-   "title": "Want to make a global sports platform with 4 million users truly data driven? Spond is hiring a Data Analyst (apply without a CV or cover letter)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No (a plus)",
-   "deadline": "Snarest",
-   "fit": 4,
-   "description": "Over 4 million people use Spond every month, and a new data team is set to make the company truly data driven. Join them and turn data into decisions that shape the product! Spond is a Norwegian tech company that makes admin, payments and communication easy…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2ad0a76b-7a14-42a4-b7c3-46122944974f",
-   "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/data-analyst/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-11-26",
-   "matched": [
-    "analyst",
-    "data analyst",
-    "data engineer",
-    "databricks",
-    "python",
-    "sql"
+    "dataanalyse",
+    "maskinlæring",
+    "språkmodell"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -362,7 +466,6 @@
    "matched": [
     "analytiker",
     "data engineer",
-    "ki-",
     "kunstig intelligens",
     "llm"
    ],
@@ -370,81 +473,42 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "1cbba2c6-0f8b-4b45-bee3-d2d185b4cd18",
-   "company": "Avdeling for nærings - og miljøstatistikk, Statistisk sentralbyrå",
-   "title": "Medarbeider til statistikk om næringslivets transaksjoner med utlandet",
+   "id": "0604db69-2354-4898-9d73-e8f0dfc1cb0a",
+   "company": "Etterretningstjenesten",
+   "title": "Integrasjonsutvikler",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "2026-12-08",
+   "deadline": "2026-12-09",
    "fit": 3,
-   "description": "SSB har hovedansvaret for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. Statistikken gir grunnlag for folkeopplysning, beslutningstaking og samfunnsdebatt, og vi har et sterkt fagmiljø og et unikt datamateriale. Nå videreutvikler vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1cbba2c6-0f8b-4b45-bee3-d2d185b4cd18",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212308996&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Vår integrasjonsplattform skal koble virksomhetssystemene sammen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0604db69-2354-4898-9d73-e8f0dfc1cb0a",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215750277&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-11-25",
    "matched": [
     "python",
-    "statistikk"
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
   {
-   "id": "81cd2bf6-2fbc-414e-9929-1ba1f55e0e22",
-   "company": "Avdeling for nærings - og miljøstatistikk, Statistisk sentralbyrå",
-   "title": "Medarbeider til statistikk om digitalisering og FoU",
+   "id": "cb194ab4-5fa4-41fc-86ef-aee734b74bce",
+   "company": "Etterretningstjenesten",
+   "title": "ELINT-analytikere søkes",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "2026-12-08",
+   "deadline": "2026-12-20",
    "fit": 3,
-   "description": "SSB har hovedansvaret for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. Statistikken gir grunnlag for folkeopplysning, beslutningstaking og samfunnsdebatt, og vi har et sterkt fagmiljø og et unikt datamateriale. Nå videreutvikler vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/81cd2bf6-2fbc-414e-9929-1ba1f55e0e22",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212283316&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-25",
+   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Vil du være med å bidra i utviklingen av Norges ELINT-kapabiliteter?…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/cb194ab4-5fa4-41fc-86ef-aee734b74bce",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5219287306&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-03",
    "matched": [
+    "analytiker",
     "python",
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "d7fb86b4-5d79-43d2-9e3b-72b6be61abca",
-   "company": "Forskningsavdelingen, Statistisk sentralbyrå",
-   "title": "Pre-doc (forskningsassistent) innen arbeidsmarked og skatt",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-15",
-   "fit": 3,
-   "description": "Vurderer du en forskerkarriere eller doktorgrad i samfunnsøkonomi? Ønsker du erfaring med empirisk forskning på sentrale samfunnsspørsmål? I Statistisk sentralbyrå får du arbeide tett sammen med forskere i et av Norges ledende forskningsmiljøer innen anvendt…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d7fb86b4-5d79-43d2-9e3b-72b6be61abca",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5204748539&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-24",
-   "matched": [
-    "data science",
-    "python",
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "63eb3460-5fbc-498f-a759-07952c968add",
-   "company": "Vaskeladden",
-   "title": "Business Trainees",
-   "type": "Trainee",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-19",
-   "fit": 3,
-   "description": "We launched in Sweden in late August, and now we're looking for someone to help us grow there and make Vaskeladden the market leader + GTM Trainees in the rest of Europe. Vaskeladden is an AI-driven cleaning platform, and tech company. We are expanding at…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/63eb3460-5fbc-498f-a759-07952c968add",
-   "apply_url": "https://thehub.io/jobs/6ae8b6a018cacb7888ca3fcf",
-   "published": "2026-11-02",
-   "matched": [
-    "ai-"
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -469,41 +533,45 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "bb234f69-d3d8-45df-b2c0-aa63252fef08",
-   "company": "Ansettr AS",
-   "title": "Data & Analytics Engineer til Amedia - Norges største utgiver av redaktørstyrte medier! (Søk uten CV og søknadsbrev)",
+   "id": "70ffc174-a683-4f28-9532-234909c27987",
+   "company": "Strategi og utvikling, Kliniske IKT-Tjenester Sykehuspartner HF",
+   "title": "Seniorrådgiver styringsinformasjon og analyse",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "2026-12-23",
+   "deadline": "2027-01-03",
    "fit": 3,
-   "description": "Amedia er inne i en spennende utviklingsfase, der vi skal bli enda bedre på å benytte oss av egne data til forbedre kundereisen, brukeropplevelse og markedsføring. I den anledning ser vi nå etter deg som som vil være med å videreutvikle datainfrastrukturen…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bb234f69-d3d8-45df-b2c0-aa63252fef08",
-   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/data-analytics-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-12-02",
+   "description": "Vi søker en erfaren business analyst til et tidsavgrenset engasjement/vikariat som skal bidra til å utvikle helhetlig og beslutningsrelevant styringsinformasjon for ledelsen. Rollen ligger i skjæringspunktet mellom virksomhetsstyring, analyse, ledelsesbehov,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/70ffc174-a683-4f28-9532-234909c27987",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5218893159&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-04",
    "matched": [
-    "data scientist",
+    "analyst",
+    "dashboard",
+    "power bi",
     "python",
-    "sql"
+    "sql",
+    "visualisering"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
   {
-   "id": "a5177c27-0748-4ee7-8b30-26deaaa9bab2",
-   "company": "Livity",
-   "title": "Business Development Intern - Jan-Apr 2027",
-   "type": "Internship",
+   "id": "7a44006a-4565-470f-b669-ee013713193d",
+   "company": "Digitaliserings- og forvaltningsdepartementet (DFD)",
+   "title": "Førstekonsulent/Rådgiver KI-politikk",
+   "type": "Full-time",
    "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-30",
+   "norwegian": "Yes",
+   "deadline": "2027-01-04",
    "fit": 3,
-   "description": "Om Livity Livity er en digital, forebyggende legetjeneste som gjør det enkelt for folk å leve bedre og lengre. Vi kombinerer medisinsk ekspertise og AI-teknologi for å gi hver kunde en helhetlig helseoversikt og en personlig plan med konkrete tiltak de…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b30-26deaaa9bab2",
-   "apply_url": "https://thehub.io/jobs/6b0015225d235286dea08caf",
-   "published": "2026-11-20",
+   "description": "Om stillingen Er du nyutdannet eller er du i starten av din karriere? Da kan dette være muligheten du har ventet på. Hos oss kan du få bygge kompetanse i et av Norges mest spennende KI-miljøer. Kunstig intelligens (KI) endrer samfunnet raskt og påvirker alle…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7a44006a-4565-470f-b669-ee013713193d",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312470",
+   "published": "2026-12-03",
    "matched": [
-    "ai-"
+    "kunstig intelligens",
+    "statistikk"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -541,8 +609,7 @@
    "apply_url": "https://kollegia.no/jobs/qd728te70rknewag1f87y6hy6s8jw2d4?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-11-23",
    "matched": [
-    "analyst",
-    "visualization"
+    "analyst"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -587,20 +654,24 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "c68a708f-0da7-430b-b1af-e2cfbab8ed9f",
-   "company": "Romerike Trainee",
-   "title": "Trainee",
-   "type": "Trainee",
-   "location": "Lillestrøm",
-   "norwegian": "Not stated",
-   "deadline": "2027-01-31",
+   "id": "3810fea6-f232-4379-9ac9-134057355bac",
+   "company": "Leger Uten Grenser",
+   "title": "Data Architect",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": null,
    "fit": 3,
-   "description": "Romerike Trainee er et samarbeid mellom flere kommuner og selskaper på Romerike, med kontor i Lillestrøm. Vi tilbyr et unikt traineeprogram for nyutdannede som ønsker å utvikle bred og samfunnsnyttig kompetanse innen offentlig sektor. Som trainee hos Romerike…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c68a708f-0da7-430b-b1af-e2cfbab8ed9f",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216186862&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-26",
+   "description": "About the Role This role plays a key part in advancing MSF’s efforts to enhance quality, consistency and coherence across benchmarking services for the wider MSF movement. It supports the strategic direction of the Benchmarking Unit (BMU) by strengthening how…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3810fea6-f232-4379-9ac9-134057355bac",
+   "apply_url": "https://kollegia.no/jobs/qd74g3t5bjtez92th2h34k4j818kh9d6?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-03",
    "matched": [
-    "kunstig intelligens"
+    "data engineer",
+    "data science",
+    "power bi",
+    "sql",
+    "data science"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -625,6 +696,27 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "8a08402e-8159-4629-a6ec-2b80c81c6e84",
+   "company": "Photoncycle",
+   "title": "Test Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "Snarest",
+   "fit": 3,
+   "description": "Solar panels make plenty of power in summer and very little in winter, when we need it most. Photoncycle solves that for homes: we store energy from the summer sun so it can be used all winter for electricity, heat and hot water, and sell the surplus to the…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8a08402e-8159-4629-a6ec-2b80c81c6e84",
+   "apply_url": "https://thehub.io/jobs/6b10b1e94f7c9d765e0d5920",
+   "published": "2026-12-03",
+   "matched": [
+    "data analysis",
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "9cfa26aa-311b-45bf-a93a-6b27ad1425b1",
    "company": "Ansettr AS",
    "title": "Lyst til å bygge AI-verktøy i et av Norges mest ledende investeringsmiljøer? Norfund søker Senior Backend-utvikler – AI (Søk uten søknadsbrev og CV)",
@@ -638,29 +730,10 @@
    "apply_url": "https://norfund.ansettr.no/ledige-stillinger/oslo-sentrum/utvikler-ai/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
    "published": "2026-11-16",
    "matched": [
-    "ai-",
     "databricks",
     "python",
-    "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "3826e926-82e1-4988-ba0a-8dde459c030b",
-   "company": "Ansettr",
-   "title": "Vil du bygge fremtidens plattform for sikker kommunikasjon? Skytale søker fullstack-utvikler med .NET og React Native (Søk uten CV og søknadsbrev)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-07",
-   "fit": 2,
-   "description": "Skytale lager kryptert kommunikasjon som myndigheter og virksomheter stoler på i både fred og krise. Nå lanserer vi flere nye produkter og søker en fullstack-utvikler med erfaring fra .NET og React Native. Skytale er et norsk teknologiselskap som lager…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3826e926-82e1-4988-ba0a-8dde459c030b",
-   "apply_url": "https://skytale.ansettr.no/ledige-stillinger/pilestredet/fullstack-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-11-16",
-   "matched": [
-    "ai-"
+    "sql",
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -679,7 +752,6 @@
    "apply_url": "https://mittanbud.ansettr.no/ledige-stillinger/oslo-sentrum/fullstack-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
    "published": "2026-11-16",
    "matched": [
-    "ai-",
     "sql"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -740,26 +812,27 @@
    "matched": [
     "python",
     "statistics",
-    "visualization"
+    "python",
+    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
   {
-   "id": "0604db69-2354-4898-9d73-e8f0dfc1cb0a",
-   "company": "Etterretningstjenesten",
-   "title": "Integrasjonsutvikler",
+   "id": "e6235945-eed6-4dd3-8870-f24671289248",
+   "company": "DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING",
+   "title": "Vil du gjøre en forskjell i offentlige anskaffelser? Bli med og skap mer datadrevne løsninger",
    "type": "Full-time",
    "location": "Oslo",
-   "norwegian": "Not stated",
+   "norwegian": "Yes",
    "deadline": "2026-12-09",
    "fit": 2,
-   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Vår integrasjonsplattform skal koble virksomhetssystemene sammen…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0604db69-2354-4898-9d73-e8f0dfc1cb0a",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215750277&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "description": "Gjennom effektiv ressursbruk i offentlig sektor kan vi løse enda flere oppgaver for fellesskapet og støtte opp om viktige samfunnsmål. Dette er kjernen av samfunnsoppdraget vårt i DFØ! For å realisere visjonen om effektiv ressursbruk i offentlig sektor jobber…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e6235945-eed6-4dd3-8870-f24671289248",
+   "apply_url": "https://direktoratet.contactrh.com/jobs/14035/44596170/nb_NO",
    "published": "2026-11-25",
    "matched": [
-    "python"
+    "dataanalyse"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -803,6 +876,28 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "185b27a1-b248-45b1-b197-2734bc681225",
+   "company": "University of Oslo",
+   "title": "Researcher position in computational chemistry",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2026-12-15",
+   "fit": 2,
+   "description": "About the position We invite applications for a Researcher position in computational chemistry, available at the Hylleraas centre, Department of Chemistry. The position is for a period of 2 years. Starting date no later than 01.03.2027. Place of work is…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/185b27a1-b248-45b1-b197-2734bc681225",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312323",
+   "published": "2026-11-24",
+   "matched": [
+    "machine learning",
+    "statistics",
+    "machine learning",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "bef74f0b-a466-4fdd-8cda-fd89bc08a426",
    "company": "Spesialeininga for politisaker",
    "title": "Ledig stilling som spesialetterforskar i etterforskingsavdelinga ved kontoret vårt i Bergen",
@@ -822,25 +917,21 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "98b0e976-bebc-4f29-baaa-4263221cfae3",
+   "id": "567bb29a-9106-4353-b247-fb402aea0700",
    "company": "University of Oslo",
-   "title": "Postdoctoral Research Fellowships in Multi-Omics at Centre for Precision Psychiatry",
-   "type": "Full-time",
+   "title": "Principal Engineer in Brain Fluid Research",
+   "type": "Temporary",
    "location": "Oslo",
    "norwegian": "No",
-   "deadline": "2026-12-17",
+   "deadline": "2026-12-16",
    "fit": 2,
-   "description": "About the position At the Centre for Precision Psychiatry, Institute of Clinical Medicine, University of Oslo, we have two full-time 3-year Postdoctoral Research Fellowships available within Novo Nordisk Foundation (NNF) funded projects focused on uncovering…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/98b0e976-bebc-4f29-baaa-4263221cfae3",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/311244",
-   "published": "2026-11-19",
+   "description": "About the position We invite applications for a 100% position as Principal Engineer (SKO 1085) supporting the biological research programme at the K.G. Jebsen Centre for Brain Fluid Research. The position is affiliated with the Department of Neurosurgery,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/567bb29a-9106-4353-b247-fb402aea0700",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312793",
+   "published": "2026-12-02",
    "matched": [
-    "ai-",
-    "artificial intelligence",
-    "data analysis",
-    "data scientist",
-    "machine learning",
-    "python"
+    "statistics",
+    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -884,21 +975,41 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "cb194ab4-5fa4-41fc-86ef-aee734b74bce",
-   "company": "Etterretningstjenesten",
-   "title": "ELINT-analytikere søkes",
+   "id": "93bfbf5d-2cf2-4e56-9733-fe8c9369e4ad",
+   "company": "University of Oslo",
+   "title": "Researcher in Molecular Cell Biology SKO 1109",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2026-12-21",
+   "fit": 2,
+   "description": "About the position / About the job A reseracher position is available in the Autophagy group ( https://ous-research.no/simonsen ) at the Department of Molecular Cell Biology, Institute of Cancer Research, Oslo University Hospital. The position is also…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/93bfbf5d-2cf2-4e56-9733-fe8c9369e4ad",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312663",
+   "published": "2026-11-30",
+   "matched": [
+    "data analysis",
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c06da957-4361-4ea5-9f97-b03894795d79",
+   "company": "Forsvarsstaben",
+   "title": "Vil du bidra til utvikling og digitalisering av regnskap?",
    "type": "Full-time",
    "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-20",
+   "norwegian": "Yes",
+   "deadline": "2026-12-21",
    "fit": 2,
-   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Vil du være med å bidra i utviklingen av Norges ELINT-kapabiliteter?…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/cb194ab4-5fa4-41fc-86ef-aee734b74bce",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5219287306&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "description": "Vil du være med på utviklingen av Forsvarsstaben og Forsvaret? Har du kunnskap og erfaring med digitalisering av prosesser? Forsvarsstaben (FST) har på vegne av Forsvarssjefen (FSJ) utøvende myndighet for ledelse og styring av Forsvaret. FST skal sørge for at…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c06da957-4361-4ea5-9f97-b03894795d79",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215756860&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-12-03",
    "matched": [
-    "analytiker",
-    "python"
+    "power bi"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -916,32 +1027,67 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/91a80ad1-d27c-4c05-a4f4-19bdac5fae7a",
    "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/software-engineer?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
    "published": "2026-12-02",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "7bc5149e-524d-49bd-97c2-50f9d2c10f57",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellow in Surface Science",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2026-12-23",
+   "fit": 2,
+   "description": "About the position Postdoctoral Research Fellow position is available at Department of Chemistry, University of Oslo. The appointment is a full-time position and is for a period of four years (25 % of which is devoted to required duties, in the form of…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7bc5149e-524d-49bd-97c2-50f9d2c10f57",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312543",
+   "published": "2026-12-02",
    "matched": [
-    "ai-"
+    "python",
+    "statistics",
+    "python",
+    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
   {
-   "id": "70ffc174-a683-4f28-9532-234909c27987",
-   "company": "Strategi og utvikling, Kliniske IKT-Tjenester Sykehuspartner HF",
-   "title": "Seniorrådgiver styringsinformasjon og analyse",
-   "type": "Full-time",
+   "id": "51691aec-9a64-46e7-97e5-b97c5adbe932",
+   "company": "Research Department, Statistics Norway",
+   "title": "Postdoctoral Researcher in Economics of Education",
+   "type": "Temporary",
    "location": "Oslo",
-   "norwegian": "Not stated",
+   "norwegian": "No",
    "deadline": "2027-01-03",
    "fit": 2,
-   "description": "Vi søker en erfaren business analyst til et tidsavgrenset engasjement/vikariat som skal bidra til å utvikle helhetlig og beslutningsrelevant styringsinformasjon for ledelsen. Rollen ligger i skjæringspunktet mellom virksomhetsstyring, analyse, ledelsesbehov,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/70ffc174-a683-4f28-9532-234909c27987",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5218893159&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-12-04",
+   "description": "The Research Department of Statistics Norway invites applications for a two-year fixed-term position in economics, funded by the Research Council of Norway through \"Match effects and matchmaking in education\" (MatchEd, project no. 358940). The position is…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/51691aec-9a64-46e7-97e5-b97c5adbe932",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5206500802&language=en&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-11-10",
    "matched": [
-    "analyst",
-    "dashboard",
-    "power bi",
-    "python",
-    "sql",
-    "visualisering"
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "66c6a493-6db7-4cc5-9c1b-2629010c1a01",
+   "company": "Universitetet i Oslo",
+   "title": "Forskningsrådgiver",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-07",
+   "fit": 2,
+   "description": "Om stillingen Matematisk institutt søker dyktig og motivert forskningsrådgiver til fast stilling. Stillingen gir gode muligheter for både faglig og personlig utvikling, og en unik anledning til å bygge og videreutvikle både fagmiljøet forskningsadministrasjon…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/66c6a493-6db7-4cc5-9c1b-2629010c1a01",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312320",
+   "published": "2026-11-24",
+   "matched": [
+    "statistikk"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -960,7 +1106,6 @@
    "apply_url": "https://candidate.webcruiter.com/cv?advertid=5203226463&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-11-27",
    "matched": [
-    "ki-",
     "kunstig intelligens"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -986,6 +1131,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "c68a708f-0da7-430b-b1af-e2cfbab8ed9f",
+   "company": "Romerike Trainee",
+   "title": "Trainee",
+   "type": "Trainee",
+   "location": "Lillestrøm",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-31",
+   "fit": 2,
+   "description": "Romerike Trainee er et samarbeid mellom flere kommuner og selskaper på Romerike, med kontor i Lillestrøm. Vi tilbyr et unikt traineeprogram for nyutdannede som ønsker å utvikle bred og samfunnsnyttig kompetanse innen offentlig sektor. Som trainee hos Romerike…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c68a708f-0da7-430b-b1af-e2cfbab8ed9f",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216186862&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-11-26",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "65af5209-d985-4055-bb4e-b6e6b5a65cd3",
    "company": "Telenor Norge",
    "title": "Platform Engineer – Core Automation",
@@ -999,49 +1163,8 @@
    "apply_url": "https://kollegia.no/jobs/qd73k8rrgty5xw1s1yp9pea7zn8j22wb?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-11-10",
    "matched": [
+    "python",
     "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "8ee9a877-2e6d-4266-a503-7c646c2ea766",
-   "company": "Appfarm ",
-   "title": "AI Engineer",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": null,
-   "fit": 2,
-   "description": "We're expanding the team and looking for an engineer who wants real ownership of how we build out Appfarm AI. Some days, that means evaluating the latest foundation models. Most days, it means building the platform around them - improving the builder…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8ee9a877-2e6d-4266-a503-7c646c2ea766",
-   "apply_url": "https://thehub.io/jobs/6b129b947d0f0240f6431246",
-   "published": "2026-12-04",
-   "matched": [
-    "ai-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "3810fea6-f232-4379-9ac9-134057355bac",
-   "company": "Leger Uten Grenser",
-   "title": "Data Architect",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": null,
-   "fit": 2,
-   "description": "About the Role This role plays a key part in advancing MSF’s efforts to enhance quality, consistency and coherence across benchmarking services for the wider MSF movement. It supports the strategic direction of the Benchmarking Unit (BMU) by strengthening how…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3810fea6-f232-4379-9ac9-134057355bac",
-   "apply_url": "https://kollegia.no/jobs/qd74g3t5bjtez92th2h34k4j818kh9d6?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-12-03",
-   "matched": [
-    "ai-",
-    "data engineer",
-    "data science",
-    "power bi",
-    "sql"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1079,27 +1202,7 @@
    "apply_url": "",
    "published": "2026-11-16",
    "matched": [
-    "ai-",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "8a08402e-8159-4629-a6ec-2b80c81c6e84",
-   "company": "Photoncycle",
-   "title": "Test Engineer",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No (a plus)",
-   "deadline": "Snarest",
-   "fit": 2,
-   "description": "Solar panels make plenty of power in summer and very little in winter, when we need it most. Photoncycle solves that for homes: we store energy from the summer sun so it can be used all winter for electricity, heat and hot water, and sell the surplus to the…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8a08402e-8159-4629-a6ec-2b80c81c6e84",
-   "apply_url": "https://thehub.io/jobs/6b10b1e94f7c9d765e0d5920",
-   "published": "2026-12-03",
-   "matched": [
-    "data analysis",
+    "python",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -1137,6 +1240,23 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5268be0b-a324-42de-bff2-14ab42817ab7",
    "apply_url": "https://candidate.webcruiter.com/cv?advertid=5207713808&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-11-30",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "3826e926-82e1-4988-ba0a-8dde459c030b",
+   "company": "Ansettr",
+   "title": "Vil du bygge fremtidens plattform for sikker kommunikasjon? Skytale søker fullstack-utvikler med .NET og React Native (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2026-12-07",
+   "fit": 1,
+   "description": "Skytale lager kryptert kommunikasjon som myndigheter og virksomheter stoler på i både fred og krise. Nå lanserer vi flere nye produkter og søker en fullstack-utvikler med erfaring fra .NET og React Native. Skytale er et norsk teknologiselskap som lager…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3826e926-82e1-4988-ba0a-8dde459c030b",
+   "apply_url": "https://skytale.ansettr.no/ledige-stillinger/pilestredet/fullstack-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-11-16",
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1197,25 +1317,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "e6235945-eed6-4dd3-8870-f24671289248",
-   "company": "DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING",
-   "title": "Vil du gjøre en forskjell i offentlige anskaffelser? Bli med og skap mer datadrevne løsninger",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-09",
-   "fit": 1,
-   "description": "Gjennom effektiv ressursbruk i offentlig sektor kan vi løse enda flere oppgaver for fellesskapet og støtte opp om viktige samfunnsmål. Dette er kjernen av samfunnsoppdraget vårt i DFØ! For å realisere visjonen om effektiv ressursbruk i offentlig sektor jobber…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e6235945-eed6-4dd3-8870-f24671289248",
-   "apply_url": "https://direktoratet.contactrh.com/jobs/14035/44596170/nb_NO",
-   "published": "2026-11-25",
-   "matched": [
-    "dataanalyse"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "44529042-4dba-4e5b-a3f7-1f810b5e3a79",
    "company": "Norwegian Military Academy, Norwegian Armed Forces",
    "title": "Researcher in Wargaming",
@@ -1246,6 +1347,7 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/312141",
    "published": "2026-11-20",
    "matched": [
+    "statistics",
     "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -1282,6 +1384,7 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/307984",
    "published": "2026-10-30",
    "matched": [
+    "statistics",
     "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -1307,6 +1410,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "a8f2fba0-e70a-4040-9992-e3ceffaa8273",
+   "company": "Politihøgskolen",
+   "title": "Rådgiver / seniorrådgiver IT",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2026-12-13",
+   "fit": 1,
+   "description": "Om stillingen Ved Avdeling for strategi og virksomhetsstyring, Seksjon for IT og Digitalisering, er det ledig en fast stilling som rådgiver/seniorrådgiver. Vi søker en rådgiver som kan være bindeledd mellom forretning og IT med fokus på forbedringer på tvers…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/a8f2fba0-e70a-4040-9992-e3ceffaa8273",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/310674",
+   "published": "2026-11-20",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
    "id": "01342506-b428-4518-a4af-d1cb887ca8e6",
    "company": "University of Oslo",
    "title": "PhD Research Fellowship in Political Science (3-4 years)",
@@ -1320,6 +1442,7 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/311670",
    "published": "2026-11-17",
    "matched": [
+    "statistics",
     "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -1340,45 +1463,6 @@
    "published": "2026-11-24",
    "matched": [
     "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "185b27a1-b248-45b1-b197-2734bc681225",
-   "company": "University of Oslo",
-   "title": "Researcher position in computational chemistry",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-15",
-   "fit": 1,
-   "description": "About the position We invite applications for a Researcher position in computational chemistry, available at the Hylleraas centre, Department of Chemistry. The position is for a period of 2 years. Starting date no later than 01.03.2027. Place of work is…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/185b27a1-b248-45b1-b197-2734bc681225",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312323",
-   "published": "2026-11-24",
-   "matched": [
-    "machine learning",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "567bb29a-9106-4353-b247-fb402aea0700",
-   "company": "University of Oslo",
-   "title": "Principal Engineer in Brain Fluid Research",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-16",
-   "fit": 1,
-   "description": "About the position We invite applications for a 100% position as Principal Engineer (SKO 1085) supporting the biological research programme at the K.G. Jebsen Centre for Brain Fluid Research. The position is affiliated with the Department of Neurosurgery,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/567bb29a-9106-4353-b247-fb402aea0700",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312793",
-   "published": "2026-12-02",
-   "matched": [
-    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1434,49 +1518,7 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/9a746fd2-7a2e-4ba4-a211-6c786c5fedaf",
    "apply_url": "https://candidate.webcruiter.com/cv?advertid=5219757901&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-12-04",
-   "matched": [
-    "ki-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "b1c9c469-247c-48d9-b375-673ff6565b60",
-   "company": "Apex Ai As",
-   "title": "Bli med på AI-revolusjonen! APEX Ai AS søker sulten selger (Fastlønn + Provisjon + Mulighet for eierandel)",
-   "type": "Full-time",
-   "location": "Asker",
-   "norwegian": "Yes",
-   "deadline": "2026-12-20",
-   "fit": 1,
-   "description": "AI endrer måten bedrifter jobber på. APEX Ai AS er med på å drive utviklingen. Vi opplever en stor interesse for våre løsninger og trenger nå to selgere som elsker å presentere og få avtaler. Hva vi ser etter Hvem ser vi etter? Vi ser etter deg som elsker…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b1c9c469-247c-48d9-b375-673ff6565b60",
-   "apply_url": "",
-   "published": "2026-11-01",
-   "matched": [
-    "ai-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "93bfbf5d-2cf2-4e56-9733-fe8c9369e4ad",
-   "company": "University of Oslo",
-   "title": "Researcher in Molecular Cell Biology SKO 1109",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-21",
-   "fit": 1,
-   "description": "About the position / About the job A reseracher position is available in the Autophagy group ( https://ous-research.no/simonsen ) at the Department of Molecular Cell Biology, Institute of Cancer Research, Oslo University Hospital. The position is also…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/93bfbf5d-2cf2-4e56-9733-fe8c9369e4ad",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312663",
-   "published": "2026-11-30",
-   "matched": [
-    "data analysis",
-    "statistics",
-    "visualization"
-   ],
+   "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -1500,25 +1542,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "c06da957-4361-4ea5-9f97-b03894795d79",
-   "company": "Forsvarsstaben",
-   "title": "Vil du bidra til utvikling og digitalisering av regnskap?",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-21",
-   "fit": 1,
-   "description": "Vil du være med på utviklingen av Forsvarsstaben og Forsvaret? Har du kunnskap og erfaring med digitalisering av prosesser? Forsvarsstaben (FST) har på vegne av Forsvarssjefen (FSJ) utøvende myndighet for ledelse og styring av Forsvaret. FST skal sørge for at…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c06da957-4361-4ea5-9f97-b03894795d79",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215756860&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-12-03",
-   "matched": [
-    "power bi"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "817173c6-24b8-42ce-b89c-30dea16778db",
    "company": "Universitetet i Oslo",
    "title": "Forsker - 10% stilling IEMF - HLK",
@@ -1533,26 +1556,6 @@
    "published": "2026-12-01",
    "matched": [
     "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "7bc5149e-524d-49bd-97c2-50f9d2c10f57",
-   "company": "University of Oslo",
-   "title": "Postdoctoral Research Fellow in Surface Science",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-23",
-   "fit": 1,
-   "description": "About the position Postdoctoral Research Fellow position is available at Department of Chemistry, University of Oslo. The appointment is a full-time position and is for a period of four years (25 % of which is devoted to required duties, in the form of…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7bc5149e-524d-49bd-97c2-50f9d2c10f57",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312543",
-   "published": "2026-12-02",
-   "matched": [
-    "python",
-    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1647,26 +1650,7 @@
    "matched": [
     "data analysis",
     "python",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "51691aec-9a64-46e7-97e5-b97c5adbe932",
-   "company": "Research Department, Statistics Norway",
-   "title": "Postdoctoral Researcher in Economics of Education",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2027-01-03",
-   "fit": 1,
-   "description": "The Research Department of Statistics Norway invites applications for a two-year fixed-term position in economics, funded by the Research Council of Norway through \"Match effects and matchmaking in education\" (MatchEd, project no. 358940). The position is…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/51691aec-9a64-46e7-97e5-b97c5adbe932",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5206500802&language=en&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-10",
-   "matched": [
-    "statistics"
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1727,25 +1711,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "738c9d9f-2074-4302-b1f6-d2759d1a2036",
-   "company": "Statens graderte plattformtjenester (SGP)",
-   "title": "Seksjonssjef - Utvikleropplevelse",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2027-01-04",
-   "fit": 1,
-   "description": "Vil du gjøre det enkelt, effektivt og sikkert for utviklingsteam å levere på Norges mest kritiske plattformer? Statens graderte plattformtjenester (SGP) utvikler og drifter Norges mest kritiske plattform for digital kommunikasjon og samhandling - i fred,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/738c9d9f-2074-4302-b1f6-d2759d1a2036",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312719",
-   "published": "2026-12-02",
-   "matched": [
-    "ki-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "2e922010-9cc4-450a-be6d-f8181aef220a",
    "company": "Statsbygg",
    "title": "Backend-utvikler",
@@ -1758,28 +1723,7 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2e922010-9cc4-450a-be6d-f8181aef220a",
    "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215603199&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-12-02",
-   "matched": [
-    "ki-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "66c6a493-6db7-4cc5-9c1b-2629010c1a01",
-   "company": "Universitetet i Oslo",
-   "title": "Forskningsrådgiver",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2027-01-07",
-   "fit": 1,
-   "description": "Om stillingen Matematisk institutt søker dyktig og motivert forskningsrådgiver til fast stilling. Stillingen gir gode muligheter for både faglig og personlig utvikling, og en unik anledning til å bygge og videreutvikle både fagmiljøet forskningsadministrasjon…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/66c6a493-6db7-4cc5-9c1b-2629010c1a01",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312320",
-   "published": "2026-11-24",
-   "matched": [
-    "statistikk"
-   ],
+   "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -1797,26 +1741,8 @@
    "apply_url": "https://kollegia.no/jobs/qd74yq9shc2yw6zfk8xsems9rn8jx8h8?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-11-23",
    "matched": [
+    "python",
     "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "6351830b-55a0-4243-8007-5d54b9f62d0e",
-   "company": "Assessit",
-   "title": "Forretningsutvikler - Coor Service Management AS",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2027-01-11",
-   "fit": 1,
-   "description": "Vil du lede prosjekter på tvers av hele Coor? Coor er et nordisk konsern innen facility management og leverer blant annet eiendomsdrift, mat og drikke og renholdstjenester. I Coor Norge har avdelingen Projects & Integrations ansvaret for selskapets viktigste…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6351830b-55a0-4243-8007-5d54b9f62d0e",
-   "apply_url": "https://kollegia.no/jobs/qd7d7vqjng264mk8233r58r1b98k8s64?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-11-28",
-   "matched": [
-    "ai-"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1835,28 +1761,8 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/312473",
    "published": "2026-12-03",
    "matched": [
-    "ki-",
     "kunstig intelligens",
     "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "6f5deb3b-e275-4b7e-a079-54d27ddd5595",
-   "company": "University of Oslo",
-   "title": "PhD Research Fellowships in Economics",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2027-01-15",
-   "fit": 1,
-   "description": "About the positions The Department of Economics invites applications for PhD Research Fellow positions, with a deadline of 15 January 2027. PhD Research Fellows will automatically be admitted to the Faculty of Social Sciences' PhD programme in economics and…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6f5deb3b-e275-4b7e-a079-54d27ddd5595",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/311287",
-   "published": "2026-11-13",
-   "matched": [
-    "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1874,9 +1780,7 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c1b553a8-0e19-4f89-9fc0-8964dfe6825b",
    "apply_url": "https://candidate.webcruiter.com/cv?advertid=5206106086&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-11-20",
-   "matched": [
-    "ki-"
-   ],
+   "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -1894,6 +1798,7 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/312463",
    "published": "2026-12-01",
    "matched": [
+    "statistics",
     "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -1913,6 +1818,7 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/311245",
    "published": "2026-11-13",
    "matched": [
+    "statistics",
     "statistics"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -1951,7 +1857,6 @@
    "apply_url": "https://jobseeker.jobbnorge.no/apply/312920",
    "published": "2026-12-03",
    "matched": [
-    "ai-",
     "data analysis"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -2005,6 +1910,7 @@
    "apply_url": "https://thehub.io/jobs/6a3c705e0ddf507f87b1a084",
    "published": "2026-06-25",
    "matched": [
+    "machine learning",
     "machine learning"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -2041,6 +1947,7 @@
    "apply_url": "https://thehub.io/jobs/6b00df9911b481613b57e865",
    "published": "2026-11-21",
    "matched": [
+    "python",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -2060,25 +1967,6 @@
    "apply_url": "https://thehub.io/jobs/6b0a1a5c00e34177315e10cd",
    "published": "2026-11-28",
    "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "bf2ead77-ab7c-4af5-83de-7d79d614a3d7",
-   "company": "Axo Group",
-   "title": "AI-first Product Engineer",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No (a plus)",
-   "deadline": null,
-   "fit": 1,
-   "description": "Rollen Du blir en del av teknologiavdelingen vår og jobber tett med det kommersielle produktteamet i forretningsområdet Money & Volume til daglig. Du får et reelt ansvar for produktutvikling i hele stacken, frontend og backend, fra idé til produksjon. Din…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bf2ead77-ab7c-4af5-83de-7d79d614a3d7",
-   "apply_url": "https://kollegia.no/jobs/qd74zjmhe4rd7nz8fwrbjg2fqn8kc8ed?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-11-30",
-   "matched": [
-    "ai-"
-   ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -2113,6 +2001,7 @@
    "apply_url": "https://thehub.io/jobs/6a3486c365d50d96762f7eaa",
    "published": "2026-06-19",
    "matched": [
+    "python",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -2136,25 +2025,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "60efcd70-07a1-4cc2-8d2d-80dcc84db38a",
-   "company": "Done.ai Norway",
-   "title": "Fast-track til mellomleder, operativ rolle i Nordens raskest voksende AI-, fintech- og SaaS-selskaper",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "Fast-track til mellomleder — operativ rolle i konsernet Bli vår neste mellomleder. Du starter operativt, i et av Nordens raskest voksende AI-, fintech- og SaaS-selskaper. Done.ai er et nordisk, børsnotert konsern på Nasdaq First North som bygger Done OS — et…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/60efcd70-07a1-4cc2-8d2d-80dcc84db38a",
-   "apply_url": "https://app.vilect.com/positions/12108?utm_source=Nav#apply-form",
-   "published": "2026-09-25",
-   "matched": [
-    "ai-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "ce5e707c-d0a7-4170-bd76-703372577cca",
    "company": "Kongsberg Digital",
    "title": "Data & Platform Architect",
@@ -2168,7 +2038,6 @@
    "apply_url": "https://thehub.io/jobs/6ae13be4519c07ea1d59a143",
    "published": "2026-10-28",
    "matched": [
-    "ai-",
     "data engineer"
    ],
    "source": "arbeidsplassen.nav.no",
@@ -2188,26 +2057,8 @@
    "apply_url": "https://norfund.ansettr.no/ledige-stillinger/oslo-sentrum/senior-fullstack-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
    "published": "2026-11-18",
    "matched": [
-    "ai-",
     "sql"
    ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "f9232a23-7de5-4b6d-8a8b-11a083165e00",
-   "company": "Cruit AS",
-   "title": "Frequentis - Technical Solution Consultant – Digital Tower ATM",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No (a plus)",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "Help shape the technology behind safe and reliable air traffic operations. At Frequentis, we develop technology that supports some of the world's most critical operations. Now we're looking for an experienced Technical Solution Consultant to play a key role…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f9232a23-7de5-4b6d-8a8b-11a083165e00",
-   "apply_url": "https://kollegia.no/jobs/qd78ahfzwkfdj40m1j01aj1d598jrkga?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-11-23",
-   "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -2268,25 +2119,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "c0cc3acc-c63d-48b1-a256-b167f0dcf707",
-   "company": "Snakk Teknologi AS",
-   "title": "B2B-selger hos Snakk.ai – selg AI og programvare, jobb remote",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "God på salg? Selg AI og programvare som gjør kundens hverdag enklere. Hos Snakk får du jobbe remote med kalde og varme leads, booke egne møter og følge salget helt i mål. Stillingen er på ren provisjon uten fastlønn, med mulighet for høy inntekt når du…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c0cc3acc-c63d-48b1-a256-b167f0dcf707",
-   "apply_url": "",
-   "published": "2026-12-01",
-   "matched": [
-    "ai-"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "5790b210-026b-427a-ae66-b8ff764178f9",
    "company": "Ansettr AS",
    "title": "Bygg AI-produkter som når millioner av lesere! Amedia søker Senior AI-produktutvikler (Søk uten CV og søknadsbrev)",
@@ -2300,9 +2132,9 @@
    "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/senior-ai-produktutvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
    "published": "2026-12-02",
    "matched": [
-    "ai-",
     "python",
-    "språkmodell"
+    "språkmodell",
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -2355,7 +2187,7 @@
    "apply_url": "https://kollegia.no/jobs/qd75ab9egz2tj620sn5zsm76nh8kc0sp?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-12-01",
    "matched": [
-    "ai-",
+    "python",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",

@@ -1,0 +1,11 @@
+{
+  "id": "default",
+  "name": "Data & AI (default)",
+  "fields": ["data_ai"],
+  "keywords": ["data science", "machine learning", "python", "statistics", "tableau", "streamlit"],
+  "exclude": [],
+  "level": "student",
+  "regions": ["Oslo area"],
+  "avoid_norwegian": false,
+  "output": "jobs.json"
+}

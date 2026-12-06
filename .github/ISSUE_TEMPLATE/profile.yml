@@ -1,0 +1,73 @@
+name: Create or update my Job Radar profile
+description: Tell Job Radar what kind of jobs you want. After approval, GitHub builds your personal job list and replies with your link.
+title: "Profile: "
+labels: ["profile"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This form is public.** Use a nickname, and write only job interests. Never include your full name, email, phone or other personal details.
+        To change your profile later, edit this issue. To delete it, close the issue.
+  - type: input
+    id: nickname
+    attributes:
+      label: Nickname
+      description: "Used in your link: lowercase letters, numbers and dashes, 2–30 characters (e.g. anna-helse)."
+      placeholder: anna-helse
+    validations:
+      required: true
+  - type: checkboxes
+    id: fields
+    attributes:
+      label: Fields
+      description: Choose one or more.
+      options:
+        - label: Data, IT and AI
+        - label: Social science, policy and research
+        - label: Health and public health
+        - label: Economics, finance and accounting
+        - label: Education and teaching
+        - label: Engineering and technology
+  - type: textarea
+    id: keywords
+    attributes:
+      label: Extra search words
+      description: Comma-separated words that describe jobs you want (Norwegian and English both work).
+      placeholder: folkehelse, epidemiologi, public health, NGO, policy
+  - type: textarea
+    id: exclude
+    attributes:
+      label: Words to exclude
+      description: Comma-separated. Jobs with these words in the title are hidden.
+      placeholder: salg, selger, renhold
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options:
+        - Student / summer job / internship
+        - New graduate / junior
+        - Experienced
+    validations:
+      required: true
+  - type: checkboxes
+    id: regions
+    attributes:
+      label: Locations
+      options:
+        - label: Oslo area
+        - label: Bergen
+        - label: Trondheim
+        - label: Stavanger
+        - label: Drammen
+        - label: Kristiansand
+        - label: Tromsø
+  - type: dropdown
+    id: norwegian
+    attributes:
+      label: Norwegian language
+      options:
+        - Jobs that require Norwegian are fine
+        - Rank jobs that require Norwegian lower
+    validations:
+      required: true

@@ -111,3 +111,14 @@ dialog menu { display: flex; justify-content: flex-end; gap: 8px; margin: 4px 0 
   td.fit { text-align: left; }
   td .v { min-width: 0; overflow-wrap: anywhere; }
 }
+
+/* profile bar */
+.profilebar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.profilebar label { font-size: 12px; font-weight: bold; opacity: .85; }
+.profilebar select { max-width: 100%; border: 0; }
+.ghost { color: #fff; border: 1px solid rgba(255,255,255,.55); border-radius: 6px; padding: 6px 10px; text-decoration: none; font-weight: bold; font-size: 13px; }
+.ghost:hover { background: rgba(255,255,255,.12); }
+.pinfo { margin: 6px 0 0; font-size: 12px; opacity: .85; max-width: 820px; }
+.pinfo:empty { display: none; }
+.brand { min-width: 0; max-width: 100%; }
+.profilebar select { flex: 1 1 220px; min-width: 0; max-width: 460px; text-overflow: ellipsis; }

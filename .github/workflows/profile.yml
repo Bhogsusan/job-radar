@@ -1,0 +1,88 @@
+name: Profile from issue
+
+# A friend submits the "profile" issue form. Nothing happens until the repo owner adds the
+# "approved" label. After that, edits to the issue update the profile, and closing it deletes it.
+on:
+  issues:
+    types: [labeled, edited, closed, reopened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: job-radar-write
+  cancel-in-progress: false
+
+jobs:
+  profile:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'profile') &&
+      contains(github.event.issue.labels.*.name, 'approved') &&
+      (github.event.action != 'labeled' ||
+       (github.event.label.name == 'approved' && github.event.sender.login == github.repository_owner))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Save or delete profile
+        id: prof
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ACTION: ${{ github.event.action == 'closed' && 'delete' || 'save' }}
+        run: |
+          set -o pipefail
+          if python scripts/profile_from_issue.py > out.txt 2> err.txt; then
+            echo "id=$(cat out.txt)" >> "$GITHUB_OUTPUT"
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            cat err.txt
+          fi
+
+      - name: Explain the problem on the issue
+        if: steps.prof.outputs.ok == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "Could not create the profile:"; echo; echo '```'; cat err.txt; echo '```'; echo; echo "Edit the issue to fix it, and it will be tried again."; } > msg.md
+          gh issue comment ${{ github.event.issue.number }} --body-file msg.md
+          exit 1
+
+      - name: Restore job details cache
+        uses: actions/cache@v4
+        with:
+          path: data/details_cache.json
+          key: details-${{ github.run_id }}
+          restore-keys: details-
+
+      - name: Build job lists
+        run: python scripts/fetch_jobs.py
+
+      - name: Commit
+        run: |
+          git config user.name "job-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profiles docs
+          if ! git diff --cached --quiet; then
+            git commit -m "Profile update from issue #${{ github.event.issue.number }}"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Reply with the link
+        if: github.event.action != 'closed'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PID: ${{ steps.prof.outputs.id }}
+        run: |
+          owner="${GITHUB_REPOSITORY%%/*}"; repo="${GITHUB_REPOSITORY#*/}"
+          url="https://${owner,,}.github.io/${repo}/?p=${PID}"
+          printf 'Your Job Radar profile is ready (the page can take 1–2 minutes to update):\n\n%s\n\nIt refreshes every morning. Edit this issue to change the profile, or close it to delete it.\n' "$url" > msg.md
+          gh issue comment ${{ github.event.issue.number }} --body-file msg.md

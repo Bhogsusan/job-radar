@@ -4,7 +4,16 @@
 
   const STATUSES = ["Done", "Near deadline", "Weeks left", "Closed / skip"];
   const CLS = { "Done": "s-done", "Near deadline": "s-near", "Weeks left": "s-weeks", "Closed / skip": "s-closed" };
-  const KEY = { status: "jr.status", comments: "jr.comments", manual: "jr.manual", lastVisit: "jr.lastVisit", filters: "jr.filters" };
+  // ?p=<nickname> selects a profile; no parameter = the default profile
+  const params = new URLSearchParams(location.search);
+  const PID = /^[a-z0-9-]{2,30}$/.test(params.get("p") || "") ? params.get("p") : "";
+  const DATA_URL = PID ? `p/${PID}.json` : "jobs.json";
+  const pre = PID ? `jr.p.${PID}.` : "jr."; // default keeps the original keys
+  const KEY = { status: pre + "status", comments: pre + "comments", manual: pre + "manual", lastVisit: pre + "lastVisit", filters: pre + "filters" };
+  // repo for the "Create my profile" link, e.g. bhogsusan.github.io/job-radar -> bhogsusan/job-radar
+  const REPO = /\.github\.io$/.test(location.hostname)
+    ? `${location.hostname.split(".")[0]}/${location.pathname.split("/")[1]}`
+    : "Bhogsusan/job-radar";
 
   // ---------- storage (never throws) ----------
   function load(k, fallback) {
@@ -171,11 +180,39 @@
   });
 
   // ---------- load ----------
-  fetch("jobs.json", { cache: "no-cache" })
+  // ---------- profiles ----------
+  $("#newProfile").href = `https://github.com/${REPO}/issues/new?template=profile.yml`;
+  const switcher = $("#profile");
+  switcher.addEventListener("change", () => {
+    const v = switcher.value;
+    location.search = v ? `?p=${encodeURIComponent(v)}` : "";
+  });
+  fetch("p/index.json", { cache: "no-cache" })
+    .then((r) => r.ok ? r.json() : { profiles: [] })
+    .catch(() => ({ profiles: [] }))
+    .then((idx) => {
+      const opts = [`<option value="">Data & AI (default)</option>`].concat(
+        (idx.profiles || []).map((p) => `<option value="${esc(p.id)}">${esc(p.name)} · ${esc((p.fields || []).join(", "))}</option>`));
+      switcher.innerHTML = opts.join("");
+      switcher.value = PID;
+    });
+
+  function showProfile(p) {
+    const el = $("#profileInfo");
+    if (!p) { el.textContent = ""; return; }
+    const bits = [(p.fields || []).join(", "), (p.regions || []).join(", "),
+      { student: "Student / summer job", graduate: "New graduate", experienced: "Experienced" }[p.level] || ""];
+    if (p.keywords && p.keywords.length) bits.push("words: " + p.keywords.join(", "));
+    el.textContent = bits.filter(Boolean).join(" · ");
+  }
+
+  fetch(DATA_URL, { cache: "no-cache" })
     .then((r) => r.ok ? r.json() : Promise.reject(r.status))
-    .catch(() => ({ jobs: [] }))
+    .catch(() => ({ jobs: [], missing: true }))
     .then((data) => {
       feed = data || { jobs: [] };
+      if (feed.missing && PID) $("#empty").textContent = `No list for profile "${PID}" yet. If you just created it, wait a few minutes and reload.`;
+      showProfile(feed.profile);
       render();
       save(KEY.lastVisit, new Date().toISOString().slice(0, 10));
     });

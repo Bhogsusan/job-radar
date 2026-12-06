@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Job Radar</title>
-<meta name="description" content="Relevant data, AI and internship jobs in the Oslo area, collected daily from NAV's public job feed.">
+<meta name="description" content="Personal job lists, collected daily from NAV's public job feed.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%231F3864'/><circle cx='16' cy='16' r='8' fill='none' stroke='white' stroke-width='2'/><circle cx='16' cy='16' r='2.5' fill='white'/></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,7 +13,13 @@
   <div class="wrap">
     <div class="brand">
       <h1>Job Radar</h1>
-      <p class="sub">Data, AI and internship jobs around Oslo · updated daily</p>
+      <p class="sub">Personal job lists from NAV's job feed · updated every morning</p>
+      <div class="profilebar">
+        <label for="profile">Profile</label>
+        <select id="profile" aria-label="Choose profile"><option value="">Data & AI (default)</option></select>
+        <a id="newProfile" class="ghost" href="#" target="_blank" rel="noopener">Create my profile ↗</a>
+      </div>
+      <p class="pinfo" id="profileInfo"></p>
     </div>
     <div class="stats" id="stats" aria-live="polite"></div>
   </div>
