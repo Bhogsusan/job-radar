@@ -1,0 +1,32 @@
+{
+  "_comment": "Edit this file to change what Job Radar looks for. Locations are NAV municipality names in capitals.",
+  "lookback_days": 120,
+  "locations": ["OSLO", "BÆRUM", "ASKER", "LILLESTRØM", "NORDRE FOLLO", "LØRENSKOG"],
+  "title_prefilter": [
+    "intern", "sommer", "summer", "student", "trainee", "graduate", "nyutdannet", "junior",
+    "data", "analy", "ai", "ki", "maskinl", "machine", "learning", "python", "statist",
+    "utvikler", "developer", "engineer", "ingeniør", "digital", "it-", "it ", "bi ", "business intelligence",
+    "innsikt", "insight", "forsk", "research", "scientist", "programm", "software", "systemutvikler"
+  ],
+  "relevance_keywords": [
+    "data science", "datavitenskap", "data scientist", "dataanalytiker", "data analyst", "dataanalyse",
+    "data analysis", "data engineer", "dataingeniør", "maskinlæring", "machine learning", "kunstig intelligens",
+    "artificial intelligence", "ki-", "ai-", "llm", "språkmodell", "statistikk", "statistics", "analytiker",
+    "analyst", "python", "sql", "business intelligence", "power bi", "tableau", "databricks", "dashboard",
+    "visualisering", "visualisation", "visualization", "deep learning", "nlp", "streamlit"
+  ],
+  "skill_keywords": [
+    "python", "sql", " r ", "r/python", "statistikk", "statistics", "machine learning", "maskinlæring",
+    "pytorch", "tensorflow", "tableau", "power bi", "streamlit", "dashboard", "data quality", "datakvalitet",
+    "analyse", "analysis", "survey", "spørreundersøk", "visualis", "c#", "django", "nlp", "ai", "kunstig intelligens"
+  ],
+  "entry_keywords": [
+    "intern", "sommerjobb", "sommerstudent", "summer", "student", "trainee", "graduate", "nyutdannet",
+    "junior", "deltid", "part-time", "deltidsstilling", "studentstilling", "ingen erfaring", "no experience"
+  ],
+  "senior_keywords": [
+    "senior", "lead", "leder", "manager", "head of", "principal", "sjef", "direktør", "director",
+    "arkitekt", "architect", "chief", "partner", "fagansvarlig", "postdoc", "postdoctoral",
+    "postdoktor", "professor", "førsteamanuensis", "forsker", "researcher", "phd", "stipendiat", "doctoral"
+  ]
+}

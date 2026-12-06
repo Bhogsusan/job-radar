@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Radar</title>
+<meta name="description" content="Relevant data, AI and internship jobs in the Oslo area, collected daily from NAV's public job feed.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%231F3864'/><circle cx='16' cy='16' r='8' fill='none' stroke='white' stroke-width='2'/><circle cx='16' cy='16' r='2.5' fill='white'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <h1>Job Radar</h1>
+      <p class="sub">Data, AI and internship jobs around Oslo · updated daily</p>
+    </div>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Filters">
+    <input id="q" type="search" placeholder="Search company, title, description…" aria-label="Search">
+    <select id="fType" aria-label="Job type">
+      <option value="">All types</option>
+      <option>Summer internship</option>
+      <option>Summer job</option>
+      <option>Internship</option>
+      <option>Trainee</option>
+      <option>Part-time</option>
+      <option>Full-time</option>
+      <option>Temporary</option>
+    </select>
+    <select id="fNor" aria-label="Norwegian requirement">
+      <option value="">Norwegian: any</option>
+      <option value="no">Hide "Norwegian required"</option>
+      <option value="en">Only "No"</option>
+    </select>
+    <select id="fFit" aria-label="Minimum fit">
+      <option value="1">Fit: all</option>
+      <option value="2">Fit 2+</option>
+      <option value="3" selected>Fit 3+</option>
+      <option value="4">Fit 4+</option>
+      <option value="5">Fit 5</option>
+    </select>
+    <select id="fStatus" aria-label="Status">
+      <option value="open">Hide closed / skipped</option>
+      <option value="">All statuses</option>
+      <option>Done</option>
+      <option>Near deadline</option>
+      <option>Weeks left</option>
+      <option>Closed / skip</option>
+    </select>
+    <select id="sort" aria-label="Sort">
+      <option value="fit">Sort: best fit</option>
+      <option value="deadline">Sort: deadline</option>
+      <option value="new">Sort: newest</option>
+    </select>
+    <label class="chk"><input id="fNew" type="checkbox"> Only new</label>
+    <div class="actions">
+      <button id="addBtn" type="button">+ Add job</button>
+      <button id="exportBtn" type="button">Export to Excel</button>
+    </div>
+  </section>
+
+  <div class="legend" aria-hidden="true">
+    <span class="pill s-done">Done</span>
+    <span class="pill s-near">Near deadline</span>
+    <span class="pill s-weeks">Weeks left</span>
+    <span class="pill s-closed">Closed / skip</span>
+    <span class="hint">Status and comments are saved only in this browser.</span>
+  </div>
+
+  <div class="tablewrap">
+    <table id="jobs">
+      <thead>
+        <tr>
+          <th>Company</th><th>Job title</th><th>Type</th><th>Location</th>
+          <th>Norwegian required?</th><th>Deadline</th><th>Fit</th><th>Status</th>
+          <th>Short description</th><th>Link</th><th>Comments</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="empty" class="empty" hidden>No jobs match these filters.</p>
+  </div>
+
+  <p class="foot">Source: <a href="https://arbeidsplassen.nav.no" target="_blank" rel="noopener">arbeidsplassen.nav.no</a> public job feed (includes many ads from Jobbnorge, Webcruiter and employer sites). FINN ads can be added with “+ Add job”. Fit is an automatic estimate.</p>
+</main>
+
+<dialog id="addDlg">
+  <form method="dialog" id="addForm">
+    <h2>Add a job</h2>
+    <p class="hint">For ads found on FINN or elsewhere. Saved only in this browser.</p>
+    <label>Company <input name="company" required></label>
+    <label>Job title <input name="title" required></label>
+    <label>Link <input name="link" type="url" placeholder="https://www.finn.no/job/ad/…" required></label>
+    <div class="row2">
+      <label>Type
+        <select name="type"><option>Summer internship</option><option>Internship</option><option>Trainee</option><option>Part-time</option><option>Full-time</option><option>Summer job</option><option>Temporary</option></select>
+      </label>
+      <label>Location <input name="location" value="Oslo"></label>
+    </div>
+    <div class="row2">
+      <label>Norwegian required?
+        <select name="norwegian"><option>Not stated</option><option>Yes</option><option>No</option><option>No (a plus)</option></select>
+      </label>
+      <label>Deadline <input name="deadline" type="date"></label>
+    </div>
+    <div class="row2">
+      <label>Fit (1-5) <input name="fit" type="number" min="1" max="5" value="3"></label>
+      <span></span>
+    </div>
+    <label>Short description <textarea name="description" rows="3"></textarea></label>
+    <menu>
+      <button value="cancel" formnovalidate>Cancel</button>
+      <button value="save" class="primary">Save</button>
+    </menu>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
