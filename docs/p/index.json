@@ -1,14 +1,4 @@
 {
- "updated": "2026-12-06T12:28:11+00:00",
- "profiles": [
-  {
-   "id": "demo-helse",
-   "name": "demo-helse",
-   "fields": [
-    "Social science, policy and research",
-    "Health and public health"
-   ],
-   "count": 474
-  }
- ]
+ "updated": "2026-12-06T12:36:04+00:00",
+ "profiles": []
 }
