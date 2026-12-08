@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:51:39+00:00",
+ "updated": "2026-12-08T16:32:12+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 115,
+ "count": 116,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -66,29 +66,6 @@
     "språkmodell",
     "statistikk",
     "visualisering"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "e2ac5b31-cc57-4f8a-b1d0-510c123a81ec",
-   "company": "Sperton Global AS ",
-   "title": "Machine Learning Engineer – Satellittdata",
-   "type": "Part-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": null,
-   "fit": 5,
-   "description": "Arbeidssted: Oslo, Norge Remote: 0 % Oppdragsperiode: 1. desember 2026 – 31. januar 2027 Arbeidsbelastning: Ca. 80 % (18 timer per uke) Søknadsfrist: 1. desember 2026 Om rollen Har du erfaring med maskinlæring og satellittdata, og ønsker å jobbe med store…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e2ac5b31-cc57-4f8a-b1d0-510c123a81ec",
-   "apply_url": "https://career.sperton.com/jobs/8822460-machine-learning-engineer-satellittdata/applications/new?promotion=2323063-nav-no",
-   "published": "2026-12-01",
-   "matched": [
-    "machine learning",
-    "maskinlæring",
-    "python",
-    "machine learning",
-    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -365,28 +342,28 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "f2696d1f-8345-4814-bc09-b8afd0cc44d2",
-   "company": "Kartverket",
-   "title": "GIS-Utvikler",
+   "id": "2f8901c3-fb53-4e0f-bfdf-bb75bceb8f06",
+   "company": "Sikt – Kunnskapssektorens tjenesteleverandør",
+   "title": "Erfaren Data Engineer",
    "type": "Full-time",
    "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2027-01-07",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-05",
    "fit": 4,
-   "description": "Om stillingen Et kart i 1:50 000 og et i 1:1 000 000 viser det samme landet, men med helt ulikt detaljnivå. Veier må forenkles, bygninger slås sammen og elver glattes ut, uten at kartet mister det viktigste. Dette kalles generalisering. Et av landdivisjonens…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f2696d1f-8345-4814-bc09-b8afd0cc44d2",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/310350",
-   "published": "2026-12-03",
+   "description": "Om stillingen Sikt søker en erfaren data engineer som vil være med å videreutvikle Analyseplattformen, som er kunnskapssektorens felles løsning for datadrevet analyse, beslutningsstøtte og virksomhetsstyring. Plattformen gir institusjonene tilgang til data de…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2f8901c3-fb53-4e0f-bfdf-bb75bceb8f06",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/311128",
+   "published": "2026-12-07",
    "matched": [
-    "dataanalyse",
+    "analytiker",
+    "data engineer",
     "databricks",
     "kunstig intelligens",
-    "maskinlæring",
-    "python",
+    "power bi",
     "python"
    ],
    "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-08"
   },
   {
    "id": "3e3cf1b2-a07c-4945-8012-093968a267f8",
@@ -495,12 +472,12 @@
    "id": "70ffc174-a683-4f28-9532-234909c27987",
    "company": "Strategi og utvikling, Kliniske IKT-Tjenester Sykehuspartner HF",
    "title": "Seniorrådgiver styringsinformasjon og analyse",
-   "type": "Full-time",
+   "type": "Temporary",
    "location": "Oslo",
    "norwegian": "Not stated",
    "deadline": "2027-01-03",
    "fit": 3,
-   "description": "Vi søker en erfaren business analyst til et tidsavgrenset engasjement/vikariat som skal bidra til å utvikle helhetlig og beslutningsrelevant styringsinformasjon for ledelsen. Rollen ligger i skjæringspunktet mellom virksomhetsstyring, analyse, ledelsesbehov,…",
+   "description": "Vi søker en erfaren business analyst til et tidsavgrenset engasjement/vikariat , varighet til 01.05.2028, som skal bidra til å utvikle helhetlig og beslutningsrelevant styringsinformasjon for ledelsen. Rollen ligger i skjæringspunktet mellom…",
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/70ffc174-a683-4f28-9532-234909c27987",
    "apply_url": "https://candidate.webcruiter.com/cv?advertid=5218893159&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
    "published": "2026-12-04",
@@ -557,6 +534,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "2ebf6820-337d-4ddf-83c0-5ccc8f4acecc",
+   "company": "REMA 1000",
+   "title": "REMA 1000 Norge søker Prisanalytiker",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-07",
+   "fit": 3,
+   "description": "Vi søker en analytisk og engasjert prisanalytiker til en fast stilling. Stillingen rapporterer til Leder Pris og vil ha ansvar for å støtte kategori- og innkjøpsteamet med prisstrategi, analyser og gjennomføring i våre prissystemer. Hos oss blir du en del av…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2ebf6820-337d-4ddf-83c0-5ccc8f4acecc",
+   "apply_url": "https://kollegia.no/jobs/qd73wj151w288ekmxn02839kr98knnwr?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-07",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "912744ce-5125-40bc-94a0-fdd1906aff33",
@@ -695,66 +691,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-07"
-  },
-  {
-   "id": "9cfa26aa-311b-45bf-a93a-6b27ad1425b1",
-   "company": "Ansettr AS",
-   "title": "Lyst til å bygge AI-verktøy i et av Norges mest ledende investeringsmiljøer? Norfund søker Senior Backend-utvikler – AI (Søk uten søknadsbrev og CV)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-07",
-   "fit": 2,
-   "description": "I snart tre tiår har Norfund vært et av Norges viktigste og mest effektive virkemidler for bærekraftig økonomisk utvikling i utviklingsland. Vi skal ligge i front på teknologi og analyse, og nå utvider vi teamet som bidrar til at vi lykkes med nettopp det. I…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/9cfa26aa-311b-45bf-a93a-6b27ad1425b1",
-   "apply_url": "https://norfund.ansettr.no/ledige-stillinger/oslo-sentrum/utvikler-ai/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-11-16",
-   "matched": [
-    "databricks",
-    "python",
-    "sql",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "0f1cf4f3-2e8c-4cf3-998f-6b5d27fc41ee",
-   "company": "Ansettr AS",
-   "title": "Mittanbud søker fullstack-utvikler med PHP-kompetanse (Søk uten CV og søknadsbrev)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-07",
-   "fit": 2,
-   "description": "Mittanbud er Skandinavias største formidler av oppdrag til håndverkere. Hver dag gjør vi det enklere for mennesker å finne dyktige fagfolk. Nå søker fullstack-utvikler med PHP-kompetanse til spennende mulighet. Mittanbud ble lansert i Norge i 2009. Siden den…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0f1cf4f3-2e8c-4cf3-998f-6b5d27fc41ee",
-   "apply_url": "https://mittanbud.ansettr.no/ledige-stillinger/oslo-sentrum/fullstack-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-11-16",
-   "matched": [
-    "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "d01f8b3e-31d5-4471-a20e-6dfe1ba49fdb",
-   "company": "Politiets IT-enhet",
-   "title": "Bistå med bemanning til programmet Helhetlig digitalisering i politiet",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-07",
-   "fit": 2,
-   "description": "Om stillingen Politiet skal utvikle seg i takt med samfunnets behov, levere effektive og brukerorienterte tjenester og samtidig opprettholde tillit og trygghet i befolkningen. Økende geopolitisk uro og et mer komplekst aktørbilde skaper større…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d01f8b3e-31d5-4471-a20e-6dfe1ba49fdb",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312011",
-   "published": "2026-11-23",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "42f955b9-1c72-44e9-bc4e-d7a6ce0621ad",
@@ -916,25 +852,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "ce9e8b71-c4c6-4873-a3d8-93f4c58ba280",
-   "company": "NUTRAQ AS",
-   "title": "Shape the Future of Digital Growth at NutraQ",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-18",
-   "fit": 2,
-   "description": "What if you could own the digital customer journey across an international eCommerce business, with the mandate to turn customer insight, technology and commercial opportunities into measurable growth? NutraQ is creating a new Head of eCommerce role to lead…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ce9e8b71-c4c6-4873-a3d8-93f4c58ba280",
-   "apply_url": "https://apply.recman.page/job_post.php?id=493420&path=nav&sub_id=759",
-   "published": "2026-11-18",
-   "matched": [
-    "analyst"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "c65b2061-9493-4282-81f4-2f005ec0d239",
    "company": "Oslo politidistrikt",
    "title": "Politioverbetjent / etterretningsanalytiker",
@@ -1032,6 +949,28 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c2b9e6c2-2122-4070-aa0b-0cad20b0cc27",
+   "company": "University of Oslo",
+   "title": "Researcher in Biostatistics",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2026-12-29",
+   "fit": 2,
+   "description": "About the position We are seeking applicants for a 100% researcher position for 4 years at the Oslo Centre for Biostatistics and Epidemiology (OCBE), Department of Biostatistics, University of Oslo. This is an opportunity to join the research group of Prof.…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c2b9e6c2-2122-4070-aa0b-0cad20b0cc27",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/309589",
+   "published": "2026-12-08",
+   "matched": [
+    "machine learning",
+    "statistics",
+    "machine learning",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "51691aec-9a64-46e7-97e5-b97c5adbe932",
@@ -1170,6 +1109,67 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "88d27aa2-ebf8-49ca-98d1-dc439aa64c44",
+   "company": "Etterretningstjenesten",
+   "title": "Talentprogram Cyberoperasjoner: Vil du jobbe med cyberoperasjoner eller teknisk analyse av digitale trusler?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 2,
+   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppgave er å innhente og bearbeide informasjon om fremmede stater og utenlandske aktører. Det gjør vi blant annet gjennom cyberoperasjoner og teknisk analyse av digitale…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/88d27aa2-ebf8-49ca-98d1-dc439aa64c44",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5218445737&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-08",
+   "matched": [
+    "dataingeniør"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "55a8e93b-4171-4228-a9aa-dfc027475da1",
+   "company": "Krigsskolen, Forsvarets høgskole",
+   "title": "Doktorgrad innen menneskelig dømmekraft og meningsfull kontroll i KI-støttede militære operasjoner",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-19",
+   "fit": 2,
+   "description": "Forsvarets høgskole (FHS) utdanner ledere til Forsvaret. Lederne som utdannes skal kunne lede personell i komplekse og ekstreme situasjoner og samhandle med andre på ulike nivåer i det militære systemet. Militære operasjoner er komplekse, og samhandlingen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/55a8e93b-4171-4228-a9aa-dfc027475da1",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5211291728&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-08",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
+  },
+  {
+   "id": "cda296e3-a932-4b5f-905c-d66de9e8aa6c",
+   "company": "Krigsskolen, Forsvarets høgskole",
+   "title": "Doktorgradsstipendiat innenfor KI for fremtidens geografiske etterretning (GEOINT)",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-19",
+   "fit": 2,
+   "description": "Forsvarets høgskole (FHS) utdanner ledere til Forsvaret. Lederne som utdannes skal kunne lede personell og ta beslutninger i komplekse og ekstreme situasjoner, ofte med et overveldende og uoversiktlig informasjonsbilde. Krigen i Ukraina har vist hvordan…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/cda296e3-a932-4b5f-905c-d66de9e8aa6c",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5211261456&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-08",
+   "matched": [
+    "analytiker",
+    "kunstig intelligens",
+    "maskinlæring",
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "c68a708f-0da7-430b-b1af-e2cfbab8ed9f",
    "company": "Romerike Trainee",
    "title": "Trainee",
@@ -1225,23 +1225,6 @@
     "python",
     "python"
    ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "3826e926-82e1-4988-ba0a-8dde459c030b",
-   "company": "Ansettr",
-   "title": "Vil du bygge fremtidens plattform for sikker kommunikasjon? Skytale søker fullstack-utvikler med .NET og React Native (Søk uten CV og søknadsbrev)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-07",
-   "fit": 1,
-   "description": "Skytale lager kryptert kommunikasjon som myndigheter og virksomheter stoler på i både fred og krise. Nå lanserer vi flere nye produkter og søker en fullstack-utvikler med erfaring fra .NET og React Native. Skytale er et norsk teknologiselskap som lager…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3826e926-82e1-4988-ba0a-8dde459c030b",
-   "apply_url": "https://skytale.ansettr.no/ledige-stillinger/pilestredet/fullstack-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-11-16",
-   "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -1507,6 +1490,23 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "336971df-6a5c-48a7-b714-25669509d99f",
+   "company": "IT, Forsvarets forskningsinstitutt",
+   "title": "Assisterende IT-direktør",
+   "type": "Full-time",
+   "location": "Kjeller",
+   "norwegian": "Not stated",
+   "deadline": "2026-12-20",
+   "fit": 1,
+   "description": "FFI søker en engasjert assisterende IT-direktør som vil spille en sentral rolle i å videreutvikle IT-avdelingen ved Forsvarets forskningsinstitutt (FFI). FFI er forsvarssektorens eget forskningsinstitutt – et sivilt institutt som jobber for å styrke Norges…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/336971df-6a5c-48a7-b714-25669509d99f",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5210187483&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-08",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
+  },
+  {
    "id": "0bf2cf52-45c3-426a-aa7a-2d674768fc0f",
    "company": "Oslo universitetssykehus HF",
    "title": "Forskningsdirektør",
@@ -1765,6 +1765,25 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "b6ac0af2-1a0c-4bb7-8566-b7da096fe9f6",
+   "company": "Norad",
+   "title": "Leder for gjenoppbygging i avdeling Nansen-programmet for Ukraina",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-07",
+   "fit": 1,
+   "description": "Ukraina har siden 2022 vært den største mottakeren av norsk bistand. Nansen-programmet, som ble vedtatt av Stortinget våren 2023, har som formål å bidra til at Ukraina kan beskytte sitt territorium og sin befolkning, opprettholde samfunnskritiske funksjoner…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b6ac0af2-1a0c-4bb7-8566-b7da096fe9f6",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215021380&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-08",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-08"
   },
   {
    "id": "d32d8c45-0845-4ad8-b178-a98724ca0379",
