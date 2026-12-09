@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:32:12+00:00",
+ "updated": "2026-12-09T18:50:15+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 116,
+ "count": 121,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -45,6 +45,30 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "d916ef25-c839-47ba-ad00-780b5e3d0f58",
+   "company": "Seksjon data og innsikt, Oslo kommune, Utdanningsetaten",
+   "title": "Dataanalytiker i Osloskolen",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-05",
+   "fit": 5,
+   "description": "Seksjon data og innsikt har ansvar for å effektivisere og videreutvikle bruken av etatens data om læring, mestring og utvikling. Seksjonen har hovedansvar for at det utvikles og tilgjengeliggjøres innsikt og analyser som understøtter god styring og støtter…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d916ef25-c839-47ba-ad00-780b5e3d0f58",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216551836&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-09",
+   "matched": [
+    "dataanalytiker",
+    "power bi",
+    "python",
+    "sql",
+    "statistikk",
+    "visualisering"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "502e0b8a-1237-4f12-a3f6-1f3530fbbd6f",
@@ -161,48 +185,6 @@
     "databricks",
     "python",
     "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "1cbba2c6-0f8b-4b45-bee3-d2d185b4cd18",
-   "company": "Avdeling for nærings - og miljøstatistikk, Statistisk sentralbyrå",
-   "title": "Medarbeider til statistikk om næringslivets transaksjoner med utlandet",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-08",
-   "fit": 4,
-   "description": "SSB har hovedansvaret for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. Statistikken gir grunnlag for folkeopplysning, beslutningstaking og samfunnsdebatt, og vi har et sterkt fagmiljø og et unikt datamateriale. Nå videreutvikler vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1cbba2c6-0f8b-4b45-bee3-d2d185b4cd18",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212308996&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-25",
-   "matched": [
-    "python",
-    "statistikk",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "81cd2bf6-2fbc-414e-9929-1ba1f55e0e22",
-   "company": "Avdeling for nærings - og miljøstatistikk, Statistisk sentralbyrå",
-   "title": "Medarbeider til statistikk om digitalisering og FoU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-08",
-   "fit": 4,
-   "description": "SSB har hovedansvaret for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. Statistikken gir grunnlag for folkeopplysning, beslutningstaking og samfunnsdebatt, og vi har et sterkt fagmiljø og et unikt datamateriale. Nå videreutvikler vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/81cd2bf6-2fbc-414e-9929-1ba1f55e0e22",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212283316&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-25",
-   "matched": [
-    "python",
-    "statistikk",
-    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -382,28 +364,6 @@
     "dataanalyse",
     "maskinlæring",
     "språkmodell"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "17cd368d-e7c5-4392-b73d-b00cb7c87281",
-   "company": "Kompetansemiljø digital sikkerhet, Nav",
-   "title": "SOC ingeniør",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-08",
-   "fit": 3,
-   "description": "Nav leverer tjenester til 2,8 millioner mennesker og forvalter kjernesystemene i et av verdens beste velferdssamfunn. Det er avgjørende for samfunnet at disse systemene fungerer. Hos Nav kommer hele spekteret av trusselaktører på besøk, fra ensomme…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/17cd368d-e7c5-4392-b73d-b00cb7c87281",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5193710213&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-23",
-   "matched": [
-    "analytiker",
-    "data engineer",
-    "kunstig intelligens",
-    "llm"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -993,6 +953,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "4c9e608f-f7cd-4c85-975b-02edbffd85c0",
+   "company": "Sykehuspartner HF",
+   "title": "Utvikle digitale løsninger for fremtidens helseforskning",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-03",
+   "fit": 2,
+   "description": "Vil du være med på å gjøre det enklere, raskere og tryggere å forske? Vi ser etter en produktutvikler som kan forstå behovene til forskere og klinikere og omsette dem til gode, trygge og brukervennlige digitale løsninger. Stillingen er i produktområdet…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/4c9e608f-f7cd-4c85-975b-02edbffd85c0",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5202912150&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-09",
+   "matched": [
+    "data scientist"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "2f057262-5079-4c50-a482-fcc729360b6c",
    "company": "Forskningsrådet",
    "title": "Seniorrådgiver Analyse og utvikling av internasjonalt samarbeid",
@@ -1224,61 +1203,6 @@
    "matched": [
     "python",
     "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "d35c28f8-a0a6-4882-b8a3-269bb245572d",
-   "company": "Coop",
-   "title": "IT-konsulent på IT Servicesenter",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-08",
-   "fit": 1,
-   "description": "IT Servicesenter er kontaktpunktet for IT henvendelser fra ansatte i Coop. IT Servicesenter håndterer henvendelser som feil, forespørsler og endringsønsker, og har ansvar for ITIL prosessene Incident Management og Request Management. Arbeidssted Grorud. IT…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d35c28f8-a0a6-4882-b8a3-269bb245572d",
-   "apply_url": "https://kollegia.no/jobs/qd7f7bbn1csysd92z0x2qzqxwn8jsp97?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-11-23",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "d32f4dc1-7532-4c65-9dba-9eef1c17dd09",
-   "company": "Oslo politidistrikt",
-   "title": "Spesialetterforsker teknologi",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-08",
-   "fit": 1,
-   "description": "Om stillingen En mann og en kvinne blir pågrepet av politiet i nærheten av et drapsåsted basert på vitneobservasjoner og sporsøk fra en politihund. De to benytter seg av retten sin til ikke å forklare seg for politiet, men under ransakingen av dem finner…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d32f4dc1-7532-4c65-9dba-9eef1c17dd09",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/310851",
-   "published": "2026-11-24",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "ce5464c4-72ff-489f-b9b1-04faf7c5f2d1",
-   "company": "Helse- og omsorgsdepartementet",
-   "title": "Fast stilling som seniorrådgiver knyttet til forskning, prioritering, kompetanse og personellområde",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-08",
-   "fit": 1,
-   "description": "Om avdelingen Avdelingen har hovedansvar for staten sin politikk knyttet til helse- og omsorgstjenesteloven og tannhelsetjenesteloven, herunder omsorgstjenester, fastlegeordningen og øvrige allmennlege tjenester, helsestasjons- og skolehelsetjenesten og…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ce5464c4-72ff-489f-b9b1-04faf7c5f2d1",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312382",
-   "published": "2026-11-24",
-   "matched": [
-    "statistikk"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1733,6 +1657,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "c0da4767-cd89-435e-b06c-9f4da50a752c",
+   "company": "Etterretningstjenesten",
+   "title": "Kontorsjef analyse og produksjon",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-04",
+   "fit": 1,
+   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Etterretningsskolen er en integrert del av Etterretningstjenesten,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c0da4767-cd89-435e-b06c-9f4da50a752c",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5211803115&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-11-18",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "738c9d9f-2074-4302-b1f6-d2759d1a2036",
    "company": "Statens graderte plattformtjenester (SGP)",
    "title": "Seksjonssjef - Utvikleropplevelse",
@@ -1786,6 +1729,42 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "e082d90e-e93b-4544-8c0b-1bda8b3c5679",
+   "company": "Agilera Pharma AS",
+   "title": "IT Support & Operations Specialist",
+   "type": "Full-time",
+   "location": "Kjeller",
+   "norwegian": "Yes",
+   "deadline": "2027-01-07",
+   "fit": 1,
+   "description": "Agilera utvikler og produserer radioaktive legemidler som gir pasienter tilgang til ny og målrettet kreftbehandling. Sammen med våre internasjonale partnere og eiere driver vi utvikling og innovasjon i et marked i rask utvikling. Vi er et kommersielt selskap…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e082d90e-e93b-4544-8c0b-1bda8b3c5679",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5221396418&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-09",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "0fcb376f-a9fb-4219-b094-220db43f50a0",
+   "company": "Oslo politidistrikt",
+   "title": "Pb 3/2 etterforskere spesiallovgivning",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-08",
+   "fit": 1,
+   "description": "Om stillingen Felles enhet for etterretning og etterforskning (FEE) ved Oslo politidistrikt samler ulike spesialiserte fagmiljøer med ansvarsområder innen etterretning og etterforskning for hele politidistriktet. Vi søker motiverte og faglige sterke…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0fcb376f-a9fb-4219-b094-220db43f50a0",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312469",
+   "published": "2026-12-09",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "d32d8c45-0845-4ad8-b178-a98724ca0379",
    "company": "Noria Group AS",
    "title": "Seniorkonsulent (Seniorutvikler)",
@@ -1806,6 +1785,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "f93576a2-e49c-44c7-8b1c-7dddb759eb4c",
+   "company": "Norad",
+   "title": "Senior kommunikasjonsrådgiver, internkommunikasjon",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Blir du motivert av å gjøre en forskjell for verden, og brenner for god kommunikasjon? Da kan du være den nye kollegaen vi søker etter. Norad er direktoratet for utviklingssamarbeid. Norad har 350 ansatte og har ansvar for store deler av den norske bistanden…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f93576a2-e49c-44c7-8b1c-7dddb759eb4c",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5220909215&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-09",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "7ceb08d1-616e-4998-bac9-d55b61844d97",
    "company": "Digitaliserings- og forvaltningsdepartementet (DFD)",
    "title": "Seniorrådgiver/utredningsleder - KI-politikk og samordning av digital sikkerhet",
@@ -1824,6 +1822,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "5aba8c0f-9c98-42ae-9012-eff05c8c7b75",
+   "company": "Universitetet i Oslo",
+   "title": "Seksjonssjef- Seksjon for samlinger, anskaffelser og metadata",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-15",
+   "fit": 1,
+   "description": "Om stillingen Vil du lede et fagområde i rask utvikling, der kunstig intelligens, bærekraft og sikker tilgang til kunnskap setter nye premisser for hvordan universitetsbiblioteket bygger og forvalter samlinger, anskaffelser og metadata? Vi søker en faglig…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5aba8c0f-9c98-42ae-9012-eff05c8c7b75",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313075",
+   "published": "2026-12-09",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "c1b553a8-0e19-4f89-9fc0-8964dfe6825b",
@@ -2044,6 +2061,23 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "b17ad1c7-09da-41ea-99a4-d16e1246f554",
+   "company": "Webstep",
+   "title": "Senior Java/Kotlin-utvikler",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": null,
+   "fit": 1,
+   "description": "Du har sannsynligvis jobbet med noen systemer som har vokst seg større og mer kompliserte enn noen opprinnelig hadde tenkt. Du vet at god systemutvikling handler om mer enn å implementere neste feature. Det handler om arkitektur, gode tekniske valg og å…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b17ad1c7-09da-41ea-99a4-d16e1246f554",
+   "apply_url": "https://kollegia.no/jobs/qd7chbykzrq7awntmmfv49jq9s8kqve0?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-02",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
   },
   {
    "id": "3b6b6f2f-9273-4dc7-bcc8-3dfabad625a0",
@@ -2301,6 +2335,61 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-07"
+  },
+  {
+   "id": "fe3a587c-199d-49de-b366-77888e896d7e",
+   "company": "Sperton Global AS ",
+   "title": "Platform Engineer – Storage & Compute",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Arbeidssted: Fornebu eller Oslo Arbeidsform: Hybrid (2–3 dager på kontoret på Fornebu per uke) Oppdragsperiode: 4. januar – 14. desember 2027 Søknadsfrist: 13. desember 2026 Om oppdraget Vil du kombinere din kompetanse innen lagring og infrastruktur med…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/fe3a587c-199d-49de-b366-77888e896d7e",
+   "apply_url": "https://career.sperton.com/jobs/8851698-platform-engineer-storage-compute/applications/new?promotion=2332338-nav-no",
+   "published": "2026-12-06",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "278d6d77-8072-4201-9111-b21c8733428a",
+   "company": "Webstep",
+   "title": "Senior .NET-utvikler",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Du har vært med lenge nok til å vite at den vanskeligste delen av systemutvikling sjelden er selve kodingen. Det handler om å forstå hva kunden faktisk trenger, ta gode tekniske valg og bygge løsninger som fungerer også når kravene endrer seg. Nå er…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/278d6d77-8072-4201-9111-b21c8733428a",
+   "apply_url": "https://kollegia.no/jobs/qd7698gge5kpmqjr0gq3nmq6098kqj98?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-02",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
+  },
+  {
+   "id": "b07ec03a-c1ca-449b-abf8-9066554e33eb",
+   "company": "Ansettr",
+   "title": "Ta eierskap til AI-gatewayen som gir hele Amedia tilgang til språkmodeller! Amedia søker senior backendutvikler til AI-plattformen (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Alle språkmodellene i Amedia går gjennom én AI-gateway, og nå trenger den en ny eier. Bli med og bygg infrastrukturen som gir hele Amedia tilgang til modeller som Gemini og Claude! Amedia er Norges største utgiver av redaktørstyrte medier, med over 100 aviser…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b07ec03a-c1ca-449b-abf8-9066554e33eb",
+   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/senior-backend-ai-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-09",
+   "matched": [
+    "python",
+    "språkmodell",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-09"
   }
  ]
 }
