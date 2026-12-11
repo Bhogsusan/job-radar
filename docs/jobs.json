@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:47:27+00:00",
+ "updated": "2026-12-11T21:53:20+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 131,
+ "count": 134,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -69,6 +69,30 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "8be0aaa4-c0c2-4eb8-97f9-f071c81b2425",
+   "company": "Statsbygg",
+   "title": "Data Scientist",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-06",
+   "fit": 5,
+   "description": "Store bygg. Store datamengder. Store muligheter. Hva om analysene dine kunne forme morgendagens offentlige bygninger? I Statsbygg tror vi at data og analyse kan gjøre en forskjell, både for byggene vi forvalter og samfunnet vi bygger for. Nå ser vi etter en…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8be0aaa4-c0c2-4eb8-97f9-f071c81b2425",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216128538&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-11",
+   "matched": [
+    "data scientist",
+    "dataanalyse",
+    "dataanalytiker",
+    "databricks",
+    "kunstig intelligens",
+    "maskinlæring"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "36f1b3ba-db39-4942-a23b-86398f80cea9",
@@ -395,6 +419,28 @@
    "first_seen": "2026-12-08"
   },
   {
+   "id": "d3dae50d-8645-475e-a491-9b618991f18d",
+   "company": "Statsbygg",
+   "title": "Dataplattformingeniør",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-06",
+   "fit": 4,
+   "description": "Store bygg. Store datamengder. Store muligheter. Hva om løsningene du utvikler kunne forme morgendagens offentlige bygninger? I Statsbygg tror vi at bruk av data kan gjøre en forskjell, både for byggene vi forvalter og samfunnet vi bygger for. Nå ser vi etter…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d3dae50d-8645-475e-a491-9b618991f18d",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216127499&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-11",
+   "matched": [
+    "databricks",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "727795b7-194f-4d67-a2c4-3225294cc587",
    "company": "Finansdepartementet",
    "title": "Utvikler",
@@ -476,6 +522,26 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "c9dc888a-fd94-414c-8e20-2fec05b73a0e",
+   "company": "Økonomi, Oslo kommune, Bydel Vestre Aker",
+   "title": "Rådgiver økonomi og analyse av helsetjenester (vikariat)",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2026-12-21",
+   "fit": 3,
+   "description": "Stillingen er et vikariat plassert i økonomiseksjonen, men har et faglig hovedansvar innen helse- og omsorgsområdet. Rollen fungerer som en sentral støtte til ledelsen innen helse og omsorg og skal bidra til god styring, ressursbruk og strategisk utvikling av…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c9dc888a-fd94-414c-8e20-2fec05b73a0e",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5219991372&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-11",
+   "matched": [
+    "power bi",
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "70ffc174-a683-4f28-9532-234909c27987",
@@ -641,63 +707,46 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "ed5bf808-528f-4c93-907f-85f979679535",
-   "company": "MUNU AS",
-   "title": "Software Engineer – Cloud Core | MUNU",
+   "id": "5317f938-1ae2-4d23-8085-13b343ecc114",
+   "company": "Assessit",
+   "title": "Teknisk tester/testutvikler",
    "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 3,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Every MUNU product relies on the same core data, identity and APIs. You’ll build the shared platform and make changes that other teams can adopt…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5bf808-528f-4c93-907f-85f979679535",
-   "apply_url": "https://app.notion.com/p/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
-   "company": "MUNU AS",
-   "title": "Software Engineer – In-store Infrastructure | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 3,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. When a venue loses connectivity, its terminals still need to work and sync cleanly when the network comes back. At MUNU, you’ll build the device…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
-   "apply_url": "https://app.notion.com/p/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "6187bb00-6e8c-41d2-ab02-cd1e0e7f13d4",
-   "company": "Schibsted",
-   "title": "Sosiale medier VG - Sommervikarer",
-   "type": "Summer job",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "Snarest",
+   "deadline": null,
    "fit": 3,
-   "description": "Vil du jobbe med sosiale medier i VG i sommer? VG satser på journalistikk for unge målgrupper og søker sommervikarer som forstår sosiale medier, har nyhetsteft og vet hva som skal til for å få folk til å stoppe opp i feeden. Som journalist i VGs sosiale…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6187bb00-6e8c-41d2-ab02-cd1e0e7f13d4",
-   "apply_url": "https://kollegia.no/jobs/qd78x9xags7616rb4rpegnhdf58jwxy1?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-11-19",
+   "description": "Difa (Digital fornyelse i apotek) er et heleid datterselskap av Apotekforeningen. Apotekforeningen har gjennom Difa utviklet en ny, felles IT-løsning (Eik) på vegne av sine medlemmer, landets mer enn 1000 apotek. Difa ivaretar interessene til Apotekforeningen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5317f938-1ae2-4d23-8085-13b343ecc114",
+   "apply_url": "https://kollegia.no/jobs/qd796p275rq1ge04gvbksb5prx8kwf2a?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-11",
    "matched": [
-    "kunstig intelligens"
+    "kunstig intelligens",
+    "python",
+    "python"
    ],
    "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "8690d87f-34e8-446f-b79e-4abc464f2b0d",
+   "company": "Schibsted",
+   "title": "Data Platform Engineer - Data Infrastructure",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": null,
+   "fit": 3,
+   "description": "Join the Data & AI journey at Schibsted Media Data and AI are becoming increasingly important in how we build better products, support smarter decisions, and create value across Schibsted Media. We're looking for a Data Platform Engineer to join our Data…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8690d87f-34e8-446f-b79e-4abc464f2b0d",
+   "apply_url": "https://kollegia.no/jobs/qd75pzdwfwf5ftxcyrs6fvv5vh8kwxmw?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-11",
+   "matched": [
+    "data engineer",
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "8a08402e-8159-4629-a6ec-2b80c81c6e84",
@@ -740,25 +789,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-07"
-  },
-  {
-   "id": "ebb59906-5404-4379-84fe-155b74464462",
-   "company": "Funksjonell rådgiver, Luftforsvarets forsyningskommando, Forsvaret",
-   "title": "Vil du bidra til å forme fremtidens digitale Luftforsvar?",
-   "type": "Full-time",
-   "location": "Kjeller",
-   "norwegian": "Yes",
-   "deadline": "2026-12-10",
-   "fit": 2,
-   "description": "Funksjonell rådgiver – Digitale løsninger i LFK Bak Luftforsvarets kampfly, redningshelikoptre og luftvernsystemer finnes avanserte digitale løsninger som bidrar til å holde materiellet operativt. Systemene støtter alt fra logistikk og vedlikehold til…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ebb59906-5404-4379-84fe-155b74464462",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5198369694&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-25",
-   "matched": [
-    "kunstig intelligens"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "046d7473-a8a0-450f-ba2e-878253a2dadc",
@@ -1276,43 +1306,6 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "44529042-4dba-4e5b-a3f7-1f810b5e3a79",
-   "company": "Norwegian Military Academy, Norwegian Armed Forces",
-   "title": "Researcher in Wargaming",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-10",
-   "fit": 1,
-   "description": "Do you want to help shape the future of wargaming research in the Norwegian Armed Forces? The Norwegian Defence Command and Staff College (Stabsskolen), part of the Norwegian Defence University College (NDUC/FHS), is seeking an experienced researcher to…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/44529042-4dba-4e5b-a3f7-1f810b5e3a79",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5146611827&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-10-29",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "4ece38d8-1ffa-4a27-a53a-d805f1811fde",
-   "company": "University of Oslo",
-   "title": "Researcher in Quaternary Geology and Paleoclimate",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-10",
-   "fit": 1,
-   "description": "About the position Starting date as soon as possible. The appointment is a full-time position and is for a period 6 months. Place of work is Department of Geosciences, Section for Meteorology and Oceanography at Blindern, Oslo Norway. The position is…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/4ece38d8-1ffa-4a27-a53a-d805f1811fde",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312141",
-   "published": "2026-11-20",
-   "matched": [
-    "statistics",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "d511ed63-524b-4315-9458-bf319fd08bcd",
    "company": "Etterretningstjenesten",
    "title": "Utvikler cyberoperasjoner",
@@ -1742,23 +1735,6 @@
    "first_seen": "2026-12-10"
   },
   {
-   "id": "c3443e54-80cb-4c9d-8091-6f2111719a5e",
-   "company": "Atea",
-   "title": "Vil du bli med å videreutvikle Software i et av Norges ledende IT-selskap?",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2027-01-03",
-   "fit": 1,
-   "description": "Er du på jakt etter spennende utviklingsmuligheter? Da kan dette være rett stilling for deg. Atea opplever en enorm vekst innenfor Software og ønsker å styrke laget. Vi ser etter en person som kan jobbe med både nye og eksisterende kunder, og som ønsker å…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c3443e54-80cb-4c9d-8091-6f2111719a5e",
-   "apply_url": "https://kollegia.no/jobs/qd7cn3d4s78dqxtnstj1wx3m2s8kvr05?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-12-10",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-10"
-  },
-  {
    "id": "c0da4767-cd89-435e-b06c-9f4da50a752c",
    "company": "Etterretningstjenesten",
    "title": "Kontorsjef analyse og produksjon",
@@ -1813,6 +1789,26 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "9f1c34c8-6189-463a-989b-a35cc4f52e7e",
+   "company": "University of Oslo",
+   "title": "PhD Research Fellowship in Biophysics of Virus Replication on Membranes",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-04",
+   "fit": 1,
+   "description": "About the position We invite applications for one PhD Research Fellow position in membrane biophysics, available at the Mechanics Division at the Department of Mathematics. Starting date no later than 15.08.2027. The fellowship period is three years, with no…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-989b-a35cc4f52e7e",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313059",
+   "published": "2026-12-11",
+   "matched": [
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "595f5b86-b229-4615-bb08-20dd9790530a",
@@ -1962,6 +1958,23 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "29452e08-acb4-4ecc-9b18-4590bfd4d40a",
+   "company": "Collicare Holding avd Vestby",
+   "title": "AI Technical Lead",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "AI Technical Lead Build AI that helps people do their jobs The role We’re hiring two AI Technical Leads at ColliCare. You’ll be the people our colleagues turn to when they need help understanding, testing or using AI. Both roles report to the IT Manager.…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/29452e08-acb4-4ecc-9b18-4590bfd4d40a",
+   "apply_url": "https://apply.recman.page/job_post.php?id=495685&path=nav&sub_id=717",
+   "published": "2026-12-11",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "7ceb08d1-616e-4998-bac9-d55b61844d97",
    "company": "Digitaliserings- og forvaltningsdepartementet (DFD)",
    "title": "Seniorrådgiver/utredningsleder - KI-politikk og samordning av digital sikkerhet",
@@ -2016,6 +2029,27 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "3ca3840a-bae0-4096-9361-73837a395238",
+   "company": "Miljødirektoratet",
+   "title": "Overingeniør/senioringeniør – vikariat",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 1,
+   "description": "Om stillingen Er du interessert regulering av kjemikalier og forvaltningen? Vi ser etter deg som er motivert for å aktivt bidra til å regulere flere miljøgifter på europeisk nivå og som har forståelse for forvaltningsprosesser. Liker du å få ting gjort og å…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3ca3840a-bae0-4096-9361-73837a395238",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313483",
+   "published": "2026-12-11",
+   "matched": [
+    "kunstig intelligens",
+    "power bi",
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
   },
   {
    "id": "806d2c8a-2d05-4154-b215-eefda04d4b2b",
@@ -2096,6 +2130,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "2b2ac9a3-c5c7-41ee-995d-4faa6d871ed7",
+   "company": "ProTag AS",
+   "title": "Lead Platform Engineer",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-02-08",
+   "fit": 1,
+   "description": "Norway (hybrid or remote) · Project agreement first, developing into a full-time position From February 18, 2027, an industrial battery above 2 kWh can't be placed on the EU market without a digital passport. No passport, no sale. Manufacturers across…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2b2ac9a3-c5c7-41ee-995d-4faa6d871ed7",
+   "apply_url": "https://thehub.io/jobs/6b1a68abc83769c75c19739f",
+   "published": "2026-12-10",
+   "matched": [
+    "llm"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "ffb6925a-e81b-4745-b241-1c805f0e425f",
    "company": "Retyre AS",
    "title": "Senior Industrialization Engineer",
@@ -2111,40 +2164,6 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
-  },
-  {
-   "id": "e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
-   "company": "MUNU AS",
-   "title": "Software Engineer – FinTech Payments | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 1,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Build payments that work at the counter and online, even during the dinner rush. At MUNU, you’ll own payment flows from terminal and NFC…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
-   "apply_url": "https://app.notion.com/p/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "f5347254-67b6-4fd2-bd45-07bb5ff002b9",
-   "company": "MUNU AS",
-   "title": "Software Engineer – Booking | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 1,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Two guests book the last table at the same time. Your code decides what happens next. At MUNU, you’ll own the reservation product from the…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f5347254-67b6-4fd2-bd45-07bb5ff002b9",
-   "apply_url": "https://app.notion.com/p/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-10"
   },
   {
    "id": "15806984-237e-4d88-b2fd-31ed9ae9e1eb",
@@ -2289,28 +2308,38 @@
    "first_seen": "2026-12-09"
   },
   {
-   "id": "befce807-87f0-4d7c-a890-05f9d20db237",
-   "company": "Webstep",
-   "title": "Senior Data Engineer/Data Platform Engineer",
+   "id": "64867e57-81e9-41f9-b35f-cb5c2739e2b0",
+   "company": "Teleplan Globe",
+   "title": "Support Engineer",
+   "type": "Full-time",
+   "location": "Lysaker",
+   "norwegian": "Yes",
+   "deadline": null,
+   "fit": 1,
+   "description": "Teleplan Globe søker en engasjert og løsningsorientert Support Engineer som ønsker å arbeide med teknisk kundestøtte, systemintegrasjon og kundeopplæring. Vi leverer avanserte teknologiske løsninger til kunder innen forsvars- og sikkerhetssektoren. Våre…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/64867e57-81e9-41f9-b35f-cb5c2739e2b0",
+   "apply_url": "https://kollegia.no/jobs/qd766vnq6ys9pvv797bbpy2js18kxsgn?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-11",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "id": "86fff6de-0ec8-4f46-8879-1526ec67fd01",
+   "company": "Noria Group AS",
+   "title": "Cloud Infrastructure Engineer (2 stillinger i Oslo eller Sandefjord)",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Yes",
    "deadline": null,
    "fit": 1,
-   "description": "Du vet at det å bygge gode dataløsninger handler om mer enn å flytte data fra A til B. Det handler om å forstå hvordan data henger sammen, hva de skal brukes til, og sørge for at løsningene fungerer også når datamengdene vokser, behovene endrer seg og noen…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/befce807-87f0-4d7c-a890-05f9d20db237",
-   "apply_url": "https://kollegia.no/jobs/qd70c9ytc7wqp2kyk63hy67ezh8ktf6k?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-12-10",
-   "matched": [
-    "analytiker",
-    "data engineer",
-    "databricks",
-    "python",
-    "sql",
-    "python"
-   ],
+   "description": "Smiler du når vi sier at vi har et verktøy som heter wok og kjører tofu? Noria leverer SaaS til kunder innen forsikring og andre regulerte bransjer, og plattformen som tjenestene kjører på er vårt ansvar. Når verktøyene vi trenger ikke passer, lager vi dem…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/86fff6de-0ec8-4f46-8879-1526ec67fd01",
+   "apply_url": "https://kollegia.no/jobs/qd7b2p4gm5wtkg2ar8x0vhrrv18kxfj1?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-11",
+   "matched": [],
    "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-10"
+   "first_seen": "2026-12-11"
   },
   {
    "id": "3b6b6f2f-9273-4dc7-bcc8-3dfabad625a0",
@@ -2587,6 +2616,50 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-09"
+  },
+  {
+   "id": "befce807-87f0-4d7c-a890-05f9d20db237",
+   "company": "Webstep",
+   "title": "Senior Data Engineer/Data Platform Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Du vet at det å bygge gode dataløsninger handler om mer enn å flytte data fra A til B. Det handler om å forstå hvordan data henger sammen, hva de skal brukes til, og sørge for at løsningene fungerer også når datamengdene vokser, behovene endrer seg og noen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/befce807-87f0-4d7c-a890-05f9d20db237",
+   "apply_url": "https://kollegia.no/jobs/qd70c9ytc7wqp2kyk63hy67ezh8ktf6k?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
+   "published": "2026-12-10",
+   "matched": [
+    "analytiker",
+    "data engineer",
+    "databricks",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "71be7dc8-47fe-41f9-8e6e-0192f6908257",
+   "company": "Sperton Global AS ",
+   "title": "Senior utvikler – Python og TypeScript/React",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Lokasjon: Oslo, Norge Arbeidsform: På kontoret Oppdragsform: Konsulentoppdrag Oppdragsperiode: 4. januar–30. juni 2027 Språk: Norsk på høyt nivå, muntlig og skriftlig Søknadsfrist: 16. desember 2026 Om rollen Vi søker en senior utvikler med solid…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/71be7dc8-47fe-41f9-8e6e-0192f6908257",
+   "apply_url": "https://career.sperton.com/jobs/8870303-senior-utvikler-python-og-typescript-react/applications/new?promotion=2339678-nav-no",
+   "published": "2026-12-11",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-11"
   }
  ]
 }
