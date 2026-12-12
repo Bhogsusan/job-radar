@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:53:20+00:00",
+ "updated": "2026-12-12T20:36:19+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 134,
+ "count": 130,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -256,51 +256,6 @@
     "databricks",
     "python",
     "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "34296078-09aa-4759-9f18-feaa2445945b",
-   "company": "Eika Gruppen AS",
-   "title": "Data Engineer CRM",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-11",
-   "fit": 4,
-   "description": "Vi har ambisiøse planer for hvordan data, analyse og kunstig intelligens skal bidra til mer relevant kundedialog, bedre kundeopplevelser og økt verdiskaping for bankene i Eika-alliansen. Customer Relationship Management (CRM) verktøyet skal utvikles til å bli…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/34296078-09aa-4759-9f18-feaa2445945b",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212778359&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-23",
-   "matched": [
-    "data engineer",
-    "databricks",
-    "kunstig intelligens",
-    "maskinlæring",
-    "python",
-    "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "6543f2b3-7a82-4ed9-a694-0edc046c48c9",
-   "company": "Ruter",
-   "title": "Vil du bidra til å utvikle bedre analyse- og beslutningsstøtte for fremtidens kollektivtransport?",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-11",
-   "fit": 4,
-   "description": "Ruter søker en prosjektrådgiver som kan styrke Materiell og anleggs kapasitet innen analyse, datafangst, datakvalitet, datamodellering og beslutningsstøtte. Dette er et vikariat som strekker seg ut 2027. Du vil arbeide med å videreutvikle og forvalte…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6543f2b3-7a82-4ed9-a694-0edc046c48c9",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216088839&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-30",
-   "matched": [
-    "power bi",
-    "sql",
-    "visualisering"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1302,23 +1257,6 @@
     "python",
     "python"
    ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "d511ed63-524b-4315-9458-bf319fd08bcd",
-   "company": "Etterretningstjenesten",
-   "title": "Utvikler cyberoperasjoner",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-11",
-   "fit": 1,
-   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Dette gjør vi blant annet gjennom cyberoperasjoner hvor du får lov…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d511ed63-524b-4315-9458-bf319fd08bcd",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216754683&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-27",
-   "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
@@ -2392,25 +2330,6 @@
    "apply_url": "https://thehub.io/jobs/6a0cfa0e69262a128667bd6a",
    "published": "2026-05-20",
    "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "ce5e707c-d0a7-4170-bd76-703372577cca",
-   "company": "Kongsberg Digital",
-   "title": "Data & Platform Architect",
-   "type": "Full-time",
-   "location": "Fornebu",
-   "norwegian": "No",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "The opportunity Own the target architecture for Falkor’s shared data, knowledge and platform services. You will help ensure that products, integrations and AI-enabled experiences are built on secure, scalable, resilient and governed foundations. About Falkor…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ce5e707c-d0a7-4170-bd76-703372577cca",
-   "apply_url": "https://thehub.io/jobs/6ae13be4519c07ea1d59a143",
-   "published": "2026-10-28",
-   "matched": [
-    "data engineer"
-   ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
