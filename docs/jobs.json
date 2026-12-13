@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:36:19+00:00",
+ "updated": "2026-12-13T19:53:46+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 130,
+ "count": 135,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -660,6 +660,46 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "ed5bf808-528f-4c93-907f-85f979679535",
+   "company": "MUNU AS",
+   "title": "Software Engineer – Cloud Core | MUNU",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "30.12.2026",
+   "fit": 3,
+   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Every MUNU product relies on the same core data, identity and APIs. You’ll build the shared platform and make changes that other teams can adopt…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5bf808-528f-4c93-907f-85f979679535",
+   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
+   "published": "2026-12-10",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
+   "company": "MUNU AS",
+   "title": "Software Engineer – In-store Infrastructure | MUNU",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "30.12.2026",
+   "fit": 3,
+   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. When a venue loses connectivity, its terminals still need to work and sync cleanly when the network comes back. At MUNU, you’ll build the device…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
+   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
+   "published": "2026-12-10",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "5317f938-1ae2-4d23-8085-13b343ecc114",
@@ -2102,6 +2142,57 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
+   "company": "MUNU AS",
+   "title": "Software Engineer – FinTech Payments | MUNU",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "30.12.2026",
+   "fit": 1,
+   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Build payments that work at the counter and online, even during the dinner rush. At MUNU, you’ll own payment flows from terminal and NFC…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
+   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
+   "published": "2026-12-10",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "1d8664a6-4a2f-4c4b-9399-6b58e5e2c0fa",
+   "company": "MUNU AS",
+   "title": "Software Engineer – Front of House | MUNU",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "30.12.2026",
+   "fit": 1,
+   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. An order still needs to reach the kitchen when the venue loses its internet connection. At MUNU, you’ll build the POS app that restaurant teams…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1d8664a6-4a2f-4c4b-9399-6b58e5e2c0fa",
+   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
+   "published": "2026-12-10",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-13"
+  },
+  {
+   "id": "f5347254-67b6-4fd2-bd45-07bb5ff002b9",
+   "company": "MUNU AS",
+   "title": "Software Engineer – Booking | MUNU",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "30.12.2026",
+   "fit": 1,
+   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Two guests book the last table at the same time. Your code decides what happens next. At MUNU, you’ll own the reservation product from the…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f5347254-67b6-4fd2-bd45-07bb5ff002b9",
+   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
+   "published": "2026-12-10",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-13"
   },
   {
    "id": "15806984-237e-4d88-b2fd-31ed9ae9e1eb",
