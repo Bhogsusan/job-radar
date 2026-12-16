@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:02:32+00:00",
+ "updated": "2026-12-16T15:57:07+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 147,
+ "count": 156,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -93,6 +93,29 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "463aa27d-c310-423e-9c02-5a54cd124a2b",
+   "company": "Seksjon for data og rapportering, Finanstilsynet",
+   "title": "Vil du forme fremtidens dataplattform i Finanstilsynet?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-06",
+   "fit": 5,
+   "description": "Finanstilsynet søker en erfaren dataplattform engineer som vil være med på å videreutvikle vår dataplattform. Vi ser etter deg som trives med praktisk plattformutvikling, men som også har interesse for arkitektur, tekniske veivalg og hvordan vi kan bygge en…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/463aa27d-c310-423e-9c02-5a54cd124a2b",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5223638849&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [
+    "data engineer",
+    "databricks",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "36f1b3ba-db39-4942-a23b-86398f80cea9",
@@ -284,6 +307,29 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "d43cf0e0-38a4-4fc4-9291-c0a88558d8ff",
+   "company": "Teknologiavdelingen, Nav",
+   "title": "Data Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-04",
+   "fit": 4,
+   "description": "Er du en Data Engineer med skarpt hode og varmt hjerte? Vil du ha en jobb hvor du kan utgjøre en forskjell og samtidig jobbe med data og teknologi? Nav forvalter unike data om arbeid, velferd og helse for millioner av mennesker. Dataene brukes til offentlig…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d43cf0e0-38a4-4fc4-9291-c0a88558d8ff",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5222287551&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [
+    "data engineer",
+    "python",
+    "sql",
+    "statistikk",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "2f8901c3-fb53-4e0f-bfdf-bb75bceb8f06",
    "company": "Sikt – Kunnskapssektorens tjenesteleverandør",
    "title": "Erfaren Data Engineer",
@@ -328,6 +374,29 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "8b77cf5d-1a66-4a2a-ad50-4876bfbb6173",
+   "company": "Statens pensjonskasse",
+   "title": "Vil du være med å bygge SPKs nye dataplattform?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-07",
+   "fit": 4,
+   "description": "Vi søker en dataplattformingeniør som vil være med å bygge og videreutvikle SPKs nye dataplattform. Dataplattformen skal gjøre det enkelt for SPKs datateam å hente inn, transformere, dele og bruke data – til analyse, dataprodukter og kunstig intelligens. Vi…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8b77cf5d-1a66-4a2a-ad50-4876bfbb6173",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5224873417&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [
+    "databricks",
+    "kunstig intelligens",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "074a96a3-72cb-4fa8-86a5-329cf5e19aba",
@@ -520,6 +589,25 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "f4fb2313-4de3-479a-bcd7-43de32bfaddc",
+   "company": "HOVEDORGANISASJONEN VIRKE",
+   "title": "Vil du jobbe med analyse og få relevant erfaring som fint lar seg kombinere med studenttilværelsen?",
+   "type": "Summer internship",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-05",
+   "fit": 3,
+   "description": "Vi søker tre engasjerte studenter som ønsker å jobbe deltid i Virkes analyseavdeling. Virke sitter på Norges mest komplette nøkkeltallsdatabase (regnskapstall og lokasjonsdata) over kjedestrukturer innen handel. I den forbindelse har vi i perioder av året…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f4fb2313-4de3-479a-bcd7-43de32bfaddc",
+   "apply_url": "http://web103.reachmee.com/ext/I019/1270/main?site=6&validator=2043be8f44e424d73afcf5ea792b2711&lang=NO&rmpage=apply&rmjob=214&ref=nav.no&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "2ebf6820-337d-4ddf-83c0-5ccc8f4acecc",
    "company": "REMA 1000",
    "title": "REMA 1000 Norge søker Prisanalytiker",
@@ -616,6 +704,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "423f9cc9-cf43-4ffc-81dd-76a5ced77b52",
+   "company": "Forsvarsmateriell",
+   "title": "Vil du jobbe med sikkerhetspolitikk, forsvarsteknologi og internasjonalt samarbeid?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-13",
+   "fit": 3,
+   "description": "Har du interesse for sikkerhetspolitiske spørsmål og den raske teknologiske utviklingen som preger forsvarssektoren? Er du analytisk, nysgjerrig og motivert for å jobbe med komplekse problemstillinger som har betydning for Norges forsvarsevne? Da kan dette…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/423f9cc9-cf43-4ffc-81dd-76a5ced77b52",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5225008933&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "c46f0ce1-12a8-4790-9493-6de31c2c9db7",
@@ -1018,6 +1125,23 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "03b4742f-58c2-45b6-aa31-7f9fb67a35be",
+   "company": "Forsvarsmateriell, Prosjekt og avhending",
+   "title": "Vil du påvirke utviklingen av masterdata for Forsvarsmateriell?",
+   "type": "Full-time",
+   "location": "Kolsås",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-03",
+   "fit": 2,
+   "description": "Vi søker etter deg som er ambisiøs og engasjert og som forstår viktigheten av gode masterdata. Har du erfaring med forvaltning av masterdata i ERP-systemer, og ønsker du å være med på å utvikle og digitalisere prosesser for Forsvarets materiell? Da kan dette…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/03b4742f-58c2-45b6-aa31-7f9fb67a35be",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5223855233&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "2f057262-5079-4c50-a482-fcc729360b6c",
    "company": "Forskningsrådet",
    "title": "Seniorrådgiver Analyse og utvikling av internasjonalt samarbeid",
@@ -1190,6 +1314,25 @@
    "published": "2026-12-15",
    "matched": [
     "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "462c6a01-405c-467c-b583-8a11fbeebc05",
+   "company": "Politihøgskolen",
+   "title": "Politioverbetjent/underviser - samhandlingsprogrammet ved PNB",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-06",
+   "fit": 2,
+   "description": "Om stillingen Ved Politihøgskolen (PHS), Institutt for fellesoperative fag (IFF), Seksjon for mental og fysisk beredskap, er det ledig en stilling som politioverbetjent/underviser ved Politiets nasjonale beredskapssenter (PNB). Stillingens hovedfunksjon er å…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/462c6a01-405c-467c-b583-8a11fbeebc05",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/311705",
+   "published": "2026-12-16",
+   "matched": [
+    "statistikk"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
@@ -2142,6 +2285,40 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "dd23135b-a16f-4084-883e-77af74db71e2",
+   "company": "Forsvarsstaben, Forsvaret",
+   "title": "Senior stabsoffiser analyse og utvikling",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Forsvarsstabens (FST) seksjon for analyse og utvikling er organisert under FST sin HR avdeling. Seksjonen har ansvar for å lede arbeidet med innovasjon og utvikling innen HR-området. Vi du være med laget? Arbeidsoppgaver I denne stillingen vil du: Ha ett…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/dd23135b-a16f-4084-883e-77af74db71e2",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5219860837&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "id": "f6818ae0-eb9f-44b9-ab34-e1622d668fef",
+   "company": "Etterretningstjenesten",
+   "title": "Vi søker systemutvikler til operasjonsnær utvikling",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Etterretningstjenesten søker nå en systemutvikler som vil bidra til…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f6818ae0-eb9f-44b9-ab34-e1622d668fef",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5220036578&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "7ceb08d1-616e-4998-bac9-d55b61844d97",
    "company": "Digitaliserings- og forvaltningsdepartementet (DFD)",
    "title": "Seniorrådgiver/utredningsleder - KI-politikk og samordning av digital sikkerhet",
@@ -2280,6 +2457,25 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "6ad59ba3-bdad-4e8b-9d13-ccd3c7ed2ea0",
+   "company": "Kartverket",
+   "title": "Informasjons- og dataarkitekt",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-18",
+   "fit": 1,
+   "description": "Når informasjon skal deles, forstås og brukes på tvers Når en kommune planlegger nye boligområder, når nødetater trenger oppdatert geodata, eller når offentlige og private virksomheter skal bygge digitale tjenester, er de avhengige av at informasjon betyr det…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6ad59ba3-bdad-4e8b-9d13-ccd3c7ed2ea0",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312835",
+   "published": "2026-12-15",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
+  },
+  {
    "id": "95afd71e-a9c5-4c31-ba4f-9a5f51d7a995",
    "company": "Direktoratet for strålevern og atomsikkerhet",
    "title": "Er du vår nye seksjonssjef for internasjonalt samarbeid og utvikling?",
@@ -2411,6 +2607,25 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "e002837a-3d6d-48c6-a5e4-545ea702bb08",
+   "company": "Six Robotics",
+   "title": "Principal Cyber Security Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-06-15",
+   "fit": 1,
+   "description": "About Six Robotics At Six Robotics, we build intelligent software that gives Unmanned Aerial Vehicles (UAVs) the ability to collaborate, adapt on the fly, and execute missions that were previously impossible. From our base in Oslo, our team of 90+ engineers,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e002837a-3d6d-48c6-a5e4-545ea702bb08",
+   "apply_url": "https://thehub.io/jobs/6b2083d3a4271c76f554a604",
+   "published": "2026-12-15",
+   "matched": [
+    "analyst"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-16"
   },
   {
    "id": "e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
@@ -2587,25 +2802,6 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-11"
-  },
-  {
-   "id": "e002837a-3d6d-48c6-a5e4-545ea702bb08",
-   "company": "Six Robotics",
-   "title": "Principal Cyber Security Engineer",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": null,
-   "fit": 1,
-   "description": "About Six Robotics At Six Robotics, we build intelligent software that gives Unmanned Aerial Vehicles (UAVs) the ability to collaborate, adapt on the fly, and execute missions that were previously impossible. From our base in Oslo, our team of 90+ engineers,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e002837a-3d6d-48c6-a5e4-545ea702bb08",
-   "apply_url": "https://thehub.io/jobs/6b2083d3a4271c76f554a604",
-   "published": "2026-12-15",
-   "matched": [
-    "analyst"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-16"
   },
   {
    "id": "d85dd0b0-99b3-4517-8a08-dac37eb00931",
@@ -2870,26 +3066,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "71be7dc8-47fe-41f9-8e6e-0192f6908257",
-   "company": "Sperton Global AS ",
-   "title": "Senior utvikler – Python og TypeScript/React",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "Lokasjon: Oslo, Norge Arbeidsform: På kontoret Oppdragsform: Konsulentoppdrag Oppdragsperiode: 4. januar–30. juni 2027 Språk: Norsk på høyt nivå, muntlig og skriftlig Søknadsfrist: 16. desember 2026 Om rollen Vi søker en senior utvikler med solid…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/71be7dc8-47fe-41f9-8e6e-0192f6908257",
-   "apply_url": "https://career.sperton.com/jobs/8870303-senior-utvikler-python-og-typescript-react/applications/new?promotion=2339678-nav-no",
-   "published": "2026-12-11",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-11"
   },
   {
    "id": "8d9b95c8-1f0d-4c9b-994f-0f94fc8509b2",
