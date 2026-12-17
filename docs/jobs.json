@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:57:07+00:00",
+ "updated": "2026-12-17T11:36:14+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 156,
+ "count": 160,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -116,6 +116,30 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "40a76da1-8242-4c6f-988d-bf9e932c655e",
+   "company": "Seksjon for kreftcytogenetikk, Oslo universitetssykehus HF",
+   "title": "Statistician/Bioinformatician",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-07",
+   "fit": 5,
+   "description": "One year position as statistician/bioinformatician, with possibility for prolongation, is available at the Section for Cancer Cytogenetics, Department of Pathology, Oslo University Hospital (OUS). The Section for Cancer Cytogenetics performs advanced cancer…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/40a76da1-8242-4c6f-988d-bf9e932c655e",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5224362136&language=en&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-17",
+   "matched": [
+    "data science",
+    "machine learning",
+    "statistics",
+    "data science",
+    "machine learning",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "36f1b3ba-db39-4942-a23b-86398f80cea9",
@@ -888,45 +912,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "bef74f0b-a466-4fdd-8cda-fd89bc08a426",
-   "company": "Spesialeininga for politisaker",
-   "title": "Ledig stilling som spesialetterforskar i etterforskingsavdelinga ved kontoret vårt i Bergen",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-16",
-   "fit": 2,
-   "description": "Spesialeininga for politisaker etterforskar og avgjer saker som gjeld spørsmål om ein tilsett i politiet eller påtalemakta har gjort ei straffbar handling i tenesta. Eininga skal gjennom arbeidet sitt bidra til å byggje tillit til at samfunnet behandlar alle…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bef74f0b-a466-4fdd-8cda-fd89bc08a426",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5214315086&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-23",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "567bb29a-9106-4353-b247-fb402aea0700",
-   "company": "University of Oslo",
-   "title": "Principal Engineer in Brain Fluid Research",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-16",
-   "fit": 2,
-   "description": "About the position We invite applications for a 100% position as Principal Engineer (SKO 1085) supporting the biological research programme at the K.G. Jebsen Centre for Brain Fluid Research. The position is affiliated with the Department of Neurosurgery,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/567bb29a-9106-4353-b247-fb402aea0700",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312793",
-   "published": "2026-12-02",
-   "matched": [
-    "statistics",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "e96d8936-87e3-4d34-86ce-cd7f83050802",
    "company": "Øst politidistrikt",
    "title": "Fag- og opplæringsansvarlig etterforskning",
@@ -1451,6 +1436,42 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "54fd1a5c-acb8-420d-9ef5-f4169321b029",
+   "company": "ERP og analyse, Sykehusapotekene HF",
+   "title": "Rådgiver logistikk og grunndata",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-14",
+   "fit": 2,
+   "description": "Om Sykehusapotekene HF Sykehusapotekene HF leverer legemidler og farmasøytiske tjenester til sykehusene i Helse Sør-Øst. Vi er rundt 1100 ansatte på 20 lokasjoner og har en årlig omsetning på omtrent 5 milliarder. Oracle ERP er den forretningskritiske…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/54fd1a5c-acb8-420d-9ef5-f4169321b029",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5222864364&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-17",
+   "matched": [
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "73703547-1d5f-4afd-8e8d-e1b64d240390",
+   "company": "OsloMet - storbyuniversitetet",
+   "title": "IT-sikkerhetsspesialist ved OsloMet",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 2,
+   "description": "Om stillingen En logg forteller sjelden hele historien. Vi ser etter deg som følger sporene, forstår systemene bak og finner ut hva vi bør gjøre. OsloMet styrker IT-sikkerhetsmiljøet. Nå søker vi en erfaren IT-sikkerhetsspesialist som vil jobbe tett på Linux,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/73703547-1d5f-4afd-8e8d-e1b64d240390",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313113",
+   "published": "2026-12-17",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "55a8e93b-4171-4228-a9aa-dfc027475da1",
@@ -2046,6 +2067,25 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "2231d049-78f4-4761-b167-d816ed203fa8",
+   "company": "Nasjonal sikkerhetsmyndighet (NSM)",
+   "title": "Vi søker nye analytikere / senioranalytikere",
+   "type": "Full-time",
+   "location": "Fornebu",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-04",
+   "fit": 1,
+   "description": "Vil du bidra til Norges sikkerhet i den mest alvorlige sikkerhetspolitiske situasjonen i Europa siden andre verdenskrig? Hos oss kan du bruke dine ferdigheter til fordel for et større gode - for vern av våre viktigste verdier. Vi søker nå fire nye analytikere…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2231d049-78f4-4761-b167-d816ed203fa8",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5216818592&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-16",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-17"
+  },
+  {
    "id": "595f5b86-b229-4615-bb08-20dd9790530a",
    "company": "Digitaliseringsdirektoratet (Digdir)",
    "title": "Digdir søker KI Designer",
@@ -2317,6 +2357,25 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "d246eea4-1c3c-4945-a21f-4895336c6772",
+   "company": "Direktoratet for eksportkontroll og sanksjoner (DEKSA)",
+   "title": "Seniorrådgiver – digital informasjonsforvaltning og utvikling",
+   "type": "Full-time",
+   "location": "Fornebu",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Vi ser etter deg som er engasjert i digital informasjonsforvaltning, ser mulighetene i teknologi og data, og motiveres av å utvikle løsninger som gir bedre informasjonsflyt, innsikt og beslutningsgrunnlag i virksomheten. Teknologisk utvikling, økt geopolitisk…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d246eea4-1c3c-4945-a21f-4895336c6772",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313814",
+   "published": "2026-12-16",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "7ceb08d1-616e-4998-bac9-d55b61844d97",
@@ -2714,6 +2773,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "7a26112b-535d-4252-a553-a22ffe09affc",
+   "company": "Oda",
+   "title": "Senior Logistics Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": null,
+   "fit": 1,
+   "description": "At Oda, we develop affordable grocery services to make the logistics of living surprisingly easy. First we built Norway’s leading online grocery store and now, partnered with Mathem in Sweden, we’re on our way to becoming the world’s most effective grocery…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7a26112b-535d-4252-a553-a22ffe09affc",
+   "apply_url": "https://thehub.io/jobs/6ad16968777e6d12fd1b0a14",
+   "published": "2026-10-16",
+   "matched": [
+    "data analyst"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "34ef72a2-4f8d-4d57-b827-44a107c21061",
