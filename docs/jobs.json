@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:36:14+00:00",
+ "updated": "2026-12-18T11:07:36+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,33 +19,9 @@
    "streamlit"
   ]
  },
- "count": 160,
+ "count": 169,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
-  {
-   "id": "98b0e976-bebc-4f29-baaa-4263221cfae3",
-   "company": "University of Oslo",
-   "title": "Postdoctoral Research Fellowships in Multi-Omics at Centre for Precision Psychiatry",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-17",
-   "fit": 5,
-   "description": "About the position At the Centre for Precision Psychiatry, Institute of Clinical Medicine, University of Oslo, we have two full-time 3-year Postdoctoral Research Fellowships available within Novo Nordisk Foundation (NNF) funded projects focused on uncovering…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/98b0e976-bebc-4f29-baaa-4263221cfae3",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/311244",
-   "published": "2026-11-19",
-   "matched": [
-    "artificial intelligence",
-    "data analysis",
-    "data scientist",
-    "machine learning",
-    "python",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
   {
    "id": "d916ef25-c839-47ba-ad00-780b5e3d0f58",
    "company": "Seksjon data og innsikt, Oslo kommune, Utdanningsetaten",
@@ -166,6 +142,30 @@
    "first_seen": "2026-12-10"
   },
   {
+   "id": "4741294b-1e77-4274-bbf3-abc665afd74f",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellow in Advanced X-ray Imaging and Quantitative Image Analysis",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-14",
+   "fit": 5,
+   "description": "About the position A position as Postdoctoral Research Fellow is available at the Department of Biomaterials, Institute of Clinical Dentistry, Faculty of Dentistry, University of Oslo (UiO). The position is available for a period of 3 years , with an…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/4741294b-1e77-4274-bbf3-abc665afd74f",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313003",
+   "published": "2026-12-17",
+   "matched": [
+    "artificial intelligence",
+    "deep learning",
+    "machine learning",
+    "python",
+    "statistics",
+    "machine learning"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "cf769139-afd2-4bad-b771-501313374a67",
    "company": "University of Oslo",
    "title": "Research fellow",
@@ -211,6 +211,30 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "76fdc93f-7f81-43b1-9f96-2371d8f43df5",
+   "company": "Høyskolen Kristiania – Ernst G Mortensens Stiftelse",
+   "title": "PhD Fellowship in Applied Information Technology: Multimodal Machine Learning for Objective Pain Assessment",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-29",
+   "fit": 5,
+   "description": "PRISM: Predicting Subjective Pain Experience from Brain, Autonomic, and Behavioural Signals Using Multimodal Machine Learning Kristiania University of Applied Sciences Kristiania University of Applied Sciences conducts research and offers education in…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/76fdc93f-7f81-43b1-9f96-2371d8f43df5",
+   "apply_url": "https://www.kristiania.no/om-kristiania/ledige-stillinger/?rmpage=apply&rmjob=1019&ref=nav.no&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "data analysis",
+    "machine learning",
+    "python",
+    "statistics",
+    "machine learning",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "502e0b8a-1237-4f12-a3f6-1f3530fbbd6f",
@@ -278,30 +302,6 @@
     "data engineer",
     "data science",
     "machine learning",
-    "python",
-    "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "2ad0a76b-7a14-42a4-b7c3-46122944974f",
-   "company": "Ansettr AS",
-   "title": "Want to make a global sports platform with 4 million users truly data driven? Spond is hiring a Data Analyst (apply without a CV or cover letter)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No (a plus)",
-   "deadline": "Snarest",
-   "fit": 5,
-   "description": "Over 4 million people use Spond every month, and a new data team is set to make the company truly data driven. Join them and turn data into decisions that shape the product! Spond is a Norwegian tech company that makes admin, payments and communication easy…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2ad0a76b-7a14-42a4-b7c3-46122944974f",
-   "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/data-analyst/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-11-26",
-   "matched": [
-    "analyst",
-    "data analyst",
-    "data engineer",
-    "databricks",
     "python",
     "sql"
    ],
@@ -632,6 +632,29 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "51ce16b6-175d-4702-a23c-d04ac7eca987",
+   "company": "Innsikt, data og analyse i Ruter AS",
+   "title": "Vil du bruke analyser til å forme framtidens transportsystem?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-06",
+   "fit": 3,
+   "description": "Hvordan skal vi utvikle et kollektivtilbud som møter framtidens behov? Hvordan vil nye T-banelinjer, byutvikling og mobilitetstjenester påvirke måten vi reiser på? Hos oss får du jobbe med å gjøre det enklere for flere å reise kollektivt og bidra til en mer…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/51ce16b6-175d-4702-a23c-d04ac7eca987",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5220588444&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-17",
+   "matched": [
+    "analytiker",
+    "power bi",
+    "python",
+    "statistikk",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "2ebf6820-337d-4ddf-83c0-5ccc8f4acecc",
    "company": "REMA 1000",
    "title": "REMA 1000 Norge søker Prisanalytiker",
@@ -730,6 +753,44 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "11a31993-49c1-4cd3-9cfb-16fc4af0b1e6",
+   "company": "CERT Analyse, Sykehuspartner HF",
+   "title": "Sikkerhetsanalytiker CERT",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 3,
+   "description": "I Sykehuspartner CERT jobber vi døgnet rundt for å beskytte de digitale tjenestene som sykehusene i Helse Sør-Øst er avhengige av. Slik bidrar vi til å sikre tilgang til spesialisthelsetjenester for 2,9 millioner mennesker. Sykehuspartner drifter og forvalter…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/11a31993-49c1-4cd3-9cfb-16fc4af0b1e6",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5224197715&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "8373dd5b-a667-430a-8173-db8e54ece66b",
+   "company": "CERT Analyse, Sykehuspartner HF",
+   "title": "SOC-analytiker (deltid)",
+   "type": "Part-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 3,
+   "description": "Vil du bidra til å beskytte de digitale helsetjenestene i Helse Sør-Øst? I Sykehuspartner CERT jobber vi døgnet rundt for å beskytte de digitale tjenestene som sykehusene i Helse Sør-Øst er avhengige av. Gjennom arbeidet vårt bidrar vi til å sikre tilgang til…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8373dd5b-a667-430a-8173-db8e54ece66b",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5195304231&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "423f9cc9-cf43-4ffc-81dd-76a5ced77b52",
    "company": "Forsvarsmateriell",
    "title": "Vil du jobbe med sikkerhetspolitikk, forsvarsteknologi og internasjonalt samarbeid?",
@@ -766,46 +827,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
-  },
-  {
-   "id": "ed5bf808-528f-4c93-907f-85f979679535",
-   "company": "MUNU AS",
-   "title": "Software Engineer – Cloud Core | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 3,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Every MUNU product relies on the same core data, identity and APIs. You’ll build the shared platform and make changes that other teams can adopt…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ed5bf808-528f-4c93-907f-85f979679535",
-   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
-   "company": "MUNU AS",
-   "title": "Software Engineer – In-store Infrastructure | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 3,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. When a venue loses connectivity, its terminals still need to work and sync cleanly when the network comes back. At MUNU, you’ll build the device…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f93a59e1-1e7a-4b75-93f8-9d4bf04e3228",
-   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-13"
   },
   {
    "id": "8690d87f-34e8-446f-b79e-4abc464f2b0d",
@@ -910,25 +931,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
-  },
-  {
-   "id": "e96d8936-87e3-4d34-86ce-cd7f83050802",
-   "company": "Øst politidistrikt",
-   "title": "Fag- og opplæringsansvarlig etterforskning",
-   "type": "Full-time",
-   "location": "Ski",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-17",
-   "fit": 2,
-   "description": "Om stillingen Øst politidistrikt søker en faglig sterk og utviklingsorientert medarbeider som ønsker å bidra til å videreutvikle etterforskningsfaget i et av landets største politidistrikter . Som fag- og opplæringsansvarlig innen etterforskning får du en…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e96d8936-87e3-4d34-86ce-cd7f83050802",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312027",
-   "published": "2026-12-03",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "c65b2061-9493-4282-81f4-2f005ec0d239",
@@ -1205,28 +1207,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "id": "96ea3691-f407-477d-b15c-2441ea74077b",
-   "company": "Ansettr AS",
-   "title": "Lyst til å bygge AI-verktøy i et av Norges mest ledende investeringsmiljøer? Norfund søker Senior Backend-utvikler – AI (Søk uten søknadsbrev og CV)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2027-01-05",
-   "fit": 2,
-   "description": "I snart tre tiår har Norfund vært et av Norges viktigste og mest effektive virkemidler for bærekraftig økonomisk utvikling i utviklingsland. Vi skal ligge i front på teknologi og analyse, og nå utvider vi teamet som bidrar til at vi lykkes med nettopp det. I…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/96ea3691-f407-477d-b15c-2441ea74077b",
-   "apply_url": "https://norfund.ansettr.no/ledige-stillinger/oslo-sentrum/utvikler-ai/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-12-15",
-   "matched": [
-    "databricks",
-    "python",
-    "sql",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-16"
-  },
-  {
    "id": "755e7730-10b6-4547-b242-135fbb9452e4",
    "company": "Nasjonalarkivet",
    "title": "Rådgiver - digitalt mottak og bevaring",
@@ -1323,6 +1303,25 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "7f323950-e6e1-482b-bc67-84f8990b3ce2",
+   "company": "Politiets sikkerhetstjeneste",
+   "title": "Analytiker",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-06",
+   "fit": 2,
+   "description": "Om stillingen Avdelingen for samhandling og beredskap søker en strukturert analytiker med høy arbeidskapasitet som ønsker å bidra til PSTs samfunnsoppdrag. Avdelingen har et særlig ansvar for beredskap og respons og bidrar til at PST løser sitt…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7f323950-e6e1-482b-bc67-84f8990b3ce2",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313921",
+   "published": "2026-12-17",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "66c6a493-6db7-4cc5-9c1b-2629010c1a01",
    "company": "Universitetet i Oslo",
    "title": "Forskningsrådgiver",
@@ -1359,6 +1358,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "41d4e1fc-439e-4df1-a479-6c6cf29e1ff8",
+   "company": "Seksjon, Fellesfunksjoner, Oslo universitetssykehus HF",
+   "title": "Kvalitetskoordinator bioingeniør/ spesialbioingeniør",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-08",
+   "fit": 2,
+   "description": "Vil du bidra til å sikre kvalitet og kontinuerlig forbedring i Norges største avdeling for medisinsk biokjemi? Vi søker en engasjert og strukturert kvalitetskoordinator som ønsker å bidra til å videreutvikle kvalitetsarbeidet i en stor og kompleks…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/41d4e1fc-439e-4df1-a479-6c6cf29e1ff8",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5225066274&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "400c66ff-19e9-445e-b66e-80bc4e19d824",
@@ -1436,6 +1454,26 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "0a4e45c0-598b-4a96-9f9a-f11182731158",
+   "company": "Politiets IT-enhet",
+   "title": "Sikkerhetsanalytikere",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-11",
+   "fit": 2,
+   "description": "Om stillingen Vil du gjøre sikkerhetsarbeid med samfunnsmessig betydning? Du kan nå bli en del av et større fagmiljø som jobber med å beskytte noen av samfunnets mest kritiske funksjoner. Hvis politiets systemer angripes, er det ikke bare omdømme som står på…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0a4e45c0-598b-4a96-9f9a-f11182731158",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313269",
+   "published": "2026-12-17",
+   "matched": [
+    "analytiker",
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "54fd1a5c-acb8-420d-9ef5-f4169321b029",
@@ -2211,6 +2249,65 @@
    "first_seen": "2026-12-09"
   },
   {
+   "id": "4075718c-a03e-4c24-850f-932c1afe533d",
+   "company": "University of Oslo",
+   "title": "PhD Research Fellow in Epigenetics and Reproductive Science",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-07",
+   "fit": 1,
+   "description": "About the position The position is part of the Centre for Embryology and Healthy Development (CRESCO), and will focus on epigenetics and regulatory elements, as well as other molecular characteristics of in vivo and in vitro gametogenesis and ovarian somatic…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/4075718c-a03e-4c24-850f-932c1afe533d",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312746",
+   "published": "2026-12-17",
+   "matched": [
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "37f1aef1-57a2-464d-a1d9-e16477199912",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellow in Non-Invasive RNA Profiling for Human Embryo Assessment",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-07",
+   "fit": 1,
+   "description": "About the position A three-year postdoctoral research fellow position is available at the Institute of Clinical Medicine, Faculty of Medicine, University of Oslo, within the interdisciplinary NextRNA – Next-Generation RNA Profiling consortium, a collaboration…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1d9-e16477199912",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313553",
+   "published": "2026-12-17",
+   "matched": [
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "99f81262-7032-49d4-929e-592cf5a66bd2",
+   "company": "Kripos",
+   "title": "Vil du lage IT-systemer for å bekjempe kriminalitet?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-07",
+   "fit": 1,
+   "description": "Om stillingen Vi søker etter kandidater til 2 fulltidsstillinger innen løsningsdesign, implementering og drift med noe forskjellige kunnskapsprofiler. Begge stillinger kan søkes på i samme søknadsprosess. Disse stillingene vil kreve opparbeidelse av god…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/99f81262-7032-49d4-929e-592cf5a66bd2",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/310117",
+   "published": "2026-12-18",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "0fcb376f-a9fb-4219-b094-220db43f50a0",
    "company": "Oslo politidistrikt",
    "title": "Pb 3/2 etterforskere spesiallovgivning",
@@ -2398,6 +2495,61 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "15296a84-b2c6-44a3-aae6-1338a49c3219",
+   "company": "Brønnøysundregistrene",
+   "title": "Senior backend-utviklere",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-11",
+   "fit": 1,
+   "description": "Om stillingen Som senior backend-utvikler blir du en del av et tverrfaglig produktteam. Du jobber i tett samarbeid med forretning og tar faglig ansvar for å utvikle og videreutvikle løsninger. Sammen med utviklere og andre fagpersoner vurderer du hvordan…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/15296a84-b2c6-44a3-aae6-1338a49c3219",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313875",
+   "published": "2026-12-17",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "f8fbcf49-39dc-4890-bb1f-003ddad852d1",
+   "company": "Tolletaten",
+   "title": "Vil du bygge utviklerplattformen som får Tolletatens skysatsing til å fly?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-11",
+   "fit": 1,
+   "description": "Tolletaten satser på sky og moderne utviklingsplattformer. Nå søker vi en faglig sterk teamleder som vil bidra til å bygge utviklerplattformen, verktøyene og arbeidsmåtene som gjør utviklingsteamene våre i stand til å levere raskere, sikrere og mer…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f8fbcf49-39dc-4890-bb1f-003ddad852d1",
+   "apply_url": "https://dfo-notolletaten.contactrh.com/jobs/14035/44640683/nb_NO",
+   "published": "2026-12-18",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "77e4276b-b288-4212-9234-f96618fb162a",
+   "company": "Statens pensjonskasse",
+   "title": "Erfarne utviklere",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-14",
+   "fit": 1,
+   "description": "Vil du være med å utvikle digitale tjenester, som skal sørge for økonomisk trygghet for over én million mennesker? I Statens pensjonskasse (SPK) søker vi flere erfarne utviklere til systemutvikling – innen backend, frontend og/eller fullstack. Du blir en del…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/77e4276b-b288-4212-9234-f96618fb162a",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5224894038&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-17",
+   "matched": [
+    "språkmodell"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "9fd1f14b-f59b-408a-a565-c96f051f37e8",
    "company": "University of Oslo",
    "title": "Postdoctoral Research Fellow in Cosmology",
@@ -2574,6 +2726,43 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "da211427-3cd9-48fb-adaf-e43342c96d5a",
+   "company": "Statens graderte plattformtjenester (SGP)",
+   "title": "Senior nettverksingeniør - WAN og leveranse",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-24",
+   "fit": 1,
+   "description": "Vil du bidra til å utvikle og sikre samfunnskritisk kommunikasjonsinfrastruktur? Statens graderte plattformtjenester (SGP) utvikler og drifter en av Norges mest kritiske plattformer for digital kommunikasjon og samhandling - i fred, krise og krig. I en verden…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/da211427-3cd9-48fb-adaf-e43342c96d5a",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313510",
+   "published": "2026-12-17",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "id": "f2755378-57e3-4b9b-a5c1-c5f9a29ddac8",
+   "company": "Høyskolen Kristiania – Ernst G Mortensens Stiftelse",
+   "title": "PhD Fellowship in Trustworthy Agentic DevSecOps for Computer Vision and Deep Learning Systems",
+   "type": "Part-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-29",
+   "fit": 1,
+   "description": "Kristiania University of Applied Sciences Kristiania University of Applied Sciences conducts research and offers education in management, organisation, marketing, communication, computer science, health sciences, innovation and the arts. With more than 20,000…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f2755378-57e3-4b9b-a5c1-c5f9a29ddac8",
+   "apply_url": "https://www.kristiania.no/om-kristiania/ledige-stillinger/?rmpage=apply&rmjob=1016&ref=nav.no&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "deep learning",
+    "llm"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "87bfa7d1-8519-4bf9-81fe-c5d1c38fc8e6",
    "company": "University of Oslo",
    "title": "Postdoctoral Research Fellow in Economics",
@@ -2651,6 +2840,26 @@
    "first_seen": "2026-12-11"
   },
   {
+   "id": "ed1a1db6-66c5-4c09-8982-00832b3c422d",
+   "company": "University of Oslo",
+   "title": "Doctoral Research Fellowship in Asian Studies",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-02-14",
+   "fit": 1,
+   "description": "Job description A Doctoral Research Fellowship (SKO 1017) in Asian Studies is available at the Department of Culture, Religion, Asian and Middle Eastern Studies, University of Oslo. A fully funded PhD position is available in the project “Coastal Lives in…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ed1a1db6-66c5-4c09-8982-00832b3c422d",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312525",
+   "published": "2026-12-18",
+   "matched": [
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
+  },
+  {
    "id": "ffb6925a-e81b-4745-b241-1c805f0e425f",
    "company": "Retyre AS",
    "title": "Senior Industrialization Engineer",
@@ -2685,57 +2894,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
-   "company": "MUNU AS",
-   "title": "Software Engineer – FinTech Payments | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 1,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Build payments that work at the counter and online, even during the dinner rush. At MUNU, you’ll own payment flows from terminal and NFC…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e0b10e11-eaad-4120-9b1f-9271f5fabc6c",
-   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "1d8664a6-4a2f-4c4b-9399-6b58e5e2c0fa",
-   "company": "MUNU AS",
-   "title": "Software Engineer – Front of House | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 1,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. An order still needs to reach the kitchen when the venue loses its internet connection. At MUNU, you’ll build the POS app that restaurant teams…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1d8664a6-4a2f-4c4b-9399-6b58e5e2c0fa",
-   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-13"
-  },
-  {
-   "id": "f5347254-67b6-4fd2-bd45-07bb5ff002b9",
-   "company": "MUNU AS",
-   "title": "Software Engineer – Booking | MUNU",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "30.12.2026",
-   "fit": 1,
-   "description": "Location: Sannergata 2, 0557 Oslo, or Olav Vs gate 11, 4005 Stavanger. Permanent, full-time. Salary by agreement. Two guests book the last table at the same time. Your code decides what happens next. At MUNU, you’ll own the reservation product from the…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f5347254-67b6-4fd2-bd45-07bb5ff002b9",
-   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
-   "published": "2026-12-10",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-13"
   },
   {
    "id": "15806984-237e-4d88-b2fd-31ed9ae9e1eb",
@@ -3161,6 +3319,23 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "3f2c4e98-ae24-4e94-a758-b4a67b209a8b",
+   "company": "Trio Bemanning AS",
+   "title": "Vil du jobbe med spennende nettverksløsninger i et komplekst og samfunnskritisk IT-miljø?",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Vi søker en dyktig og engasjert Cisco-nettverkskonsulent med kompetanse på CCNP-nivå til et spennende konsulentoppdrag hos en større virksomhet i Oslo. Vi ser etter deg som har solid teknisk kompetanse, tar initiativ og ønsker å bidra til både stabil drift og…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3f2c4e98-ae24-4e94-a758-b4a67b209a8b",
+   "apply_url": "https://apply.recman.page/job_post.php?id=496363&path=nav&sub_id=1222",
+   "published": "2026-12-18",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-18"
   }
  ]
 }
