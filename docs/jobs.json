@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:07:36+00:00",
+ "updated": "2026-12-19T10:35:52+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 169,
+ "count": 183,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -465,6 +465,76 @@
    "first_seen": "2026-12-14"
   },
   {
+   "id": "f69b46c0-4d4d-4459-9eae-ae61354645e0",
+   "company": "DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING",
+   "title": "Vil du bygge dataplattformen for mer effektiv ressursbruk i staten?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 4,
+   "description": "Gjennom effektiv ressursbruk i staten kan vi løse flere oppgaver for fellesskapet og støtte opp om viktige samfunnsmål. Dette er kjernen i samfunnsoppdraget vårt i Direktoratet for forvaltning og økonomistyring (DFØ). Bedre utnyttelse av statens data kan gi…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f69b46c0-4d4d-4459-9eae-ae61354645e0",
+   "apply_url": "https://direktoratet.contactrh.com/jobs/14035/44641863/nb_NO",
+   "published": "2026-12-18",
+   "matched": [
+    "analytiker",
+    "data engineer",
+    "dataingeniør",
+    "kunstig intelligens",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "fb540f58-c176-4a7d-9200-42c2d122e428",
+   "company": "Skatteetaten, IT",
+   "title": "Du videreutvikler Skatteetatens dataplattform slik at fagmiljøene enklere kan bruke både data og analyser i arbeidet sitt.",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-18",
+   "fit": 4,
+   "description": "Når fagmiljøene i Skatteetaten lager dataprodukter, analyser, rapporter og modeller, bruker de data- og analyseplattformen vår. Nå ønsker vi å styrke utviklingsmiljøet med en erfaren utvikler som vil være med på å gjøre plattformen enklere å bruke, mer…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/fb540f58-c176-4a7d-9200-42c2d122e428",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5225896242&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "databricks",
+    "kunstig intelligens",
+    "maskinlæring",
+    "power bi",
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "caf49dbd-7bf1-4d38-8734-743a51c82146",
+   "company": "Utdanningsdirektoratet",
+   "title": "Data- og plattformansvarlig",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-18",
+   "fit": 4,
+   "description": "Data- og plattformansvarlig – Vil du være med å utvikle en ny nasjonal dataplattform for barnehager og grunnskoler? Vil du være med å forme en ny nasjonal løsning for innrapportering av individdata fra barnehager og grunnskoler? Vi søker en data- og…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/caf49dbd-7bf1-4d38-8734-743a51c82146",
+   "apply_url": "https://direktoratet-for-forvaltn.contactrh.com/jobs/14035/44642080/nb_NO",
+   "published": "2026-12-18",
+   "matched": [
+    "datavitenskap",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "3e3cf1b2-a07c-4945-8012-093968a267f8",
    "company": "Veksthuset Rekruttering AS",
    "title": "Vil du bygge AI-agenter som løser virkelige problemer? Bli med AIMZ!",
@@ -810,6 +880,69 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "5b2a8bfc-a3c6-46eb-8056-95453eff5df6",
+   "company": "Reguleringsmyndigheten for Energi, Norges vassdrags- og energidirektorat (NVE)",
+   "title": "RME søker engasjerte studenter til sommerprosjektet 2027!",
+   "type": "Summer internship",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 3,
+   "description": "Vil du utforske hvordan vi kan utnytte strømnettet bedre? Reguleringsmyndigheten for energi (RME) sin rolle er å sikre at reguleringen legger til rette for et strømnett som tjener samfunnet på best mulig måte. Behovet for nettkapasitet øker raskt, og flere…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5b2a8bfc-a3c6-46eb-8056-95453eff5df6",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5226039913&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "83f90e3c-e196-46c1-8cd2-95d29345b772",
+   "company": "Universitetet i Oslo",
+   "title": "Systemdrift ingeniør, to stillinger.",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 3,
+   "description": "Om stillingen Vi styrker vår satsing på infrastruktur og har to ledige stillinger som overingeniør/senioringeniør. Avhengig av hvor du har dine faglige styrker tilpasser vi fokus og spissing av arbeidsoppgavene dine. IT-avdelingen ved Universitetet i Oslo…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/83f90e3c-e196-46c1-8cd2-95d29345b772",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312973",
+   "published": "2026-12-18",
+   "matched": [
+    "python",
+    "statistikk",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "ba911a53-c476-41d3-9c63-8c0cb81ff1fa",
+   "company": "Direktoratet for medisinske produkter",
+   "title": "Data Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-18",
+   "fit": 3,
+   "description": "I Direktoratet for medisinske produkter (DMP) bruker vi data og teknologi for å løse viktige samfunnsoppgaver. Vi etablerer en ny dataplattform på Microsoft Fabric og søker en data engineer som vil være med på å videreutvikle og vedlikeholde plattformen og…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ba911a53-c476-41d3-9c63-8c0cb81ff1fa",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5226072931&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "data engineer",
+    "dataanalytiker",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "c46f0ce1-12a8-4790-9493-6de31c2c9db7",
    "company": "Norsk nukleær dekommisjonering",
    "title": "Vil du lede et unikt teknologiprosjekt med internasjonal betydning?",
@@ -1129,6 +1262,26 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "ffd71b24-efc1-4ea4-af1f-baf35c0f5526",
+   "company": "Byggdrift",
+   "title": "Rådgiver digitalisering og kunstig intelligens (KI) – Eiendom",
+   "type": "Full-time",
+   "location": "Langhus",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-03",
+   "fit": 2,
+   "description": "Vil du bidra til smartere og mer effektive eiendomstjenester gjennom digitalisering og kunstig intelligens? Vi søker en utviklingsorientert rådgiver som vil være med på å forme fremtidens eiendomstjenester i Nordre Follo. I denne stillingen får du en sentral…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ffd71b24-efc1-4ea4-af1f-baf35c0f5526",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5223654137&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "dataanalyse",
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "2f057262-5079-4c50-a482-fcc729360b6c",
    "company": "Forskningsrådet",
    "title": "Seniorrådgiver Analyse og utvikling av internasjonalt samarbeid",
@@ -1436,6 +1589,48 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "f525f4f0-6ce7-436a-8783-6894d467a2c1",
+   "company": "Kripos",
+   "title": "Når nettverkstrafikk blir en del av etterforskningen",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 2,
+   "description": "Om stillingen Vi søker deg som har god teknologiforståelse, et analytisk hode og interesse for problemstillinger som ikke alltid har en kjent løsning. Du har gjerne bakgrunn fra nettverksteknologi, informasjonssikkerhet eller programvareutvikling. Hos oss vil…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f525f4f0-6ce7-436a-8783-6894d467a2c1",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312775",
+   "published": "2026-12-18",
+   "matched": [
+    "dataanalyse",
+    "python",
+    "statistikk",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "06e420e6-b3f7-45d2-b08f-be266640a0a4",
+   "company": "Tolletaten",
+   "title": "Analytiker",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 2,
+   "description": "Vi søker analytiker til Etterretningsdivisjonen - ønsker du å være med på å bekjempe smugling? Narkotika, våpen, falske legemidler, giftig mat, miljøskadelige stoffer og dyresykdommer er bare noen av truslene Tolletaten bidrar til å bekjempe. De kriminelle…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/06e420e6-b3f7-45d2-b08f-be266640a0a4",
+   "apply_url": "https://dfo-notolletaten.contactrh.com/jobs/14035/44642859/nb_NO",
+   "published": "2026-12-18",
+   "matched": [
+    "analytiker",
+    "dataanalyse"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "af24ec2b-19c3-42f3-8f57-1b9695d6eb3c",
    "company": " Riksrevisjonen",
    "title": "Vil du lede utviklingen av fremtidens metodestøtte, dataanalyser og digitale løsninger for revisjon?",
@@ -1476,6 +1671,26 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "22324461-d5f9-451b-a227-0564612be473",
+   "company": "IT, Skatteetaten",
+   "title": "Vi ser etter deg som vil være med å utforme Skatteetatens fremtidige IT-løsninger!",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-11",
+   "fit": 2,
+   "description": "Vi ønsker å utvide staben vår med en dyktig IT-arkitekt - du er enten erfaren arkitekt eller en som er i ferd med å bygge seg opp som arkitekt. Litt om arkitektrollen i Skatteetaten Skatteetaten har gjennom en årrekke vært en pioner innen digitalisering av…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/22324461-d5f9-451b-a227-0564612be473",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5222923631&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "kunstig intelligens",
+    "maskinlæring"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "54fd1a5c-acb8-420d-9ef5-f4169321b029",
    "company": "ERP og analyse, Sykehusapotekene HF",
    "title": "Rådgiver logistikk og grunndata",
@@ -1510,6 +1725,25 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-17"
+  },
+  {
+   "id": "f6ec4b8e-76cb-46eb-afce-e7dc0d15a6b2",
+   "company": "Utdanningsdirektoratet",
+   "title": "Vil du lede videreutviklingen av Utdanningsdirektoratets statistikksystem?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-18",
+   "fit": 2,
+   "description": "Vil du lede videreutviklingen av Utdanningsdirektoratets statistikksystem? Produkteier/tjenesteansvarlig for Utdanningsdirektoratets statistikksystem. Avdeling for data søker en produktleder/tjenesteansvarlig for Utdanningsdirektoratets statistikksystem…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f6ec4b8e-76cb-46eb-afce-e7dc0d15a6b2",
+   "apply_url": "https://direktoratet-for-forvaltn.contactrh.com/jobs/14035/44642047/nb_NO",
+   "published": "2026-12-18",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "55a8e93b-4171-4228-a9aa-dfc027475da1",
@@ -1672,25 +1906,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "d8f26a97-2500-42f3-9c65-4c7eea2b8644",
-   "company": "Nevroklinikken (NVR), Vilhelm Magnus forskningslaboratorium, Oslo universitetssykehus HF",
-   "title": "Postdoc/Researcher  in Translational Glioma Biology",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-18",
-   "fit": 1,
-   "description": "A postdoc position in translational brain cancer research is available at the Vilhem Magnus Laboratory for Neurosurgical Research, the translational research group at the Department of Neurosurgery. Our aim is to develop novel treatment options for patients…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d8f26a97-2500-42f3-9c65-4c7eea2b8644",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5201019518&language=en&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-26",
-   "matched": [
-    "data analysis"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "336971df-6a5c-48a7-b714-25669509d99f",
@@ -2475,6 +2690,44 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "ec4f3382-a481-4383-8c2c-518d9eb81223",
+   "company": "DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING",
+   "title": "Vil du være med å forme fremtidens digitale løsninger for staten?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Gjennom effektiv ressursbruk i staten kan vi løse enda flere oppgaver for fellesskapet og støtte opp om viktige samfunnsmål. Dette er kjernen i samfunnsoppdraget vårt i DFØ. Vi jobber etter smidige prinsipper og beveger oss gradvis mot mer produktorienterte…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ec4f3382-a481-4383-8c2c-518d9eb81223",
+   "apply_url": "https://direktoratet.contactrh.com/jobs/14035/44642020/nb_NO",
+   "published": "2026-12-18",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
+   "id": "403df74f-72a9-4782-9929-f891a0634bc3",
+   "company": "University of Oslo",
+   "title": "PhD Research Fellow in Soft Matter",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "About the position Position as PhD Research Fellow in chemistry/physical chemistry available at Department of Chemistry. The fellowship period is four years that will involve 25 % of other career-promoting work. Other career-promoting work may consist of…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/403df74f-72a9-4782-9929-f891a0634bc3",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313981",
+   "published": "2026-12-18",
+   "matched": [
+    "data analysis",
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "7ceb08d1-616e-4998-bac9-d55b61844d97",
    "company": "Digitaliserings- og forvaltningsdepartementet (DFD)",
    "title": "Seniorrådgiver/utredningsleder - KI-politikk og samordning av digital sikkerhet",
@@ -2648,6 +2901,25 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "d77cb7ca-5868-46e7-a253-bf1e1d268041",
+   "company": "Direktoratet for medisinske produkter",
+   "title": "Biostatistiker/Epidemiolog - Område metodevurdering",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 1,
+   "description": "Vi søker to biostatistikere/epidemiologer til metodevurderinger og helhetlige gjennomganger av medisinske produkter. Du vil være med på å forme fremtidens pasientbehandling i Norge basert på felles europeisk og nordisk samarbeid og være tett på beslutninger i…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/d77cb7ca-5868-46e7-a253-bf1e1d268041",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5226174070&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-18",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
+  },
+  {
    "id": "2341f073-4c39-4767-bcdf-e5e51c0d12dd",
    "company": "Teknologi og Eiendom, Institutt for energiteknikk (IFE)",
    "title": "Vil du forme fremtidens sikkerhetsarkitektur i et av Norges ledende forskningsmiljøer?",
@@ -2685,6 +2957,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "fc875eb1-ae2c-45ae-8946-ee43a32c26bd",
+   "company": "Landbruksdirektoratet",
+   "title": "Seniorrådgiver i sekretariatet for forskningsstyrene for jordbruk og matindustri",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-18",
+   "fit": 1,
+   "description": "Om stillingen Vi søker etter deg som vil jobbe med forskning i verdikjeden for mat og drikke. Du vil inngå i et team som består av fire medarbeidere som utgjør sekretariatet for Forskningsmidlene for jordbruk og matindustri. Sekretariatet har ansvar for å…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/fc875eb1-ae2c-45ae-8946-ee43a32c26bd",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/314032",
+   "published": "2026-12-18",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-19"
   },
   {
    "id": "95afd71e-a9c5-4c31-ba4f-9a5f51d7a995",
