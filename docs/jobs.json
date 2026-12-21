@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:44:06+00:00",
+ "updated": "2026-12-21T12:52:31+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 183,
+ "count": 193,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -140,6 +140,54 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "af00b113-82e3-4710-9d54-a0ef116e5467",
+   "company": "Ansettr AS",
+   "title": "Want to make a global sports platform with 4 million users truly data driven? Spond is hiring a Data Analyst (apply without a CV or cover letter)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "2027-01-11",
+   "fit": 5,
+   "description": "Over 4 million people use Spond every month, and a new data team is set to make the company truly data driven. Join them and turn data into decisions that shape the product! Spond is a Norwegian tech company that makes admin, payments and communication easy…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/af00b113-82e3-4710-9d54-a0ef116e5467",
+   "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/data-analyst/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-21",
+   "matched": [
+    "analyst",
+    "data analyst",
+    "data engineer",
+    "databricks",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "8ace90da-3750-4734-bb78-ffe4568f0088",
+   "company": "Statens graderte plattformtjenester (SGP)",
+   "title": "Vil du gjøre store mengder sikkerhetsdata om til innsikt som faktisk brukes?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-11",
+   "fit": 5,
+   "description": "Analytiker dashboard og rapportering Statens graderte plattformtjenester (SGP) utvikler og drifter Norges mest kritiske plattform for digital kommunikasjon og samhandling - i fred, krise og krig. I en verden preget av geopolitisk uro og økende digitale…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8ace90da-3750-4734-bb78-ffe4568f0088",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/314117",
+   "published": "2026-12-21",
+   "matched": [
+    "analytiker",
+    "dashboard",
+    "dataanalyse",
+    "power bi",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "4741294b-1e77-4274-bbf3-abc665afd74f",
@@ -423,6 +471,30 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "0c1460c4-f502-4ca3-8243-5aebbe1172fb",
+   "company": "Oslo kommune, Digitaliseringsetaten",
+   "title": "Vil du hjelpe Oslo kommune å bli enda mer datadreven?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-07",
+   "fit": 4,
+   "description": "Vi ser etter en Data engineer(tech lead) som trives med å jobbe tett på brukere! Litt om oppdraget: Fra antakelser til kunnskap Oslos befolkning blir stadig eldre. Hvis vi skal kunne tilby gode, rettferdige og effektive helsetjenester i fremtiden, må…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0c1460c4-f502-4ca3-8243-5aebbe1172fb",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5225412782&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [
+    "data engineer",
+    "dataanalytiker",
+    "databricks",
+    "dataingeniør",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "074a96a3-72cb-4fa8-86a5-329cf5e19aba",
    "company": "Seksjon for store banker, Finanstilsynet",
    "title": "Økonom med erfaring fra stresstesting og analytisk arbeid?",
@@ -487,6 +559,30 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "2e43f420-f76d-47cc-9b63-7f7ac824c101",
+   "company": "University of Oslo",
+   "title": "Associate Professor in Machine Learning",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-17",
+   "fit": 4,
+   "description": "About the position The University of Oslo (UiO) invites applications for a full-time, permanent Associate Professor position in machine learning (ML) for immune receptor recognition. The position is based at the Department of Informatics (IFI), Faculty of…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/2e43f420-f76d-47cc-9b63-7f7ac824c101",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313886",
+   "published": "2026-12-21",
+   "matched": [
+    "data science",
+    "deep learning",
+    "machine learning",
+    "statistics",
+    "data science",
+    "machine learning"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "fb540f58-c176-4a7d-9200-42c2d122e428",
@@ -556,25 +652,25 @@
    "first_seen": "2026-12-06"
   },
   {
-   "id": "cb194ab4-5fa4-41fc-86ef-aee734b74bce",
-   "company": "Etterretningstjenesten",
-   "title": "ELINT-analytikere søkes",
+   "id": "23c04966-06b8-4430-b6a3-faeec244599e",
+   "company": "NHC Norge",
+   "title": "Business Analyst / Business Controller",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "2026-12-20",
+   "deadline": "13.07.2024",
    "fit": 3,
-   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Vil du være med å bidra i utviklingen av Norges ELINT-kapabiliteter?…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/cb194ab4-5fa4-41fc-86ef-aee734b74bce",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5219287306&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-12-03",
+   "description": "NHC Group er et norskeid, multinasjonalt selskap med hovedkontor i Karl Johans gate. Gjennom Norlandia, Aberia og Hero tilbyr selskapet velferdstjenester innen barnehage, helse, omsorg, avlastning og integrering. NHC har ca. 20 000 ansatte i Norge, Sverige,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/23c04966-06b8-4430-b6a3-faeec244599e",
+   "apply_url": "https://job.mojob.io/31462/?utm_id=22606&utm_campaign=22606&utm_medium=job_share&utm_source=nav&utm_term=Business+Analyst+%2F+Business+Controller&utm_content=31462",
+   "published": "2024-06-14",
    "matched": [
-    "analytiker",
-    "python",
-    "python"
+    "analyst",
+    "power bi",
+    "visualisering"
    ],
    "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
+   "first_seen": "2026-12-21"
   },
   {
    "id": "06f22a3c-4087-4d46-99ef-4d73b093ee63",
@@ -859,6 +955,49 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "7b686e1d-2eb7-4cdf-b767-c8ec7d3b670c",
+   "company": "Oslo kommune, Digitaliseringsetaten",
+   "title": "Er du en nyutdannet jurist som kjenner det rykker i juristfoten når media setter søkelyset på personvern?",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 3,
+   "description": "Er du en nyutdannet gladjurist som brenner for personvernvennlig og trygg digitalisering? Har du i tillegg sans for produktutvikling og tjenester som gjør det enklere for Oslos ansatte og innbyggere? Da har vi en 100 prosent samfunnsnyttig godbit til deg.…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7b686e1d-2eb7-4cdf-b767-c8ec7d3b670c",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5222498901&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [
+    "dataanalyse"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "8012a06f-302e-4be7-af42-59911e6be60c",
+   "company": "Universitetet i Oslo",
+   "title": "Forsker innen språkteknologi",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "2027-01-11",
+   "fit": 3,
+   "description": "Om stillingen Vi har ledig stilling som forsker innen språkteknologi i 100% stilling ved Språkteknologigruppen (Language Technology Group; LTG), Institutt for Informatikk. Tilsettingen gjelder for en periode på 14 måneder. Tiltredelse senest 01.03.2027.…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/8012a06f-302e-4be7-af42-59911e6be60c",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313730",
+   "published": "2026-12-21",
+   "matched": [
+    "maskinlæring",
+    "nlp",
+    "python",
+    "språkmodell",
+    "statistikk",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "423f9cc9-cf43-4ffc-81dd-76a5ced77b52",
@@ -1727,6 +1866,25 @@
    "first_seen": "2026-12-17"
   },
   {
+   "id": "5722d2fd-d238-4f49-9d7c-d2ea7ebbd226",
+   "company": "Byggmakker Handel ",
+   "title": "Business Controller / Business Analytics",
+   "type": "Full-time",
+   "location": "Skedsmokorset",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 2,
+   "description": "Om stillingen Vil du bruke analysene dine til å påvirke lønnsomheten og retningen i en stor handelsvirksomhet? Vi søker en analytisk og forretningsorientert Business Controller / Business Analytics som skal bli en nøkkelressurs i Controller-teamet vårt.…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5722d2fd-d238-4f49-9d7c-d2ea7ebbd226",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313627",
+   "published": "2026-12-21",
+   "matched": [
+    "power bi"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "f6ec4b8e-76cb-46eb-afce-e7dc0d15a6b2",
    "company": "Utdanningsdirektoratet",
    "title": "Vil du lede videreutviklingen av Utdanningsdirektoratets statistikksystem?",
@@ -1829,6 +1987,28 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "149bf0a0-7b2c-4988-a8b7-deaae87735b3",
+   "company": "Department of\n\nMedical Genetics, Section for Research and Development, Oslo\n\nUniversity Hospital HF",
+   "title": "Senior researcher\nin molecular\nbiology and\nbioinformatics",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-31",
+   "fit": 2,
+   "description": "A permanent position (100 %) as senior researcher is available at the section for research and developement. We are looking for an ambitious and independent researcher to join our medical genetic research environment. The successful candidate should have…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/149bf0a0-7b2c-4988-a8b7-deaae87735b3",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5221177174&language=en&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [
+    "machine learning",
+    "python",
+    "machine learning",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "65af5209-d985-4055-bb4e-b6e6b5a65cd3",
    "company": "Telenor Norge",
    "title": "Platform Engineer – Core Automation",
@@ -1841,26 +2021,6 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/65af5209-d985-4055-bb4e-b6e6b5a65cd3",
    "apply_url": "https://kollegia.no/jobs/qd73k8rrgty5xw1s1yp9pea7zn8j22wb?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-11-10",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "48f06bf3-00f2-4600-879f-a8d37d462f00",
-   "company": "Zen Finans AS",
-   "title": "Plattform- og sikkerhetsutvikler",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "Snarest",
-   "fit": 2,
-   "description": "Vil du sørge for at nye finansprodukter er trygge fra første dag? Zen Finans er et selskap i sterk vekst med 40 ansatte, og vi bruker AI aktivt hver dag, både i produktene våre og i måten vi jobber på. Nå vil vi lage flere nye produkter for kundene våre. Vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/48f06bf3-00f2-4600-879f-a8d37d462f00",
-   "apply_url": "",
-   "published": "2026-11-16",
    "matched": [
     "python",
     "python"
@@ -1906,23 +2066,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "336971df-6a5c-48a7-b714-25669509d99f",
-   "company": "IT, Forsvarets forskningsinstitutt",
-   "title": "Assisterende IT-direktør",
-   "type": "Full-time",
-   "location": "Kjeller",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-20",
-   "fit": 1,
-   "description": "FFI søker en engasjert assisterende IT-direktør som vil spille en sentral rolle i å videreutvikle IT-avdelingen ved Forsvarets forskningsinstitutt (FFI). FFI er forsvarssektorens eget forskningsinstitutt – et sivilt institutt som jobber for å styrke Norges…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/336971df-6a5c-48a7-b714-25669509d99f",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5210187483&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-12-08",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-08"
   },
   {
    "id": "0bf2cf52-45c3-426a-aa7a-2d674768fc0f",
@@ -2224,6 +2367,25 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "b0fc20f4-fc22-490f-bae6-f02355410d55",
+   "company": "Seksjon geografisk analyse, Oslo kommune, Plan- og bygningsetaten",
+   "title": "Geodatakonsulent",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-03",
+   "fit": 1,
+   "description": "Vil du jobbe med GIS og geografisk analyse, og bidra til forberedelsene til Tall Ships Races 2029? I 2029 er Oslo vertsby for Tall Ships Races, et av verdens største maritime kultur- og ungdomsarrangementer. Vi søker deg som gjennom GIS, geografiske analyser…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b0fc20f4-fc22-490f-bae6-f02355410d55",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5215238817&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [
+    "visualisering"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
+  },
+  {
    "id": "c0da4767-cd89-435e-b06c-9f4da50a752c",
    "company": "Etterretningstjenesten",
    "title": "Kontorsjef analyse og produksjon",
@@ -2409,6 +2571,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "a97f132b-8302-4c36-8c8d-0c9fd52fa6d1",
+   "company": "Forsvarets forskningsinstitutt",
+   "title": "Vi søker forsker til satellittintegrasjon og romsystemutvikling!",
+   "type": "Full-time",
+   "location": "Kjeller",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-05",
+   "fit": 1,
+   "description": "Vil du bli en del av landets ledende miljø innen forskning og eksperimentering med satellitter for overvåking, navigasjon og kommunikasjon? Ved FFI utvikler vi instrumenter og teknologi til satellitter som skal skytes opp i bane rundt jorda. Vi er landets…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/a97f132b-8302-4c36-8c8d-0c9fd52fa6d1",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5222832550&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [
+    "dataanalyse"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "2e922010-9cc4-450a-be6d-f8181aef220a",
@@ -2635,6 +2816,23 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "f026d88a-03da-4432-8a08-22aa1af8d738",
+   "company": "Felles IKT-plattform, Oslo kommune, Digitaliseringsetaten",
+   "title": "Vil du være med å forme hvordan en av Norges største organisasjoner samarbeider digitalt?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Har du god teknisk kompetanse og liker å rådgi og støtte i komplekse problemstillinger? Vi søker nå en tjenesteforvalter som vil få en nøkkelrolle i å forvalte og videreutvikle Microsoft 365 porteføljen i Oslo kommune. Som tjenesteforvalter er du med å legge…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f026d88a-03da-4432-8a08-22aa1af8d738",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5223736599&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "dd23135b-a16f-4084-883e-77af74db71e2",
@@ -3329,6 +3527,23 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-11"
+  },
+  {
+   "id": "f682046f-947c-4be4-95d0-75ece7eb8d13",
+   "company": "Visma Amili AS",
+   "title": "Utvikler som vil bygge betalingsløsninger sammen med kodeagenter?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": null,
+   "fit": 1,
+   "description": "Kortversjonen Som Product Engineer i Visma Amili tar du løsninger fra kundebehov til produksjon i stacken vår, .NET, C# og React, med kodeagenter som en fast del av verktøykassa. Er du en sterk utvikler som allerede har latt en kodeagent gjøre mye av jobben,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f682046f-947c-4be4-95d0-75ece7eb8d13",
+   "apply_url": "https://vismaamilias.teamtailor.com/jobs/8901166-utvikler-som-vil-bygge-betalingslosninger-sammen-med-kodeagenter/applications/new?promotion=2353282-nav-no",
+   "published": "2026-12-17",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "d85dd0b0-99b3-4517-8a08-dac37eb00931",
