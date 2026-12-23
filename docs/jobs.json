@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:33:26+00:00",
+ "updated": "2026-12-23T12:09:25+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 201,
+ "count": 215,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -633,6 +633,28 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "f930c279-3ae3-445d-9ff6-e162e16f055c",
+   "company": "Ansettr AS",
+   "title": "Data & Analytics Engineer til Amedia - Norges største utgiver av redaktørstyrte medier! (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-13",
+   "fit": 4,
+   "description": "Amedia er inne i en spennende utviklingsfase, der vi skal bli enda bedre på å benytte oss av egne data til forbedre kundereisen, brukeropplevelse og markedsføring. I den anledning ser vi nå etter deg som som vil være med å videreutvikle datainfrastrukturen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f930c279-3ae3-445d-9ff6-e162e16f055c",
+   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/data-analytics-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-23",
+   "matched": [
+    "data scientist",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "2e43f420-f76d-47cc-9b63-7f7ac824c101",
    "company": "University of Oslo",
    "title": "Associate Professor in Machine Learning",
@@ -1017,6 +1039,26 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "4d275eda-aba7-4344-ad06-372f03be7711",
+   "company": "Etterretningstjenesten",
+   "title": "Med teknologi og lovverk i konstant utvikling, søker vi flere utviklere til å bygge systemene våre",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-11",
+   "fit": 3,
+   "description": "Etterretningstjenesten – Viten om verden for vern av Norge Etterretningstjenestens oppdrag er å samle inn informasjon og varsle om forhold i utlandet som kan true Norge og norske interesser. Som systemutvikler vil du, sammen med utviklingsteamet, utvikle…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/4d275eda-aba7-4344-ad06-372f03be7711",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227035264&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-22",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "423f9cc9-cf43-4ffc-81dd-76a5ced77b52",
    "company": "Forsvarsmateriell",
    "title": "Vil du jobbe med sikkerhetspolitikk, forsvarsteknologi og internasjonalt samarbeid?",
@@ -1116,6 +1158,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "676b27ef-e958-42dd-aaed-7e1a6c12b16e",
+   "company": "Oslo kommune, Klimaetaten",
+   "title": "Klimaetatens sommerprosjekt 2027",
+   "type": "Summer internship",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-02-07",
+   "fit": 3,
+   "description": "Vil du bruke sommeren på klimaløsninger i Oslo? Klimaetaten har nylig laget et faggrunnlag for revidert klimastrategi mot 2040. Omstillingen til en klimavennlig by forutsetter at utslippskutt, klimatilpasning, natur og energi ses i sammenheng. I årets…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/676b27ef-e958-42dd-aaed-7e1a6c12b16e",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227421802&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-23",
+   "matched": [
+    "dataanalyse"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "8690d87f-34e8-446f-b79e-4abc464f2b0d",
@@ -1765,6 +1826,26 @@
    "first_seen": "2026-12-22"
   },
   {
+   "id": "4dc20a55-8127-4284-9ff6-cdb584667b70",
+   "company": "Forsvarsstaben",
+   "title": "Vil du være med på laget for å gjøre Forsvaret til en moderne datadrevet organisasjon?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 2,
+   "description": "Vil du være med på å digitalisere Forsvaret? Har du bred kunnskap og erfaring med data og analyse? Vi trenger deg på laget for å gjøre Forsvaret til en moderne datadrevet organisasjon. Forsvarsstaben (FST) har på vegne av Forsvarssjefen (FSJ) utøvende…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/4dc20a55-8127-4284-9ff6-cdb584667b70",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227603386&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-23",
+   "matched": [
+    "business intelligence",
+    "visualisering"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "af24ec2b-19c3-42f3-8f57-1b9695d6eb3c",
    "company": " Riksrevisjonen",
    "title": "Vil du lede utviklingen av fremtidens metodestøtte, dataanalyser og digitale løsninger for revisjon?",
@@ -1823,6 +1904,23 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-19"
+  },
+  {
+   "id": "555190e6-60cd-4347-bad3-58d8ec5fcabe",
+   "company": "Ansettr AS",
+   "title": "Want to shape how a global platform with 4 million users builds with AI? Spond is hiring Backend Engineer (apply without a CV or cover letter)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "2027-01-13",
+   "fit": 2,
+   "description": "Want to shape how a global platform with over 4 million monthly active users builds with AI? We are looking for someone to help us build and scale our AI agent platform. Spond is a product-driven tech company that simplifies life for sports teams, clubs, and…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/555190e6-60cd-4347-bad3-58d8ec5fcabe",
+   "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/software-engineer?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-23",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "54fd1a5c-acb8-420d-9ef5-f4169321b029",
@@ -1897,6 +1995,27 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "1ab1e5f3-5b49-4d9e-8f85-5b4ee903649e",
+   "company": "Forsvarsmateriell, Strategisk styring og utvikling",
+   "title": "Vil du gjøre data til en strategisk ressurs for Forsvarsmateriell?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 2,
+   "description": "Vi søker en informasjonsarkitekt som vil ha en sentral rolle i å videreutvikle Forsvarsmateriells informasjonsarkitektur og sikre at data forvaltes som en strategisk ressurs. Du vil ha en sentral rolle i å realisere Forsvarsmateriells ambisjoner om datadrevet…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1ab1e5f3-5b49-4d9e-8f85-5b4ee903649e",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5225304145&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-22",
+   "matched": [
+    "data engineer",
+    "dataanalyse",
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "f6ec4b8e-76cb-46eb-afce-e7dc0d15a6b2",
@@ -2080,25 +2199,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "817173c6-24b8-42ce-b89c-30dea16778db",
-   "company": "Universitetet i Oslo",
-   "title": "Forsker - 10% stilling IEMF - HLK",
-   "type": "Part-time",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-22",
-   "fit": 1,
-   "description": "Om stillingen Institutt for eksperimentell medisinsk forskning (IEMF) som ligger sentralt og idyllisk i Oslo, er et innovativt og dynamisk medisinsk forskningsmiljø som gjennom forskning søker å forstå den molekylære årsaken til utvikling av hjertesvikt. Vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/817173c6-24b8-42ce-b89c-30dea16778db",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/311221",
-   "published": "2026-12-01",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "1995053d-c250-4164-b04d-329a69f2ce09",
@@ -2898,6 +2998,25 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "ca16692b-c049-4bc4-ac68-ecbd4ccb169d",
+   "company": "Seksjon Digitalisering, Sykehusbygg HF",
+   "title": "Assisterende leder for digitalisering",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Vil du lede mennesker og digital utvikling i Sykehusbygg? I Sykehusbygg utvikler vi fremtidens sykehus. For å lykkes trenger vi gode digitale løsninger og smarte arbeidsmåter. Nå søker vi en erfaren leder som kan utvikle medarbeidere, omsette digitale…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ca16692b-c049-4bc4-ac68-ecbd4ccb169d",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5225277585&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-22",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "a90ea009-87cd-4d61-9206-ec4bc3e01500",
    "company": "Seksjon Digitalisering, Sykehusbygg HF",
    "title": "Leder portefølje og digitalisering",
@@ -2934,6 +3053,42 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "f8f1900e-d6a4-4efb-af75-f86795a28801",
+   "company": "Forsvarsstaben",
+   "title": "Har du kunnskap og erfaring med digitalisering og datadrevne prosesser?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Vil du bidra i utviklingen av Forsvaret? Har du bred kunnskap og erfaring med digitalisering og datadrevne prosesser? Vi trenger deg på laget for å drive digital transformasjon av virksomhetsstyringen i Forsvaret. Forsvarsstaben (FST) har på vegne av…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f8f1900e-d6a4-4efb-af75-f86795a28801",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227615621&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-23",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "ce908a36-803e-4a56-9082-9efdb796f459",
+   "company": "Forsvarsstaben",
+   "title": "Vi trenger deg på laget for å sikre konsistente og pålitelige masterdata og referansedata i Forsvaret",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Vil du bidra i utviklingen av Forsvaret? Har du bred kunnskap og erfaring med masterdata management? Vi trenger deg på laget for å sikre konsistente og pålitelige masterdata og referansedata for Forsvaret. Forsvarsstaben (FST) har på vegne av Forsvarssjefen…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ce908a36-803e-4a56-9082-9efdb796f459",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227610432&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-23",
+   "matched": [
+    "analytiker"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "7ceb08d1-616e-4998-bac9-d55b61844d97",
@@ -3032,6 +3187,49 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "1da3f0ef-4763-495e-b065-fcaad949f35e",
+   "company": "Ansettr",
+   "title": "Vil du modernisere dataplattformen i en voksende nordisk bank? Lea Bank søker Senior Data Engineer (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-13",
+   "fit": 1,
+   "description": "Lea Bank vokser i fire europeiske markeder og moderniserer nå dataplattformen hele banken styrer etter. Vi søker en erfaren Senior Data Engineer som vil eie plattformen og forme veien videre. Lea Bank er en digital nisjebank med 70 medarbeidere og nesten 11…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1da3f0ef-4763-495e-b065-fcaad949f35e",
+   "apply_url": "https://ansettr.no/stilling/lea-bank-senior-data-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-23",
+   "matched": [
+    "analytiker",
+    "data engineer",
+    "databricks",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "e604cfd2-5800-4d21-a3ae-5fdd48314ca0",
+   "company": "Ansettr AS",
+   "title": "Bygg AI-produkter som når millioner av lesere! Amedia søker Senior AI-produktutvikler (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-13",
+   "fit": 1,
+   "description": "Amedia har startet et nytt innovasjonsteam som skal lage AI-produkter for lokalavisenes lesere. Vi søker en erfaren utvikler som vil ta ideene fra prototype til produkter som tåler ekte trafikk. Amedia er Norges største utgiver av redaktørstyrte medier, med…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e604cfd2-5800-4d21-a3ae-5fdd48314ca0",
+   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/senior-ai-produktutvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-23",
+   "matched": [
+    "python",
+    "språkmodell",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "77e4276b-b288-4212-9234-f96618fb162a",
    "company": "Statens pensjonskasse",
    "title": "Erfarne utviklere",
@@ -3088,6 +3286,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "29e06167-f15e-440b-ad51-9dd1a21a5b58",
+   "company": "Politiets Fellestjenester",
+   "title": "Anskaffelsesleder IT-anskaffelser",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-15",
+   "fit": 1,
+   "description": "Om stillingen Seksjon for IT-anskaffelser har økende arbeidsmengde, og har behov for omgjengelige, engasjerte og faglig dyktige medarbeidere. Her får du muligheten til å være en del av et av Norges beste og mest kompetente anskaffelsesmiljø! En god offentlig…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/29e06167-f15e-440b-ad51-9dd1a21a5b58",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313907",
+   "published": "2026-12-22",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "c1b553a8-0e19-4f89-9fc0-8964dfe6825b",
@@ -4001,6 +4218,60 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-21"
+  },
+  {
+   "id": "9b10c1a4-b788-4cbc-a220-3b60396ba146",
+   "company": "Ansettr AS",
+   "title": "Vil du være med å videreutvikle det digitale fundamentet som driver energitilførselen til over én million mennesker? Akershus Energi søker IT-tjenesteansvarlig (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Lillestrøm",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Akershus Energi skal bygge en ny modell for IT-forvaltning og leverandørstyring. Nå trenger vi en erfaren leder som kan ta ansvar fra første dag. Akershus Energi er et fornybarkonsern eid av Akershus fylkeskommune. Vi eier ni vannkraftverk, er medeier i…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/9b10c1a4-b788-4cbc-a220-3b60396ba146",
+   "apply_url": "https://akershusenergi.ansettr.no/ledige-stillinger/lillestrom-sentrum/it-tjenesteansvarlig/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-22",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "69c415d1-221e-4679-bfb2-30eb040bc4c1",
+   "company": "ARK Bokhandel",
+   "title": "ARK søker Senior Frontend utvikler",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Ark.no er Norges største nettbokhandel. Den er bygget på en moderne, headless arkitektur og driftes i produksjon av et eget utviklingsteam in-house. Vi bygger nye funksjoner for kundene våre hver uke og deployer daglig. Hos oss blir du med og bestemmer…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/69c415d1-221e-4679-bfb2-30eb040bc4c1",
+   "apply_url": "https://arkbokhandel.teamtailor.com/jobs/8939137-ark-soker-senior-frontend-utvikler/applications/new?promotion=2360678-nav-no",
+   "published": "2026-12-23",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
+  },
+  {
+   "id": "a1b44cc7-e00b-47d3-a568-77c78ebedd8c",
+   "company": "Ansettr",
+   "title": "Vil du bli Head of Development i en av Europas ledende leverandører av datainnsamling? Norstat søker Head of Development (Søk uten CV og søknadsbrev)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "I Norstat er teknologien selve kjernen i produktene og tjenestene vi leverer. Alle svar og data samles inn og bearbeides i våre egenutviklede løsninger. Det er en avgjørende del av konkurransefortrinnet vårt, og nå tar vi neste steg. Vi skal styrke…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/a1b44cc7-e00b-47d3-a568-77c78ebedd8c",
+   "apply_url": "https://ansettr.no/stilling/norstat-head-of-development/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
+   "published": "2026-12-23",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-23"
   }
  ]
 }
