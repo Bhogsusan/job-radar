@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:09:25+00:00",
+ "updated": "2026-12-24T12:19:14+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 215,
+ "count": 213,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -140,6 +140,30 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-10"
+  },
+  {
+   "id": "7792dece-a804-462b-b1af-6b95b029d1e5",
+   "company": "Skatteetaten, Informasjonsforvaltning",
+   "title": "Vil du utvikle BI-løsninger som brukes i Skatteetatens daglige arbeid?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 5,
+   "description": "Skatteetaten har store mengder data som skal brukes til å løse viktige samfunnsoppgaver. Gode BI-løsninger gjør det mulig å følge opp produksjon, forstå utviklingstrekk og ta bedre beslutninger. Vi søker en erfaren BI-utvikler som kan utvikle og videreutvikle…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7792dece-a804-462b-b1af-6b95b029d1e5",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5226050910&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-23",
+   "matched": [
+    "business intelligence",
+    "data engineer",
+    "data science",
+    "dataanalyse",
+    "databricks",
+    "power bi"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "af00b113-82e3-4710-9d54-a0ef116e5467",
@@ -376,28 +400,6 @@
     "machine learning",
     "python",
     "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "bb234f69-d3d8-45df-b2c0-aa63252fef08",
-   "company": "Ansettr AS",
-   "title": "Data & Analytics Engineer til Amedia - Norges største utgiver av redaktørstyrte medier! (Søk uten CV og søknadsbrev)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-23",
-   "fit": 4,
-   "description": "Amedia er inne i en spennende utviklingsfase, der vi skal bli enda bedre på å benytte oss av egne data til forbedre kundereisen, brukeropplevelse og markedsføring. I den anledning ser vi nå etter deg som som vil være med å videreutvikle datainfrastrukturen…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bb234f69-d3d8-45df-b2c0-aa63252fef08",
-   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/data-analytics-engineer/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-12-02",
-   "matched": [
-    "data scientist",
-    "python",
-    "sql",
-    "python"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -1283,45 +1285,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "id": "91a80ad1-d27c-4c05-a4f4-19bdac5fae7a",
-   "company": "Ansettr AS",
-   "title": "Want to shape how a global platform with 4 million users builds with AI? Spond is hiring Backend Engineer (apply without a CV or cover letter)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No (a plus)",
-   "deadline": "2026-12-23",
-   "fit": 2,
-   "description": "Want to shape how a global platform with over 4 million monthly active users builds with AI? We are looking for someone to help us build and scale our AI agent platform. Spond is a product-driven tech company that simplifies life for sports teams, clubs, and…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/91a80ad1-d27c-4c05-a4f4-19bdac5fae7a",
-   "apply_url": "https://spond.ansettr.no/ledige-stillinger/sentrum/software-engineer?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-12-02",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "7bc5149e-524d-49bd-97c2-50f9d2c10f57",
-   "company": "University of Oslo",
-   "title": "Postdoctoral Research Fellow in Surface Science",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-23",
-   "fit": 2,
-   "description": "About the position Postdoctoral Research Fellow position is available at Department of Chemistry, University of Oslo. The appointment is a full-time position and is for a period of four years (25 % of which is devoted to required duties, in the form of…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7bc5149e-524d-49bd-97c2-50f9d2c10f57",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312543",
-   "published": "2026-12-02",
-   "matched": [
-    "python",
-    "statistics",
-    "python",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "c2b9e6c2-2122-4070-aa0b-0cad20b0cc27",
    "company": "University of Oslo",
    "title": "Researcher in Biostatistics",
@@ -2199,25 +2162,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "1995053d-c250-4164-b04d-329a69f2ce09",
-   "company": "Assemblin Caverion",
-   "title": "Business Development Manager – Data Center",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-23",
-   "fit": 1,
-   "description": "Vil du være med på å utvikle et av Norges mest spennende vekstområder? Datasentermarkedet er i sterk utvikling, drevet av økende digitalisering, kunstig intelligens, cloud computing og stadig større behov for sikker og effektiv digital infrastruktur. Vi…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1995053d-c250-4164-b04d-329a69f2ce09",
-   "apply_url": "https://kollegia.no/jobs/qd79ch29491d2rda6kn0vm27m18jkj3a?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
-   "published": "2026-12-15",
-   "matched": [
-    "kunstig intelligens"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "5c2ccba1-6ee6-4e79-84d1-01cb79147886",
@@ -3230,6 +3174,25 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "6f89f613-ec9f-461b-8fba-1c8c671efd1f",
+   "company": "Norsk Utenrikspolitisk Institutt",
+   "title": "Forsker i tidlig karriere – sikkerhets- og forsvarspolitikk (1–2 faste stillinger)",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-13",
+   "fit": 1,
+   "description": "Om stillingene Profil 1: Norsk og internasjonal sikkerhets- og forsvarspolitikk Vi søker en forsker med kunnskap om forsvarssektoren, herunder forsvarsstrukturen og viktige debatter om strategiske valg og dilemmaer. Dette inkluderer kompetanse på norsk…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6f89f613-ec9f-461b-8fba-1c8c671efd1f",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/314237",
+   "published": "2026-12-23",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-24"
+  },
+  {
    "id": "77e4276b-b288-4212-9234-f96618fb162a",
    "company": "Statens pensjonskasse",
    "title": "Erfarne utviklere",
@@ -3441,6 +3404,26 @@
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "70d7f1e1-d428-450c-a5d6-a81be0d89007",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellow position in Soft Robotics",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-01-17",
+   "fit": 1,
+   "description": "About the position We invite applications for a Postdoctoral Research Fellow position in Soft Robotics, available at the Centre for Materials Science and Nanotechnology (SMN). Preferred starting date is no later than 15.08.2027. The fellowship period is three…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/70d7f1e1-d428-450c-a5d6-a81be0d89007",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/314073",
+   "published": "2026-12-23",
+   "matched": [
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-24"
   },
   {
    "id": "2341f073-4c39-4767-bcdf-e5e51c0d12dd",
@@ -3994,27 +3977,6 @@
    "apply_url": "https://jefefunds.tech",
    "published": "2026-11-27",
    "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "5790b210-026b-427a-ae66-b8ff764178f9",
-   "company": "Ansettr AS",
-   "title": "Bygg AI-produkter som når millioner av lesere! Amedia søker Senior AI-produktutvikler (Søk uten CV og søknadsbrev)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "Amedia har startet et nytt innovasjonsteam som skal lage AI-produkter for lokalavisenes lesere. Vi søker en erfaren utvikler som vil ta ideene fra prototype til produkter som tåler ekte trafikk. Amedia er Norges største utgiver av redaktørstyrte medier, med…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5790b210-026b-427a-ae66-b8ff764178f9",
-   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/senior-ai-produktutvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-12-02",
-   "matched": [
-    "python",
-    "språkmodell",
-    "python"
-   ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
   },
