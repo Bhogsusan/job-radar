@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:04:12+00:00",
+ "updated": "2026-12-26T11:35:36+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 213,
+ "count": 218,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -405,6 +405,29 @@
    "first_seen": "2026-12-06"
   },
   {
+   "id": "53aaa6be-f767-4306-9b6d-3895bafd5e94",
+   "company": "Computas AS",
+   "title": "Data Engineer / Data Platform Engineer – Computas | Oslo",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "10.01.2027",
+   "fit": 4,
+   "description": "Gode dataplattformer gjør at flere kan stole på dataene de bruker. Hos Computas bygger du datapipelines og plattformer for norske virksomheter, med rom til å fordype deg i enten data engineering eller plattformarbeid. Dette vil du gjøre. Bygge og drifte…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/53aaa6be-f767-4306-9b6d-3895bafd5e94",
+   "apply_url": "https://your-headway-as.notion.site/9838d0424d054b53bdada4ab2b6dc765?pvs=105",
+   "published": "2026-12-25",
+   "matched": [
+    "data engineer",
+    "databricks",
+    "python",
+    "sql",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "d43cf0e0-38a4-4fc4-9291-c0a88558d8ff",
    "company": "Teknologiavdelingen, Nav",
    "title": "Data Engineer",
@@ -770,6 +793,26 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
+  },
+  {
+   "id": "f6afab02-a46a-4feb-9823-3d588b3cf484",
+   "company": "MUNU AS",
+   "title": "Software Engineer – Cloud Core | MUNU, Oslo",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "10.01.2027",
+   "fit": 3,
+   "description": "How do you change a shared API or data model without breaking the teams that depend on it? At MUNU, you’ll build the backend platform that connects payments, booking, point of sale and restaurant operations. What you’ll do. Own shared data models, ingestion,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f6afab02-a46a-4feb-9823-3d588b3cf484",
+   "apply_url": "https://your-headway-as.notion.site/35afae56d5a64b79bc70b71be958ceda",
+   "published": "2026-12-25",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "70ffc174-a683-4f28-9532-234909c27987",
@@ -2162,6 +2205,23 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "bb8c6d9f-a504-431e-815d-250ee753e6b6",
+   "company": "Dintero AS",
+   "title": "Senior SRE / Platform Engineer – Dintero | Oslo",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "10.01.2027",
+   "fit": 1,
+   "description": "Hvordan skalerer du en betalingsplattform på tvers av regioner uten å miste kontroll på data, oppetid eller gjenoppretting? Hos Dintero får du jobbe med nettopp de avveiingene, tett på både arkitekturen og produksjon. Dette vil du gjøre. Skalere applikasjoner…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bb8c6d9f-a504-431e-815d-250ee753e6b6",
+   "apply_url": "https://app.notion.com/p/6a2961bd1f154f5483382a5d0f5159a3",
+   "published": "2026-12-25",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "5c2ccba1-6ee6-4e79-84d1-01cb79147886",
@@ -3611,6 +3671,45 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-22"
+  },
+  {
+   "id": "63017725-8f55-451b-99e1-212c983cd37a",
+   "company": "Politiets IT-enhet",
+   "title": "Sikkerhetsingeniør til team JustisCERT",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-25",
+   "fit": 1,
+   "description": "Om stillingen Vil du gjøre sikkerhetsarbeid med samfunnsmessig betydning? Blir systemer i justissektoren angrepet, er det ikke bare omdømme som står på spill - det er samfunnets evne til å beskytte innbyggernes rettsikkerhet, trygghet og velferd. Vi trenger…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/63017725-8f55-451b-99e1-212c983cd37a",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313268",
+   "published": "2026-12-26",
+   "matched": [
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "491963ce-83a3-4bd1-9613-a2cfd22f28fb",
+   "company": "Politiets IT-enhet",
+   "title": "Teamleder CSOC Analyse",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-25",
+   "fit": 1,
+   "description": "Om stillingen Vil du lede sikkerhetsarbeid med samfunnsmessig betydning? Politiets IT-enhet søker nå etter erfarne sikkerhetsfolk innen et bredt spekter av sikkerhetsarbeid. Hos oss vil du bli en del av et sterkt fagmiljø innen sikkerhet, men også en…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/491963ce-83a3-4bd1-9613-a2cfd22f28fb",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/313266",
+   "published": "2026-12-26",
+   "matched": [
+    "analytiker",
+    "statistikk"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-26"
   },
   {
    "id": "f2755378-57e3-4b9b-a5c1-c5f9a29ddac8",
