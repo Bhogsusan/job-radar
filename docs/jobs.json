@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:35:36+00:00",
+ "updated": "2026-12-27T11:42:46+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 218,
+ "count": 222,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -2207,6 +2207,52 @@
    "first_seen": "2026-12-16"
   },
   {
+   "id": "76228d90-03ac-4fae-96a9-06a22cf24423",
+   "company": "Arktaria Oslo As",
+   "title": "Senior AI Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 2,
+   "description": "Vi etter deg som kombinerer solid utviklererfaring med praktisk erfaring med KI, og som vil utforske mulighetene sammen med kundene våre. Fra kundens problem til en løsning som fungerer Du setter deg inn i hva kunden prøver å løse, og ser hvor KI kan være…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/76228d90-03ac-4fae-96a9-06a22cf24423",
+   "apply_url": "https://karriere.arktaria.no/jobs/8911755-senior-ai-engineer",
+   "published": "2026-12-26",
+   "matched": [
+    "kunstig intelligens",
+    "llm",
+    "maskinlæring",
+    "språkmodell"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-27"
+  },
+  {
+   "id": "6a246c8c-5c08-4d7c-92e3-a0debb74b5fc",
+   "company": "Arktaria Oslo As",
+   "title": "Senior Data Engineer",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "Snarest",
+   "fit": 2,
+   "description": "Behovet for tilgjengelige, pålitelige og godt organiserte data blir stadig viktigere. Som Data Engineer samler du og foredler datagrunnlaget som gjør det mulig å utvikle dataplatformer og KI-løsninger som fungerer i praksis. Nå ser vi etter flere som vil…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6a246c8c-5c08-4d7c-92e3-a0debb74b5fc",
+   "apply_url": "https://karriere.arktaria.no/jobs/8910933-senior-data-engineer",
+   "published": "2026-12-26",
+   "matched": [
+    "data engineer",
+    "databricks",
+    "maskinlæring",
+    "python",
+    "sql",
+    "visualisering"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-27"
+  },
+  {
    "id": "bb8c6d9f-a504-431e-815d-250ee753e6b6",
    "company": "Dintero AS",
    "title": "Senior SRE / Platform Engineer – Dintero | Oslo",
@@ -2892,6 +2938,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "35149c54-bdab-4c43-bc8d-7ff39d836da2",
+   "company": "Digitaliseringsetaten, Oslo kommune",
+   "title": "Bygg grunnmuren for datadrevne tjenester i Norges største kommune. Er du dataplattformarkitekten vi ser etter?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Ny seksjon. Et felles datamiljø for hele Oslo kommune. Nøkkelrolle og en jobb med spennende faglige utfordringer. Digitaliseringsetaten har nettopp opprettet seksjonen Data og innsikt. Seksjonen har ansvaret for kommunens felles dataplattform, der bydeler,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/35149c54-bdab-4c43-bc8d-7ff39d836da2",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5212848679&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-27",
+   "matched": [
+    "databricks"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-27"
   },
   {
    "id": "f026d88a-03da-4432-8a08-22aa1af8d738",
@@ -4333,6 +4398,23 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-23"
+  },
+  {
+   "id": "c763b0d8-0943-4949-8d36-29925d8b2d3d",
+   "company": "Arktaria Oslo As",
+   "title": "Senior Systemutvikler med agentisk AI erfaring",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "Snarest",
+   "fit": 1,
+   "description": "Vi ser etter deg som liker å løse vanskelige problemer i team med andre og møter verden med nysgjerrighet. Fra små til store prosjekter I Arktaria hjelper vi kunder i både offentlig og privat sektor med å løse små og store utfordringer i team med andre. Vi…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c763b0d8-0943-4949-8d36-29925d8b2d3d",
+   "apply_url": "https://karriere.arktaria.no/jobs/8911838-senior-systemutvikler",
+   "published": "2026-12-26",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-27"
   }
  ]
 }
