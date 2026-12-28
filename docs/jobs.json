@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:42:46+00:00",
+ "updated": "2026-12-28T14:03:28+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 222,
+ "count": 231,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -214,30 +214,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "26df5ec2-a885-4362-bc24-53db57b4e40f",
-   "company": "Plan, Ruter As",
-   "title": "Forretningsutvikler data og innsikt",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2027-01-12",
-   "fit": 5,
-   "description": "I Ruter jobber vi hver dag for å gjøre det enklere for folk å komme seg dit de skal – til fots, på sykkel eller med kollektivtransport. Vi skal redusere behovet for bilbruk, særlig i byområdene, og bidra til mer bærekraftige byer og lokalsamfunn. For å lykkes…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/26df5ec2-a885-4362-bc24-53db57b4e40f",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227108920&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-12-22",
-   "matched": [
-    "analytiker",
-    "dataanalytiker",
-    "kunstig intelligens",
-    "power bi",
-    "python",
-    "sql"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-22"
-  },
-  {
    "id": "4741294b-1e77-4274-bbf3-abc665afd74f",
    "company": "University of Oslo",
    "title": "Postdoctoral Research Fellow in Advanced X-ray Imaging and Quantitative Image Analysis",
@@ -426,6 +402,47 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-26"
+  },
+  {
+   "id": "000e817a-4dab-4e5d-9036-c4c457d40425",
+   "company": "Entur",
+   "title": "Juniorutvikler",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "17-01-2027",
+   "fit": 4,
+   "description": "Vil du være med å forme fremtidens digitale reiseopplevelser? Entur søker en engasjert og nysgjerrig juniorutvikler som vil bidra til å styrke kvaliteten i våre digitale tjenester. Du blir en del av Team Kvalitet – et tverrfaglig team som jobber for å foredle…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/000e817a-4dab-4e5d-9036-c4c457d40425",
+   "apply_url": "https://emp.jobylon.com/applications/jobs/405576/create/?utm_source=nav&utm_medium=promotionserializer",
+   "published": "2026-12-21",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "ab605e94-91c9-4768-824d-9754782da3ed",
+   "company": "Gjensidige Forsikring ASA",
+   "title": "Kan du gjøre komplekse data til bedre teknologiinvesteringer?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "17.01.2027",
+   "fit": 4,
+   "description": "I Gjensidige er vi midt i et stort økonomiløft for teknologiorganisasjonen. Vi har skapt bedre innsikt og skal nå omsette den til bedre beslutninger og aktiv forbruksstyring. Det krever nye datakilder, smartere løsninger og verktøy som gjør komplekse data…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ab605e94-91c9-4768-824d-9754782da3ed",
+   "apply_url": "https://apply.recman.page/job_post.php?id=496513&path=nav&sub_id=617",
+   "published": "2026-12-21",
+   "matched": [
+    "databricks",
+    "power bi",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "d43cf0e0-38a4-4fc4-9291-c0a88558d8ff",
@@ -651,6 +668,30 @@
     "datavitenskap",
     "kunstig intelligens",
     "machine learning",
+    "python",
+    "sql"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "26df5ec2-a885-4362-bc24-53db57b4e40f",
+   "company": "Plan, Ruter As",
+   "title": "Forretningsutvikler data og innsikt",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Yes",
+   "deadline": "2027-01-12",
+   "fit": 4,
+   "description": "I Ruter jobber vi hver dag for å gjøre det enklere for folk å komme seg dit de skal – til fots, på sykkel eller med kollektivtransport. Vi skal redusere behovet for bilbruk, særlig i byområdene, og bidra til mer bærekraftige byer og lokalsamfunn. For å lykkes…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/26df5ec2-a885-4362-bc24-53db57b4e40f",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227108920&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-22",
+   "matched": [
+    "analytiker",
+    "dataanalytiker",
+    "kunstig intelligens",
+    "power bi",
     "python",
     "sql"
    ],
@@ -1060,6 +1101,25 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "7b686e1d-2eb7-4cdf-b767-c8ec7d3b670c",
+   "company": "Oslo kommune, Digitaliseringsetaten",
+   "title": "Er du en nyutdannet jurist som kjenner det rykker i juristfoten når media setter søkelyset på personvern?",
+   "type": "Temporary",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 3,
+   "description": "Er du en nyutdannet gladjurist som brenner for personvernvennlig og trygg digitalisering? Har du i tillegg sans for produktutvikling og tjenester som gjør det enklere for Oslos ansatte og innbyggere? Da har vi en 100 prosent samfunnsnyttig godbit til deg.…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/7b686e1d-2eb7-4cdf-b767-c8ec7d3b670c",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5222498901&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-21",
+   "matched": [
+    "dataanalyse"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "8012a06f-302e-4be7-af42-59911e6be60c",
    "company": "Universitetet i Oslo",
    "title": "Forsker innen språkteknologi",
@@ -1326,6 +1386,25 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-14"
+  },
+  {
+   "id": "377b6297-f892-4458-a4c2-8b563bd03bf9",
+   "company": "Adecco Norge AS",
+   "title": "Glad i tall og analyse? Vi søker porteføljecontroller!",
+   "type": "Temporary",
+   "location": "Bærum",
+   "norwegian": "Not stated",
+   "deadline": "12.01.2027",
+   "fit": 2,
+   "description": "Er du en erfaren controller og klar for nye utfordringer i januar? Vi søker en dyktig porteføljecontroller til et spennende ettårig vikariat hos Bærum kommune, med mulighet for forlengelse. På vegne av Bærum kommune, Eiendom søker vi en erfaren, strukturert…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/377b6297-f892-4458-a4c2-8b563bd03bf9",
+   "apply_url": "https://adecco.com/nb-no/app/2377420",
+   "published": "2026-12-28",
+   "matched": [
+    "power bi"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "c2b9e6c2-2122-4070-aa0b-0cad20b0cc27",
@@ -2024,6 +2103,23 @@
    "first_seen": "2026-12-23"
   },
   {
+   "id": "922331e7-c1d1-41c1-b65b-39b8deecfc61",
+   "company": "Digital infrastruktur og plattform",
+   "title": "Plattformutvikler",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 2,
+   "description": "Er du på utkikk etter et faglig sterkt og inkluderende miljø der du får være med på å velge teknologi og verktøy? Hos oss finner vi løsninger sammen og velger teknologi som dekker behovene våre. Vil du forme plattformene våre og gjøre veien fra kode til en…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/922331e7-c1d1-41c1-b65b-39b8deecfc61",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227354440&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-28",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "f6ec4b8e-76cb-46eb-afce-e7dc0d15a6b2",
    "company": "Utdanningsdirektoratet",
    "title": "Vil du lede videreutviklingen av Utdanningsdirektoratets statistikksystem?",
@@ -2148,6 +2244,28 @@
    "first_seen": "2026-12-21"
   },
   {
+   "id": "bfe313bf-aeca-4ea0-9461-17cf644c27e8",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellowship in Cancer Immunotherapy",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": "2027-02-05",
+   "fit": 2,
+   "description": "About the position Applicants are invited for a 3-year position as Postdoctoral Fellow in the Laboratory of Immunoregulation and T cell biology, Department of Immunology and Transfusion Medicine, Institute of Clinical Medicine, Faculty of Medicine, University…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/bfe313bf-aeca-4ea0-9461-17cf644c27e8",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312212",
+   "published": "2026-12-28",
+   "matched": [
+    "python",
+    "statistics",
+    "python",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "65af5209-d985-4055-bb4e-b6e6b5a65cd3",
    "company": "Telenor Norge",
    "title": "Platform Engineer – Core Automation",
@@ -2270,23 +2388,23 @@
    "first_seen": "2026-12-26"
   },
   {
-   "id": "5c2ccba1-6ee6-4e79-84d1-01cb79147886",
-   "company": "Kripos",
-   "title": "Politiførstebetjent - politifaglig etterforskningsleder",
+   "id": "6d58150d-d275-4d62-a890-29e711484149",
+   "company": "Entur",
+   "title": "Produktleder for KI-eksperimentering",
    "type": "Full-time",
    "location": "Oslo",
    "norwegian": "Not stated",
-   "deadline": "2026-12-27",
+   "deadline": "11-01-2027",
    "fit": 1,
-   "description": "Om stillingen og seksjonen Har du erfaring med etterforskning og ønsker å lede arbeidet med noen av politiets mest komplekse saker innen organisert kriminalitet? Seksjon for organisert kriminalitet har nå en ledig stilling som politifaglig…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/5c2ccba1-6ee6-4e79-84d1-01cb79147886",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312077",
-   "published": "2026-12-07",
+   "description": "Hva kan vi tilby reisende og samarbeidspartnere i dag, som ikke var mulig for bare noen år siden? Entur samler kollektivtilbudet i hele Norge og gjør det enklere å planlegge reiser og kjøpe billetter på tvers av selskaper. Kunstig intelligens åpner for nye…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/6d58150d-d275-4d62-a890-29e711484149",
+   "apply_url": "https://emp.jobylon.com/applications/jobs/406140/create/?utm_source=nav&utm_medium=promotionserializer",
+   "published": "2026-12-23",
    "matched": [
-    "statistikk"
+    "kunstig intelligens"
    ],
    "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-07"
+   "first_seen": "2026-12-28"
   },
   {
    "id": "1e41fcb6-716d-4c97-8b88-ae2cbd6f8f9c",
@@ -2301,25 +2419,6 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1e41fcb6-716d-4c97-8b88-ae2cbd6f8f9c",
    "apply_url": "https://jobseeker.jobbnorge.no/apply/312628",
    "published": "2026-12-02",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "0ac36d0c-7ca3-4965-9a50-e5c82d7f16c6",
-   "company": "Oslo politidistrikt",
-   "title": "Politifaglig etterforskningsleder - FSI",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-28",
-   "fit": 1,
-   "description": "Om stillingen Seksjon for felles straffesaksinntak (FSI), ved Felles enhet for etterretning og etterforskning (FEE) søker en dedikert og kompetent person til fast stilling som politifaglig etterforskningsleder. Det kan også oppstå behov for vikariat. Oslo…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0ac36d0c-7ca3-4965-9a50-e5c82d7f16c6",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/311251",
-   "published": "2026-12-04",
    "matched": [
     "statistikk"
    ],
@@ -2826,6 +2925,26 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "e6c536ff-b1f2-44a1-a211-996ca7585bca",
+   "company": "University of Oslo",
+   "title": "Postdoctoral Research Fellow in RNA Modification Technology Development and Application",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No (a plus)",
+   "deadline": "2027-01-07",
+   "fit": 1,
+   "description": "About the position A full-time 3-year Postdoctoral Research Fellowship is available at the Institute of Clinical Medicine, Faculty of Medicine, University of Oslo (UiO), as part of NextRNA – Next-generation RNA profiling. NextRNA is a collaboration between…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/e6c536ff-b1f2-44a1-a211-996ca7585bca",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/312680",
+   "published": "2026-12-28",
+   "matched": [
+    "statistics",
+    "statistics"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
+  },
+  {
    "id": "0fcb376f-a9fb-4219-b094-220db43f50a0",
    "company": "Oslo politidistrikt",
    "title": "Pb 3/2 etterforskere spesiallovgivning",
@@ -2879,6 +2998,25 @@
    "matched": [
     "python",
     "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-06"
+  },
+  {
+   "id": "0ac36d0c-7ca3-4965-9a50-e5c82d7f16c6",
+   "company": "Oslo politidistrikt",
+   "title": "Politifaglig etterforskningsleder - FSI",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-10",
+   "fit": 1,
+   "description": "Om stillingen Seksjon for felles straffesaksinntak (FSI), ved Felles enhet for etterretning og etterforskning (FEE) søker en dedikert og kompetent person til fast stilling som politifaglig etterforskningsleder. Det kan også oppstå behov for vikariat. Oslo…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0ac36d0c-7ca3-4965-9a50-e5c82d7f16c6",
+   "apply_url": "https://jobseeker.jobbnorge.no/apply/311251",
+   "published": "2026-12-04",
+   "matched": [
+    "statistikk"
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
@@ -3549,6 +3687,40 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "eac6ab64-80ac-4f16-8c95-428c5331d6ab",
+   "company": "Digital infrastruktur og plattform",
+   "title": "Senior plattformutvikler",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 1,
+   "description": "Vil du utvikle for utviklere og være med på å sette retning for plattformene i Statnett? Som senior plattformutvikler får du ta faglig ansvar for tekniske valg og samtidig jobbe praktisk med kode, automatisering og drift. Sammen gjør vi veien fra kode til en…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/eac6ab64-80ac-4f16-8c95-428c5331d6ab",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5227365421&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-28",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "id": "f2555e49-3e17-446e-a94c-083e00f88dbd",
+   "company": "Statnett",
+   "title": "Teamleder Database og Integrasjon",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-17",
+   "fit": 1,
+   "description": "Samfunnskritiske tjenester trenger moderne IT-plattformer og robust infrastruktur. Det er dette vi bygger. Nå søker vi teamleder i miljøet som bygger en av de viktigste IT-plattformene i Norge, den som styrer strømmen. Som teamleder i seksjonen Database og…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/f2555e49-3e17-446e-a94c-083e00f88dbd",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5218964811&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-28",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-28"
   },
   {
    "id": "2341f073-4c39-4767-bcdf-e5e51c0d12dd",
