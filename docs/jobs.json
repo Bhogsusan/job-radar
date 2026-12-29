@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:03:28+00:00",
+ "updated": "2026-12-29T13:27:32+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 231,
+ "count": 232,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -2139,6 +2139,25 @@
    "first_seen": "2026-12-19"
   },
   {
+   "id": "0a86bda5-0513-4816-9b62-2ff8bda69da6",
+   "company": "DIREKTORATET FOR FORVALTNING OG ØKONOMISTYRING",
+   "title": "Vil du forme statens digitale fellestjenester i en tid med økte sikkerhetskrav og nye muligheter med KI",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-18",
+   "fit": 2,
+   "description": "Geopolitisk usikkerhet og rask teknologisk utvikling skjerper kravene til sikkerhet, robusthet og digital suverenitet. Samtidig åpner kunstig intelligens for nye måter å utvikle og levere tjenester på. DFØ søker en erfaren arkitekt som vil være med på å forme…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/0a86bda5-0513-4816-9b62-2ff8bda69da6",
+   "apply_url": "https://direktoratet.contactrh.com/jobs/14035/44655949/nb_NO",
+   "published": "2026-12-29",
+   "matched": [
+    "kunstig intelligens"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "55a8e93b-4171-4228-a9aa-dfc027475da1",
    "company": "Krigsskolen, Forsvarets høgskole",
    "title": "Doktorgrad innen menneskelig dømmekraft og meningsfull kontroll i KI-støttede militære operasjoner",
@@ -2405,25 +2424,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-28"
-  },
-  {
-   "id": "1e41fcb6-716d-4c97-8b88-ae2cbd6f8f9c",
-   "company": "Oslo politidistrikt",
-   "title": "Politifaglig etterforskningsleder",
-   "type": "Full-time",
-   "location": "Sandvika",
-   "norwegian": "Not stated",
-   "deadline": "2026-12-28",
-   "fit": 1,
-   "description": "Om stillingen Etterforskningsseksjonen ved Enhet vest søker etter en fast politifaglig etterforskningsleder (PEL) til avsnitt for generell etterforskning. Oslo politidistrikt er organisert i funksjonelle og geografiske driftsenheter og ved Enhet vest jobber…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/1e41fcb6-716d-4c97-8b88-ae2cbd6f8f9c",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/312628",
-   "published": "2026-12-02",
-   "matched": [
-    "statistikk"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "925e43c0-99f6-46a5-8e9c-8e8ea2c87905",
@@ -4100,6 +4100,26 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
+  },
+  {
+   "id": "fabcac37-803d-4b6a-8bb2-dc2e6ba98b34",
+   "company": "Six Robotics",
+   "title": "Senior Software Engineer, Production Suite",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "No",
+   "deadline": null,
+   "fit": 1,
+   "description": "About Six Robotics At Six Robotics, we build intelligent software that gives Unmanned Aerial Vehicles (UAVs) the ability to collaborate, adapt on the fly, and execute missions that were previously impossible. From our base in Oslo, our 70+ experts in defence,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/fabcac37-803d-4b6a-8bb2-dc2e6ba98b34",
+   "apply_url": "https://thehub.io/jobs/69f29c374d023cf0bef55724",
+   "published": "2026-04-30",
+   "matched": [
+    "python",
+    "python"
+   ],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-29"
   },
   {
    "id": "15806984-237e-4d88-b2fd-31ed9ae9e1eb",
