@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:27:32+00:00",
+ "updated": "2026-12-30T12:44:11+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 232,
+ "count": 230,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -1405,28 +1405,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-28"
-  },
-  {
-   "id": "c2b9e6c2-2122-4070-aa0b-0cad20b0cc27",
-   "company": "University of Oslo",
-   "title": "Researcher in Biostatistics",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-29",
-   "fit": 2,
-   "description": "About the position We are seeking applicants for a 100% researcher position for 4 years at the Oslo Centre for Biostatistics and Epidemiology (OCBE), Department of Biostatistics, University of Oslo. This is an opportunity to join the research group of Prof.…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/c2b9e6c2-2122-4070-aa0b-0cad20b0cc27",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/309589",
-   "published": "2026-12-08",
-   "matched": [
-    "machine learning",
-    "statistics",
-    "machine learning",
-    "statistics"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-08"
   },
   {
    "id": "51691aec-9a64-46e7-97e5-b97c5adbe932",
@@ -4100,26 +4078,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-16"
-  },
-  {
-   "id": "fabcac37-803d-4b6a-8bb2-dc2e6ba98b34",
-   "company": "Six Robotics",
-   "title": "Senior Software Engineer, Production Suite",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": null,
-   "fit": 1,
-   "description": "About Six Robotics At Six Robotics, we build intelligent software that gives Unmanned Aerial Vehicles (UAVs) the ability to collaborate, adapt on the fly, and execute missions that were previously impossible. From our base in Oslo, our 70+ experts in defence,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/fabcac37-803d-4b6a-8bb2-dc2e6ba98b34",
-   "apply_url": "https://thehub.io/jobs/69f29c374d023cf0bef55724",
-   "published": "2026-04-30",
-   "matched": [
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-29"
   },
   {
    "id": "15806984-237e-4d88-b2fd-31ed9ae9e1eb",
