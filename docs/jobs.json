@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:44:11+00:00",
+ "updated": "2026-12-31T13:00:38+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 230,
+ "count": 228,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -2404,25 +2404,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "925e43c0-99f6-46a5-8e9c-8e8ea2c87905",
-   "company": "Rolvsrud, Grønlia, Benterud og Løken barnehage i Lørenskog kommune",
-   "title": "Vil du gjøre en forskjell i barns hverdag? Vi søker barnehagelærere og pedagogiske ledere!",
-   "type": "Full-time",
-   "location": "Lørenskog",
-   "norwegian": "Yes",
-   "deadline": "2026-12-30",
-   "fit": 1,
-   "description": "Hos oss i Lørenskog får du en hverdag preget av lek, læring og gode opplevelser. Som pedagogisk leder eller barnehagelærer tilbyr vi: En spennede og lærerik hverdag En barnehage som satser på kvalitet og bygger på nyere forskning Eget nettbrett og digitale…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/925e43c0-99f6-46a5-8e9c-8e8ea2c87905",
-   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5211804497&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
-   "published": "2026-11-18",
-   "matched": [
-    "språkmodell"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "da2a0832-9f74-4ffb-a2e5-515c4b291b15",
    "company": "Randstad AS",
    "title": "Bli en del av vårt ingeniørnettverk innen automasjon/software",
@@ -3927,6 +3908,23 @@
    "first_seen": "2026-12-26"
   },
   {
+   "id": "cdac30c2-c777-4b17-987b-2dd0b679ff56",
+   "company": "Kliniske IKT tjenester, Lovisenberg Diakonale Sykehus AS",
+   "title": "Vil du være med å videreutvikle digitale løsninger for bedre pasientbehandling?",
+   "type": "Full-time",
+   "location": "Oslo",
+   "norwegian": "Not stated",
+   "deadline": "2027-01-26",
+   "fit": 1,
+   "description": "Seksjon Klinisk IKT-tjenester søker en systemkonsulent som vil arbeide med forvaltning, og videreutvikling av sentrale kliniske IKT-løsninger ved Lovisenberg Diakonale Sykehus. Vi er en seksjon i utvikling, og behovet for kompetanse innen kliniske systemer,…",
+   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/cdac30c2-c777-4b17-987b-2dd0b679ff56",
+   "apply_url": "https://candidate.webcruiter.com/cv?advertid=5229587165&language=nb&link_source_id=17&utm_medium=talentech_publishing&utm_source=nav",
+   "published": "2026-12-30",
+   "matched": [],
+   "source": "arbeidsplassen.nav.no",
+   "first_seen": "2026-12-31"
+  },
+  {
    "id": "f2755378-57e3-4b9b-a5c1-c5f9a29ddac8",
    "company": "Høyskolen Kristiania – Ernst G Mortensens Stiftelse",
    "title": "PhD Fellowship in Trustworthy Agentic DevSecOps for Computer Vision and Deep Learning Systems",
@@ -4042,23 +4040,6 @@
    ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-18"
-  },
-  {
-   "id": "ffb6925a-e81b-4745-b241-1c805f0e425f",
-   "company": "Retyre AS",
-   "title": "Senior Industrialization Engineer",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2027-05-12",
-   "fit": 1,
-   "description": "Join the future of Sustainable Manufacturing at reTyre! At reTyre, you’re not just joining a company — you’re joining a groundbreaking industrial journey together with a great team of innovators. We’ve built the world’s first sustainable tire factory, right…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/ffb6925a-e81b-4745-b241-1c805f0e425f",
-   "apply_url": "https://thehub.io/jobs/6aebc75536c1c8820e40259a",
-   "published": "2026-11-05",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
   },
   {
    "id": "e002837a-3d6d-48c6-a5e4-545ea702bb08",
@@ -4396,27 +4377,6 @@
    "apply_url": "https://kollegia.no/jobs/qd7698gge5kpmqjr0gq3nmq6098kqj98?utm_source=arbeidsplassen&utm_medium=nav&utm_campaign=ats",
    "published": "2026-12-02",
    "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "id": "b07ec03a-c1ca-449b-abf8-9066554e33eb",
-   "company": "Ansettr",
-   "title": "Ta eierskap til AI-gatewayen som gir hele Amedia tilgang til språkmodeller! Amedia søker senior backendutvikler til AI-plattformen (Søk uten CV og søknadsbrev)",
-   "type": "Full-time",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "Alle språkmodellene i Amedia går gjennom én AI-gateway, og nå trenger den en ny eier. Bli med og bygg infrastrukturen som gir hele Amedia tilgang til modeller som Gemini og Claude! Amedia er Norges største utgiver av redaktørstyrte medier, med over 100 aviser…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b07ec03a-c1ca-449b-abf8-9066554e33eb",
-   "apply_url": "https://amediano.ansettr.no/ledige-stillinger/oslo-sentrum/senior-backend-ai-utvikler/?utm_source=arbeidsplassen&utm_medium=arbeidsplassen&utm_campaign=arbeidsplassen#sok-jobb",
-   "published": "2026-12-09",
-   "matched": [
-    "python",
-    "språkmodell",
-    "python"
-   ],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-09"
   },
