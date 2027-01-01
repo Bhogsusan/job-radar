@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:00:38+00:00",
+ "updated": "2027-01-01T13:33:07+00:00",
  "profile": {
   "id": "default",
   "name": "Data & AI (default)",
@@ -19,7 +19,7 @@
    "streamlit"
   ]
  },
- "count": 228,
+ "count": 225,
  "source": "NAV arbeidsplassen public job feed (pam-stilling-feed)",
  "jobs": [
   {
@@ -2404,44 +2404,6 @@
    "first_seen": "2026-12-28"
   },
   {
-   "id": "da2a0832-9f74-4ffb-a2e5-515c4b291b15",
-   "company": "Randstad AS",
-   "title": "Bli en del av vårt ingeniørnettverk innen automasjon/software",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "Yes",
-   "deadline": "2026-12-31",
-   "fit": 1,
-   "description": "Bli en del av vårt ingeniørnettverk innen automasjon og software Det skjer mye innen energi, industri og offshore, og vi opplever en jevn strøm av nye prosjekter og oppdrag. Derfor ønsker vi å komme i kontakt med ingeniører innen automasjon og software – både…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/da2a0832-9f74-4ffb-a2e5-515c4b291b15",
-   "apply_url": "https://apply.recman.page/job_post.php?id=486146&path=nav&sub_id=617",
-   "published": "2026-09-03",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "13892365-388d-40c3-a664-11ba8745473a",
-   "company": "University of Oslo",
-   "title": "PhD Research Fellow in Experimental Proton Therapy",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "No",
-   "deadline": "2026-12-31",
-   "fit": 1,
-   "description": "About the position We invite applications for a three-year PhD Research Fellow position in experimental proton therapy, available at the Department of Physics, University of Oslo (UiO). The preferred starting date is March 1, 2027, and no later than April 1,…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/13892365-388d-40c3-a664-11ba8745473a",
-   "apply_url": "https://jobseeker.jobbnorge.no/apply/311986",
-   "published": "2026-11-18",
-   "matched": [
-    "data analysis",
-    "python",
-    "python"
-   ],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
    "id": "06a61ce2-0281-404e-bcca-19e77918b6f8",
    "company": "Statens pensjonskasse",
    "title": "Erfaren Cloud Engineer",
@@ -4237,23 +4199,6 @@
    "link": "https://arbeidsplassen.nav.no/stillinger/stilling/b2c50ce8-2a25-4800-a4ba-5d4f7bba0d0b",
    "apply_url": "https://thehub.io/jobs/6a0cfa0e69262a128667bd6a",
    "published": "2026-05-20",
-   "matched": [],
-   "source": "arbeidsplassen.nav.no",
-   "first_seen": "2026-12-06"
-  },
-  {
-   "id": "3b6b6f2f-9273-4dc7-bcc8-3dfabad625a0",
-   "company": "Randstad AS",
-   "title": "Bli en del av vårt ingeniørnettverk innen energi",
-   "type": "Temporary",
-   "location": "Oslo",
-   "norwegian": "Not stated",
-   "deadline": "Snarest",
-   "fit": 1,
-   "description": "Aktiviteten i energi- og industribransjen er høy, og vi opplever en jevn strøm av nye oppdrag hos noen av Norges mest spennende selskaper. Derfor ønsker vi å komme i kontakt med ingeniører som er åpne for nye muligheter, enten du ser etter neste prosjekt nå…",
-   "link": "https://arbeidsplassen.nav.no/stillinger/stilling/3b6b6f2f-9273-4dc7-bcc8-3dfabad625a0",
-   "apply_url": "https://apply.recman.page/job_post.php?id=481917&path=nav&sub_id=617",
-   "published": "2026-07-03",
    "matched": [],
    "source": "arbeidsplassen.nav.no",
    "first_seen": "2026-12-06"
